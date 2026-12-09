@@ -34,5 +34,5 @@ Dữ liệu là dữ liệu mẫu tĩnh, các màn hình không liên kết dữ
 
 ## Tài nguyên
 
-`assets/css/app.css` là hệ thống thiết kế chung, `assets/css/theme.css` là phần riêng của Admin (sidebar xanh, font Noto Sans…).
-`assets/js/app.js` (modal, toast, tab, lọc bảng…), `assets/js/admin.js`.
+`../shared/css/app.css` là hệ thống thiết kế chung, `assets/css/theme.css` là phần riêng của Admin (sidebar xanh, font Noto Sans…).
+`../shared/js/app.js` (modal, toast, tab, lọc bảng…), `assets/js/admin.js`.

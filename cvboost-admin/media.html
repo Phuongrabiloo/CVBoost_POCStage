@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>メディア · CV Boost 管理画面</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/app.css">
+<link rel="stylesheet" href="../shared/css/app.css">
 <link rel="stylesheet" href="assets/css/theme.css">
 </head>
 <body>
@@ -35,6 +35,6 @@ document.addEventListener('modal:open', function (e) { var t = e.detail.trigger 
   m.querySelector('[data-n]').textContent = t.dataset.name; m.querySelector('[data-del-ok]').onclick = function () { t.closest('tr').remove(); window.CVB.toast('t-deleted'); }; });
 </script>
 <script src="assets/js/admin.js"></script>
-<script src="assets/js/app.js"></script>
+<script src="../shared/js/app.js"></script>
 </body>
 </html>

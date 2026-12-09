@@ -22,6 +22,6 @@ Mở `index.html` (hoặc `login.html`) bằng trình duyệt. Không cần serv
 | my-campaign-baby-food.html | Rejected · can't re-apply (27) |
 | profile.html | Profile, channels, audience, password (28) |
 
-`assets/css/app.css` là hệ thống thiết kế chung với bản Advertiser, `assets/css/theme.css` là phần riêng của Media (màu tím, header, sidebar…).
-`assets/js/app.js` (modal, toast, tab, lọc bảng…) và `assets/js/media.js` (menu header, re-apply, thêm sample link…).
+`../shared/css/app.css` là hệ thống thiết kế chung với Admin và Advertiser, `assets/css/theme.css` là phần riêng của Media (màu tím, header, sidebar…).
+`../shared/js/app.js` (modal, toast, tab, lọc bảng…) và `assets/js/media.js` (menu header, re-apply, thêm sample link…).
 Dữ liệu là dữ liệu mẫu tĩnh; không có backend.

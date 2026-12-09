@@ -40,4 +40,4 @@ Thuật ngữ: **ビジネス** = công ty dùng CV Boost để chạy campaign;
 
 ## Tài nguyên
 
-`assets/css/app.css` (design tokens ở :root), `assets/js/app.js` (modal, toast, tab, lọc bảng, chọn nhiều dòng…), `assets/js/wizard.js` (wizard tạo / sửa campaign), `assets/img/` (minh hoạ login, ảnh preview LP).
+`../shared/css/app.css` (design tokens ở :root, dùng chung) + `assets/css/advertiser.css` (sidebar xanh, 運営モード, bảng 成果確認), `../shared/js/app.js` (modal, toast, tab, lọc bảng, chọn nhiều dòng…), `assets/js/wizard.js` (wizard tạo / sửa campaign), `assets/img/` (minh hoạ login, ảnh preview LP).

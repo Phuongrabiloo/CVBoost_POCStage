@@ -1,0 +1,63 @@
+
+/* =========================================================
+   管理画面と同じ青いサイドバー（広告主）
+   ========================================================= */
+.sidebar{background:#435cc8;border-right:0;color:#fff}
+.sidebar .logo,.sidebar .logo:hover{color:#fff}
+.sidebar .logo-mark{background:#fff;color:#435cc8}
+.sidebar .adv-tag{background:rgba(255,255,255,.2);color:#fff}
+.sidebar .sb-toggle{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.28);color:#fff}
+.sidebar .sb-toggle:hover{background:rgba(255,255,255,.2);color:#fff}
+.sidebar .nav-label{color:#d4dcff}
+.sidebar .nav-a{color:#fff}
+.sidebar .nav-a .i{color:#fff;opacity:.95}
+.sidebar .nav-a:hover{background:rgba(255,255,255,.1)}
+.sidebar .nav-a.on{background:#fff;color:#435cc8}
+.sidebar .nav-a.on .i{color:#435cc8;opacity:1}
+.sidebar .nav-group+.nav-group{border-top-color:rgba(255,255,255,.18)}
+.sidebar .sb-user{border-top-color:rgba(255,255,255,.18)}
+.sidebar .sb-me{color:#fff}
+.sidebar .sb-me-txt small{color:#d4dcff}
+.sidebar .sb-me .avatar{background:#fff;color:#435cc8}
+.sidebar .sb-logout{background:rgba(255,255,255,.16);color:#fff}
+.sidebar .sb-logout:hover{background:rgba(255,255,255,.26)}
+.sidebar .sb-logout-ico{color:#fff;border-color:rgba(255,255,255,.28)}
+.sidebar .sb-logout-ico:hover{background:rgba(255,255,255,.12)}
+.sidebar .sb-me-txt b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* page-level tabs (Phase 1 menu restructure) */
+.pgtabs{display:flex;gap:24px;padding:0 32px;background:#fff;border-bottom:1px solid var(--line);overflow-x:auto}
+.pgtabs a{display:flex;align-items:center;padding:12px 2px;color:var(--ink-2);font-size:14px;font-weight:500;border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap;text-decoration:none}
+.pgtabs a:hover{color:var(--ink)}
+.pgtabs a.on{color:var(--primary);border-bottom-color:var(--primary)}
+.p2-note{display:inline-block;font-size:11px;font-weight:600;padding:1px 6px;border-radius:4px;background:#eef2ff;color:#435cc8;margin-left:6px;vertical-align:middle}
+
+/* 運営モード */
+.opsbar{position:sticky;top:0;z-index:60;display:flex;align-items:center;gap:12px;padding:8px 20px;background:#1f2a5c;color:#fff;font-size:13px;line-height:1.5}
+.opsbar .ops-tag{background:#f5b301;color:#1f2a5c;font-weight:700;border-radius:4px;padding:1px 8px;white-space:nowrap}
+.opsbar a{margin-left:auto;color:#fff;font-weight:600;white-space:nowrap;text-decoration:underline}
+body.ops-mode .sidebar{top:38px;height:calc(100vh - 38px)}
+body.ops-mode .topbar{top:38px}
+body.ops-mode [data-open="m-key-new"],body.ops-mode [data-open="m-regen"],body.ops-mode [data-open="m-revoke"]{display:none}
+
+.ops-only{display:none}
+body.ops-mode .ops-only{display:flex}
+
+/* 成果確認:参加者別 */
+.p-tg{width:28px;height:28px;border:0;background:none;border-radius:6px;color:var(--ink-2,#555);cursor:pointer;display:grid;place-items:center}
+.p-tg:hover{background:#eef1f6}.p-tg:disabled{opacity:.25;cursor:default}
+.p-tg svg.i{width:16px;height:16px;transition:transform .15s}
+.p-tg[aria-expanded="true"] svg.i{transform:rotate(90deg)}
+.p-tbl tr.open>td{background:#f6f8ff}
+.p-sub>td{background:#f8f9fb;padding-top:0!important}
+.p-tbl .person b,.p-tbl td:nth-child(10){white-space:nowrap}
+.p-tbl>thead>tr>th:first-child,.p-tbl>tbody>tr.p-row>td:first-child{padding-left:20px;padding-right:4px;width:24px}
+.p-tbl>thead>tr>th:nth-child(2),.p-tbl>tbody>tr.p-row>td:nth-child(2){padding-left:0;padding-right:0;width:32px}
+.p-tbl td:nth-child(9) .badge{margin:1px 0}
+.p-tbl td:nth-child(5){min-width:140px}
+.p-tbl{min-width:0}
+.p-tbl>thead>tr>th,.p-tbl>tbody>tr.p-row>td{padding-left:10px;padding-right:10px}
+.p-cvs{border:1px solid #e3e7ef;border-radius:10px;background:#fff;overflow:hidden;margin:4px 0 12px}
+.p-cvs .tbl th{background:#fafbfc;font-size:12px}
+.p-cvs .tbl td{font-size:13px}
+.p-cvs .tbl th,.p-cvs .tbl td{padding:8px 10px}
