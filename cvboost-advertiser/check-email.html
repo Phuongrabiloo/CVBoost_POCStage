@@ -36,7 +36,7 @@
 (function(){var p=new URLSearchParams(location.search),k='cvb_ops';try{if(p.get('ops')==='1')sessionStorage.setItem(k,p.get('biz')||'ADV-001');if(p.get('ops')==='0')sessionStorage.removeItem(k);var on=sessionStorage.getItem(k);}catch(e){var on=p.get('ops')==='1'?'ADV-001':null;}
 if(!on)return;var names={'ADV-001':'ビジネス1','ADV-002':'Brand B','ADV-003':'Brand C'};
 var d=document.createElement('div');d.className='opsbar';d.setAttribute('role','status');
-d.innerHTML='<span class="ops-tag">運営モード</span><span>CVBoost運用者として「'+(names[on]||on)+'」の画面を表示しています。変更は運営の操作として変更履歴に記録されます。</span><a href="../cvboost-admin-ja/campaigns.html" id="ops-exit">運営画面に戻る</a>';
+d.innerHTML='<span class="ops-tag">運営モード</span><span>CVBoost運用者として「'+(names[on]||on)+'」の画面を表示しています。変更は運営の操作として変更履歴に記録されます。</span><a href="../cvboost-admin/campaigns.html" id="ops-exit">運営画面に戻る</a>';
 document.body.insertBefore(d,document.body.firstChild);document.body.classList.add('ops-mode');
 document.getElementById('ops-exit').addEventListener('click',function(){try{sessionStorage.removeItem(k)}catch(e){}});})();
 </script>

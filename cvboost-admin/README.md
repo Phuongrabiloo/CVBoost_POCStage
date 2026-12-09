@@ -12,7 +12,7 @@ Dữ liệu là dữ liệu mẫu tĩnh, các màn hình không liên kết dữ
 |---|---|---|
 | ビジネス | advertisers.html, advertiser-new.html, advertiser-detail.html | Danh sách / tạo / sửa / tạm dừng / mở lại tài khoản business, mời owner, gửi lại email đăng nhập. Gán ASP được dùng, đăng ký LINE OA thay business, đặt tỷ lệ phí dịch vụ (mặc định 20%, áp dụng từ billing tháng sau). **Xuất CSV điểm theo advertiser** (advertiser-detail: 付与・交換充当・失効・残高, theo người tham gia hoặc theo lần đổi) — chỉ dùng khi có tranh chấp hoặc business rút khỏi hệ thống, không hiển thị trên màn hình |
 | キャンペーン状況 | dashboard.html | Funnel, điểm đã cấp, ngân sách theo business |
-| 〃 › キャンペーン一覧 | campaigns.html | Campaign của mọi business. 表示/編集 mở màn Business ở **運営モード** (link sang `../cvboost-advertiser-ja/campaign-*.html`). Lưu thay đổi bắt buộc nhập lý do, ghi lịch sử là「運営」 |
+| 〃 › キャンペーン一覧 | campaigns.html | Campaign của mọi business. 表示/編集 mở màn Business ở **運営モード** (link sang `../cvboost-advertiser/campaign-*.html`). Lưu thay đổi bắt buộc nhập lý do, ghi lịch sử là「運営」 |
 | 〃 › 参加者検索 | members.html, member-detail.html | Mỗi người tham gia 1 dòng (ID, tên LINE, business, ngày tham gia, CV đã duyệt, số dư ví, đã đổi, trạng thái). Mở dòng: kết quả theo business + lịch sử đổi quà. Admin không duyệt CV ở đây. **Tạm dừng / mở lại** người nghi gian lận (lý do chỉ admin thấy; khi dừng chỉ chặn đổi quà, vẫn ghi kết quả, giữ điểm) |
 | ギフト | redemptions.html | Lịch sử đổi Digico, xử lý 発行中 / 失敗 / 結果不明 (Check & retry). Đổi từ 1 số dư ví, không chia theo advertiser |
 | 請求・支払 | gift-cost.html | Hóa đơn tháng cho business (điểm cấp × 1円 + phí dịch vụ; chốt và dự kiến), khoản trả Digico (tổng điểm đã đổi) |
