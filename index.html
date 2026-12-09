@@ -1,0 +1,989 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CV Boost フェーズ1 · 画面と仕様</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1F2A6E;--primary:#445DC9;--soft:#EEF1FD;--ink:#1B1F3B;--body:#4A5068;--muted:#7A8099;--line:#E3E6EF;--bg:#F4F5FA;
+--adv:#2A44B8;--adv-bg:#E4E9FF;--med:#6A2DB0;--med-bg:#F1E6FF;--mem:#05673A;--mem-bg:#DDF4E6;--ops:#8A5200;--ops-bg:#FFEFD6;
+--p1:#2563EB;--p1-bg:#E8F0FE;--p2:#C2410C;--p2-bg:#FDEEE4;--p3:#7C3AED;--p3-bg:#F1EAFE;--p4:#0F766E;--p4-bg:#E2F4F1}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 'Noto Sans JP',-apple-system,'Hiragino Sans',Meiryo,sans-serif}
+a{color:inherit;text-decoration:none}
+.hero{background:var(--navy);color:#fff;padding:40px 24px 36px}
+.wrap{max-width:1120px;margin:0 auto}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.12em;color:#9FB2FF}
+h1{margin:6px 0 8px;font-size:30px;font-weight:900}
+.hero p{margin:0;color:#D4D8F0;max-width:760px}
+main.wrap{padding:28px 24px 64px}
+h2{font-size:20px;margin:36px 0 6px}
+.sub{margin:0 0 16px;color:var(--body);font-size:14px}
+.portals{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.portal{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:10px;border-top:4px solid var(--c)}
+.portal h3{margin:0;font-size:17px}
+.portal .who{font-size:13px;color:var(--body)}
+.portal .links{display:flex;flex-direction:column;gap:6px;margin-top:auto}
+.portal .links a{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:600;color:var(--c);background:var(--cb);padding:7px 10px;border-radius:8px}
+.tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 8px;border-radius:999px;background:var(--cb);color:var(--c);white-space:nowrap}
+.adv{--c:var(--adv);--cb:var(--adv-bg)} .med{--c:var(--med);--cb:var(--med-bg)} .mem{--c:var(--mem);--cb:var(--mem-bg)} .ops{--c:var(--ops);--cb:var(--ops-bg)}
+.p1{--c:var(--p1);--cb:var(--p1-bg)} .p2{--c:var(--p2);--cb:var(--p2-bg)} .p3{--c:var(--p3);--cb:var(--p3-bg)} .p4{--c:var(--p4);--cb:var(--p4-bg)}
+.cast{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.cast div{font-size:13px;color:var(--body)} .cast b{display:block;color:var(--ink);font-size:15px}
+.steps{display:flex;flex-direction:column;gap:8px;counter-reset:s}
+.step{display:grid;grid-template-columns:40px 120px 1fr auto;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 16px;transition:border-color .15s,box-shadow .15s}
+.step:hover{border-color:var(--primary);box-shadow:0 4px 14px rgba(40,60,140,.08)}
+.step::before{counter-increment:s;content:counter(s);width:32px;height:32px;border-radius:50%;background:var(--navy);color:#fff;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center}
+.step .t{font-weight:700}
+.step .d{font-size:13px;color:var(--body)}
+.step .ph{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.legend{display:flex;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--body);margin-bottom:12px;align-items:center}
+.note{margin-top:28px;font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px}
+.tip{background:var(--soft);color:var(--primary);border-radius:12px;padding:10px 14px;font-size:13px;margin-top:12px}
+@media (max-width:900px){.portals,.cast{grid-template-columns:repeat(2,1fr)}.step{grid-template-columns:40px 1fr}.step .who,.step .ph{grid-column:2;justify-content:flex-start}}
+</style>
+<style>
+.ans-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.ans-meta{font-size:13px;color:var(--muted)}
+.ans-toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.ans-toc a{font-size:12.5px;padding:5px 10px;border-radius:999px;background:var(--soft);color:var(--primary);text-decoration:none;font-weight:600}
+.ans-tools{display:flex;gap:8px}
+.ans-tools button{font:inherit;font-size:12.5px;padding:6px 12px;border-radius:8px;border:1px solid var(--line);background:#fff;cursor:pointer;color:var(--ink)}
+.ans-sec{background:#fff;border:1px solid var(--line);border-radius:14px;margin:0 0 10px;overflow:hidden}
+.ans-sec>summary{cursor:pointer;list-style:none;padding:14px 18px;font-weight:700;font-size:15.5px;display:flex;justify-content:space-between;align-items:center}
+.ans-sec>summary::-webkit-details-marker{display:none}
+.ans-sec>summary::after{content:"＋";color:var(--primary);font-weight:700}
+.ans-sec[open]>summary::after{content:"－"}
+.ans-sec[open]>summary{border-bottom:1px solid var(--line)}
+.ans-body{padding:6px 20px 18px;font-size:14px;line-height:1.8;color:var(--body)}
+.ans-body h3{font-size:14.5px;color:var(--ink);margin:18px 0 8px;padding-left:10px;border-left:3px solid var(--primary)}
+.ans-body p{margin:8px 0}
+.ans-body ul,.ans-body ol{margin:8px 0;padding-left:22px}
+.ans-body code{font-size:12.5px;background:var(--bg);padding:1px 6px;border-radius:4px}
+.ans-body strong{color:var(--ink)}
+.ans-tw{overflow-x:auto;margin:8px 0}
+.ans-body table{border-collapse:collapse;width:100%;font-size:13px;line-height:1.6}
+.ans-body th{background:var(--bg);color:var(--ink);text-align:left;font-weight:700;white-space:nowrap}
+.ans-body th,.ans-body td{border:1px solid var(--line);padding:7px 10px;vertical-align:top}
+@media print{.ans-sec{break-inside:avoid-page}.ans-sec>summary::after{display:none}}
+</style>
+<style>
+#changes{margin-bottom:36px}
+.chg-top{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:12px}
+.chg-sum{display:flex;gap:8px}.chg-sum div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 14px;text-align:center;min-width:76px}
+.chg-sum b{display:block;font-size:20px;color:var(--ink);line-height:1.2}.chg-sum span{font-size:11.5px;color:var(--muted)}
+.chg-sum .warn{border-color:#f3c98b;background:#fff8ec}.chg-sum .warn b{color:#a35a00}
+.chg-confbox{background:#fff8ec;border:1px solid #f3c98b;border-radius:12px;padding:12px 16px;margin:0 0 18px;font-size:13.5px;color:var(--body)}
+.chg-confbox>b{color:#8a4b00}.chg-confbox ul{margin:6px 0 0;padding-left:20px;line-height:1.8}
+.chg-g{font-size:14px;margin:20px 0 10px;color:var(--ink);display:flex;align-items:center;gap:8px}
+.chg{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+.chg-h{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.chg-h h3{margin:0;font-size:15px;color:var(--ink)}
+.chg-n{width:22px;height:22px;border-radius:50%;background:var(--navy);color:#fff;font-size:11.5px;font-weight:700;display:inline-grid;place-items:center}
+.chg-k{font-size:11px;font-weight:700;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:0 8px}
+.chg-ba{display:grid;grid-template-columns:1fr 28px 1.6fr;gap:8px;margin-top:10px;align-items:stretch}
+.chg-ba>div>span{display:block;font-size:11px;font-weight:700;color:var(--muted);margin-bottom:2px}
+.chg-ba p{margin:0;font-size:13px;line-height:1.7;color:var(--body)}
+.chg-b{background:var(--bg);border-radius:10px;padding:8px 12px}.chg-b p{color:var(--muted)}
+.chg-a{background:var(--soft);border-radius:10px;padding:8px 12px}.chg-a>span{color:var(--primary)!important}.chg-a p{color:var(--ink)}
+.chg-arrow{display:grid;place-items:center;color:var(--primary);font-weight:700}
+.chg-f{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:10px}
+.chg-links{display:flex;gap:12px;flex-wrap:wrap}.chg-links a{font-size:12.5px;font-weight:700;color:var(--primary);text-decoration:none}
+.chg-conf{font-size:12.5px;color:#8a4b00;background:#fff8ec;border-radius:8px;padding:3px 10px}.chg-conf b{margin-right:6px}
+.chg-note{font-size:12.5px;color:var(--muted)}
+@media (max-width:760px){.chg-ba{grid-template-columns:1fr}.chg-arrow{display:none}}
+@media print{.chg{break-inside:avoid-page}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<div class="eyebrow">CV BOOST · フェーズ1</div>
+<h1>画面と仕様</h1>
+<p>フェーズ1の画面構成(運営6メニュー・ビジネス4メニュー・参加者画面)と仕様をまとめたページです。1つのキャンペーンを例に、画面を流れに沿って確認できます。<a href="#changes" style="color:inherit;font-weight:700">11/20の変更点 ↓</a> · <a href="#answer" style="color:inherit;font-weight:700">仕様 ↓</a><br>画面は固定のサンプルデータで表示しており、画面間でデータは連動しません。</p>
+</div></header>
+
+<main class="wrap">
+<section id="changes">
+<div class="chg-top"><div><h2>前回(11/19)からの変更点</h2><p class="sub">2026/11/20 更新。各項目の「変更前 → 変更後」と、該当画面へのリンクです。</p></div>
+<div class="chg-sum"><div><b>13</b><span>変更</span></div><div><b>5</b><span>ビジネス画面</span></div><div><b>8</b><span>運営管理画面</span></div><div class="warn"><b>0</b><span>要確認</span></div></div></div>
+<div class="chg-confbox"><b>決定事項(12/09)</b><ul><li><b>最低交換ポイント</b> — 設けない。1ポイントから保有ポイントまで、1ポイント単位で交換可</li><li><b>広告主別のポイント内訳(運営)</b> — 画面には表示しない。問い合わせ・トラブル対応やビジネスの利用終了時のみ、ビジネス詳細からCSVで出力(付与・交換充当・失効・残高)。交換充当は「古いポイントから充当」の内部記録から算出するため、充当の記録は残す</li><li><b>有効期限</b> — 最後の獲得から180日を維持</li><li><b>キャンペーン一覧(新規)</b> — 運営が変更する際は理由入力を必須とする。ビジネスへの通知は今後の機能(フェーズ1では対象外)</li><li><b>参加者の利用停止・再開(新規)</b> — 停止中はギフト交換のみ不可。参加者への通知は今後の機能(フェーズ1では対象外)</li></ul></div>
+<h3 class="chg-g"><span class="tag adv">ビジネス画面</span> 5件</h3><article class="chg"><div class="chg-h"><span class="chg-n">1</span><span class="tag adv">ビジネス画面</span><span class="chg-k">画面</span><h3>キャンペーン作成:媒体の設定を作成フォームから分離</h3></div><div class="chg-ba"><div class="chg-b"><span>変更前</span><p>作成フォームの1ステップで媒体を設定(5ステップ)</p></div><div class="chg-arrow">→</div><div class="chg-a"><span>変更後</span><p>作成フォームは4ステップ(計測方法・LINE / キャンペーンと商品 / ポイントとCVルール / LP)。媒体は作成後にキャンペーン一覧から追加</p></div></div><div class="chg-f"><div class="chg-links"><a href="cvboost-advertiser-ja/campaign-new.html">作成画面 →</a></div></div></article><article class="chg"><div class="chg-h"><span class="chg-n">2</span><span class="tag adv">ビジネス画面</span><span class="chg-k">画面</span><h3>キャンペーン一覧:媒体の追加と計測URLのコピー</h3></div><div class="chg-ba"><div class="chg-b"><span>変更前</span><p>媒体URLはキャンペーン詳細のタブでのみ発行</p></div><div class="chg-arrow">→</div><div class="chg-a"><span>変更後</span><p>「媒体数」列に2つの操作。<b>編集</b>:媒体名を入力すると計測URLを自動発行、「＋」で行を追加。<b>詳細</b>:媒体ごとのURL・実績を表示し、URLをコピーして媒体に送る</p></div></div><div class="chg-f"><div class="chg-links"><a href="cvboost-advertiser-ja/campaigns.html">キャンペーン一覧 →</a></div></div></article><article class="chg"><div class="chg-h"><span class="chg-n">3</span><span class="tag adv">ビジネス画面</span><span class="chg-k">画面</span><h3>キャンペーン一覧:絞り込みと並べ替え</h3></div><div class="chg-ba"><div class="chg-b"><span>変更前</span><p>キャンペーン名とステータスのみで検索</p></div><div class="chg-arrow">→</div><div class="chg-a"><span>変更後</span><p>計測方式・実施期間(指定期間と1日でも重なるもの)で絞り込み。期間・参加者数・クリック・承認CV・CVR・参加後CVRで並べ替え。列名を「媒体数」「参加者数」に変更</p></div></div><div class="chg-f"><div class="chg-links"><a href="cvboost-advertiser-ja/campaigns.html">キャンペーン一覧 →</a></div></div></article><article class="chg"><div class="chg-h"><span class="chg-n">4</span><span class="tag adv">ビジネス画面</span><span class="chg-k">画面</span><h3>成果確認:参加者を中心にした表示</h3></div><div class="chg-ba"><div class="chg-b"><span>変更前</span><p>CV(購入)ごとの一覧</p></div><div class="chg-arrow">→</div><div class="chg-a"><span>変更後</span><p>参加者ごとに1行(参加者ID・LINE名・キャンペーン・参加日・流入媒体・OA友だち・成果・ポイント・最終購入日)。行を開くとCVの明細を確認・承認でき、参加者単位で一括承認</p></div></div><div class="chg-f"><div class="chg-links"><a href="cvboost-advertiser-ja/results.html">成果確認 →</a></div></div></article><article class="chg"><div class="chg-h"><span class="chg-n">5</span><span class="tag adv">ビジネス画面</span><span class="chg-k">画面・ルール</span><h3>成果確認 › ご利用金額(新規)</h3></div><div class="chg-ba"><div class="chg-b"><span>変更前</span><p>なし</p></div><div class="chg-arrow">→</div><div class="chg-a"><span>変更後</span><p>当月に付与したポイントと付与予定から、CV Boostへのお支払い額(確定・見込み)を表示。金額 = 付与ポイント × 1円 + サービス料</p></div></div><div class="chg-f"><div class="chg-links"><a href="cvboost-advertiser-ja/billing.html">ご利用金額 →</a></div></div></article><h3 class="chg-g"><span class="tag ops">運営管理画面</span> 7件</h3><article class="chg"><div class="chg-h"><span class="chg-n">6</span><span class="tag ops">運営管理画面</span><span class="chg-k">画面</span><h3>メニュー「請求・支払」を独立(運営6メニュー)</h3></div><div class="chg-ba"><div class="chg-b"><span>変更前</span><p>「ギフト」メニュー内のタブ「ギフト費用」</p></div><div class="chg-arrow">→</div><div class="chg-a"><span>変更後</span><p>独立したメニュー「請求・支払」。ビジネスへの月次請求(確定・見込み)と、デジコへの月次支払を表示</p></div></div><div class="chg-f"><div class="chg-links"><a href="cvboost-admin-ja/gift-cost.html">請求・支払 →</a></div></div></article><article class="chg"><div class="chg-h"><span class="chg-n">7</span><span class="tag ops">運営管理画面</span><span class="chg-k">ルール</span><h3>請求の考え方:付与時にビジネスへ請求、デジコへは交換分の合計を支払い</h3></div><div class="chg-ba"><div class="chg-b"><span>変更前</span><p>交換時に、使われたポイントを広告主別に配分してギフト費用を請求</p></div><div class="chg-arrow">→</div><div class="chg-a"><span>変更後</span><p>ビジネスへの請求は付与時(付与ポイント × 1円 + サービス料)。サービス料率はビジネスの作成・編集画面で運営が設定(初期値20%、変更は翌月の請求から)。デジコへの支払いは交換ポイントの合計のみ管理</p></div></div><div class="chg-f"><div class="chg-links"><a href="cvboost-admin-ja/advertiser-new.html">ビジネス作成 →</a><a href="cvboost-admin-ja/gift-cost.html">請求・支払 →</a></div></div></article><article class="chg"><div class="chg-h"><span class="chg-n">8</span><span class="tag ops">運営管理画面</span><span class="chg-k">画面・ルール</span><h3>ギフト交換履歴・参加者詳細:広告主別の内訳を削除</h3></div><div class="chg-ba"><div class="chg-b"><span>変更前</span><p>交換ごとに広告主別の差し引き内訳を表示し、広告主で絞り込み</p></div><div class="chg-arrow">→</div><div class="chg-a"><span>変更後</span><p>ウォレット残高(1つ)から交換し、広告主別の内訳は持たない。有効期限(180日)の管理のため、古いポイントから充当する処理は内部で継続。広告主別の内訳が必要な場合は、ビジネス詳細からCSVで出力(12/09)</p></div></div><div class="chg-f"><div class="chg-links"><a href="cvboost-admin-ja/redemptions.html">ギフト交換履歴 →</a><a href="cvboost-admin-ja/member-detail.html">参加者詳細 →</a></div></div></article><article class="chg"><div class="chg-h"><span class="chg-n">9</span><span class="tag ops">運営管理画面</span><span class="chg-k">画面</span><h3>キャンペーン一覧(新規):全ビジネスのキャンペーンを閲覧・編集</h3></div><div class="chg-ba"><div class="chg-b"><span>変更前</span><p>運営はビジネスのキャンペーンを閲覧・編集できない</p></div><div class="chg-arrow">→</div><div class="chg-a"><span>変更後</span><p>「キャンペーン状況 › キャンペーン一覧」から、ビジネス画面を<b>運営モード</b>で開いて閲覧・編集。運営の変更は変更履歴に「運営」として記録</p></div></div><div class="chg-f"><div class="chg-links"><a href="cvboost-admin-ja/campaigns.html">キャンペーン一覧 →</a></div><div class="chg-conf"><b>決定</b>理由入力は必須。ビジネスへの通知は今後の機能</div></div></article><article class="chg"><div class="chg-h"><span class="chg-n">10</span><span class="tag ops">運営管理画面</span><span class="chg-k">画面</span><h3>参加者検索:ビジネスの成果確認と同じ表示に</h3></div><div class="chg-ba"><div class="chg-b"><span>変更前</span><p>参加者名・参加キャンペーン数・承認件数・ポイントのみ</p></div><div class="chg-arrow">→</div><div class="chg-a"><span>変更後</span><p>参加者ごとに1行(参加者ID・LINE名・ビジネス・参加日・承認CV・ウォレット残高・交換済み・最終交換日・状態)。行を開くとビジネス別の成果とギフト交換履歴。成果の承認・却下は各ビジネスが行い、運営は運営モードで対応。ビジネス・ギフト交換有無・状態・参加日で絞り込み、並べ替え</p></div></div><div class="chg-f"><div class="chg-links"><a href="cvboost-admin-ja/members.html">参加者検索 →</a></div></div></article><article class="chg"><div class="chg-h"><span class="chg-n">11</span><span class="tag ops">運営管理画面</span><span class="chg-k">画面・ルール</span><h3>参加者の利用停止・再開(新規)</h3></div><div class="chg-ba"><div class="chg-b"><span>変更前</span><p>なし</p></div><div class="chg-arrow">→</div><div class="chg-a"><span>変更後</span><p>不正が疑われる参加者を運営が停止(理由は運営内のみ表示)。停止中はギフト交換ができない。キャンペーン参加・成果の記録は続き、ポイントも残る</p></div></div><div class="chg-f"><div class="chg-links"><a href="cvboost-admin-ja/members.html">参加者検索 →</a></div><div class="chg-conf"><b>決定</b>停止中は交換のみ不可。参加者への通知は今後の機能</div></div></article><article class="chg"><div class="chg-h"><span class="chg-n">12</span><span class="tag ops">運営管理画面</span><span class="chg-k">画面</span><h3>キャンペーン状況:「対応が必要な項目」を削除</h3></div><div class="chg-ba"><div class="chg-b"><span>変更前</span><p>状況画面の上部に対応が必要な項目の一覧</p></div><div class="chg-arrow">→</div><div class="chg-a"><span>変更後</span><p>削除(各キャンペーンの状況のみ表示)</p></div></div><div class="chg-f"><div class="chg-links"><a href="cvboost-admin-ja/dashboard.html">キャンペーン状況 →</a></div></div></article><h3 class="chg-g"><span class="tag p1">仕様・見積</span> 1件</h3><article class="chg"><div class="chg-h"><span class="chg-n">13</span><span class="tag p1">仕様・見積</span><span class="chg-k">見積</span><h3>見積工数の見直し:96人日(4.8人月)</h3></div><div class="chg-ba"><div class="chg-b"><span>変更前</span><p>基本111人日 + 予備15%(17人日) = 約128人日</p></div><div class="chg-arrow">→</div><div class="chg-a"><span>変更後</span><p>基本84人日 + 予備約15%(12人日) = <b>96人日(4.8人月、1人月=20人日)</b>。開発2名で12月〜2月の約2.5か月。リリース段階(β1・β2・正式版)と時期は変更なし</p></div></div><div class="chg-f"><div class="chg-links"><a href="#ans-7" onclick="var d=document.getElementById('ans-7');if(d)d.open=true">7. 範囲・見積・スケジュール ↓</a></div></div></article>
+<p class="chg-note">仕様書の該当箇所(下の「フェーズ1 仕様更新」)にも反映済みです。</p>
+</section>
+<h2>サンプルデータ</h2>
+<p class="sub">各画面は、以下の共通サンプルデータで表示しています。</p>
+<div class="cast">
+<div><span class="tag adv">ビジネス</span><b>ビジネス1</b>担当:ビジネス管理者(オーナー)· CV Boost を使ってキャンペーンを運用</div>
+<div><span class="tag adv">キャンペーン</span><b>冬の特別キャンペーン(C001)</b>広告主1 · Winter Care 保湿クリーム 50ml · 1注文500pt · LINEは広告主1のOA(パターンB)</div>
+<div><span class="tag med">媒体</span><b>Hana Beauty ほか</b>アカウントなし。ビジネスが発行した計測URLで紹介</div>
+<div><span class="tag mem">参加者</span><b>佐藤 健太</b>12/01に参加 · ORD-871承認 +500 · RD-0021でデジコ交換</div>
+</div>
+<h2>利用の流れ</h2>
+<p class="sub">キャンペーン作成からギフト交換までの流れです。各行から該当画面を開けます。右側は提供予定の段階です。</p>
+<div class="legend">提供段階:<span class="tag p1">β1 12月末</span><span class="tag p2">β2 1月末</span><span class="tag p4">正式版 2月末</span><span class="tag p3">フェーズ2</span></div>
+<div class="steps">
+<a class="step" href="cvboost-advertiser-ja/campaign-new.html"><span class="tag adv who">ビジネス</span><div><div class="t">キャンペーンを作成</div><div class="d">計測方法(ASP/タグ/API/CSV)とLINE OAを選び、広告主名・商品・固定ポイント・LPを設定</div></div><div class="ph"><span class="tag p1">β1</span></div></a>
+<a class="step" href="cvboost-advertiser-ja/campaigns.html"><span class="tag adv who">ビジネス</span><div><div class="t">媒体を追加して計測URLを発行</div><div class="d">キャンペーン作成後、一覧の「媒体数」列の編集ボタンから追加し、詳細ボタンでURLをコピー。媒体アカウントなし(CSV一括発行も可)</div></div><div class="ph"><span class="tag p1">β1</span></div></a>
+<a class="step" href="cvboost-advertiser-ja/line-messages.html"><span class="tag adv who">ビジネス</span><div><div class="t">LINE設定</div><div class="d">広告主のOAを登録・接続確認(パターンB)。通知メッセージの設定</div></div><div class="ph"><span class="tag p1">β1</span><span class="tag p4">正式版</span></div></a>
+<a class="step" href="cvboost-member-ja/lp-a.html?state=guest"><span class="tag mem who">参加者</span><div><div class="t">媒体URLからキャンペーンLPを開く</div><div class="d">規約に同意して「LINEで参加する」(テーマA。テーマBは下の「参加者」から)</div></div><div class="ph"><span class="tag p1">β1</span></div></a>
+<a class="step" href="cvboost-member-ja/line-consent.html?theme=a"><span class="tag mem who">参加者</span><div><div class="t">LINEログイン・友だち追加</div><div class="d">権限に同意し、キャンペーンのOAを友だち追加(任意)</div></div><div class="ph"><span class="tag p1">β1</span></div></a>
+<a class="step" href="cvboost-member-ja/lp-a.html?state=joined&amp;from=line"><span class="tag mem who">参加者</span><div><div class="t">参加済み画面から購入</div><div class="d">LINE連携後は自動でLPに戻り参加状況を表示。「今すぐ購入」で商品ページを新しいタブで開く(click_id付き)</div></div><div class="ph"><span class="tag p1">β1</span></div></a>
+<a class="step" href="cvboost-member-ja/shop.html?cvb_click_id=c_8f2a1d"><span class="tag mem who">参加者</span><div><div class="t">購入先ページ → サンクスページ</div><div class="d">click_idを引き継いで購入。サンクスページからキャンペーンページ・LINEへ戻れる</div></div><div class="ph"><span class="tag p1">β1</span></div></a>
+<a class="step" href="cvboost-member-ja/lp-a.html?state=returned"><span class="tag mem who">参加者</span><div><div class="t">購入後にキャンペーンページへ戻る</div><div class="d">「おかえりなさい」と受け付けた注文を表示。別ブラウザで開いた場合はLINEでワンタップ確認(パスワード不要)</div></div><div class="ph"><span class="tag p1">β1</span></div></a>
+<a class="step" href="cvboost-member-ja/line-chat.html"><span class="tag mem who">参加者</span><div><div class="t">LINEトーク・リッチメニュー</div><div class="d">参加・注文受付・付与の通知からキャンペーン/購入/ウォレットへ。URL保存や日付のメモは不要</div></div><div class="ph"><span class="tag p1">β1</span></div></a>
+<a class="step" href="cvboost-advertiser-ja/one-stop-integration.html"><span class="tag adv who">ビジネス</span><div><div class="t">成果(CV)の計測</div><div class="d">β1はCSV。タグ・APIはβ2、ASPは正式版</div></div><div class="ph"><span class="tag p1">β1</span><span class="tag p2">β2</span><span class="tag p4">正式版</span></div></a>
+<a class="step" href="cvboost-advertiser-ja/results.html"><span class="tag adv who">ビジネス</span><div><div class="t">成果確認・承認</div><div class="d">参加者ごとに購入・承認状況とポイントを確認。佐藤 健太さんの未確定の注文を承認 → 500pt付与・LINE通知</div></div><div class="ph"><span class="tag p1">β1</span></div></a>
+<a class="step" href="cvboost-member-ja/wallet.html"><span class="tag mem who">参加者</span><div><div class="t">ポイントウォレット</div><div class="d">保有1,300pt(広告主1 1,000 · Brand B 300)· 有効期限は最後の獲得から180日</div></div><div class="ph"><span class="tag p1">β1</span></div></a>
+<a class="step" href="cvboost-member-ja/exchange.html"><span class="tag mem who">参加者</span><div><div class="t">デジコに交換</div><div class="d">最低交換ポイントなし(1pt単位)。1,000ptを交換 → 確認 → 完了(RD-0021)。発行中・エラーの画面もあり</div></div><div class="ph"><span class="tag p2">β2</span></div></a>
+<a class="step" href="cvboost-admin-ja/advertisers.html"><span class="tag ops who">運営</span><div><div class="t">ビジネス管理</div><div class="d">ビジネスの登録・停止、利用可能なASPの割り当て、LINE OAの代行登録</div></div><div class="ph"><span class="tag p1">β1</span></div></a>
+<a class="step" href="cvboost-admin-ja/dashboard.html"><span class="tag ops who">運営</span><div><div class="t">キャンペーン状況</div><div class="d">ビジネス別のファネル・付与ポイント、全ビジネスのキャンペーン一覧(閲覧・編集)、参加者検索</div></div><div class="ph"><span class="tag p1">β1</span></div></a>
+<a class="step" href="cvboost-admin-ja/redemptions.html"><span class="tag ops who">運営</span><div><div class="t">ギフト</div><div class="d">デジコの発行状況(処理中・失敗の対応)</div></div><div class="ph"><span class="tag p2">β2</span></div></a>
+<a class="step" href="cvboost-admin-ja/gift-cost.html"><span class="tag ops who">運営</span><div><div class="t">請求・支払</div><div class="d">ビジネスへの月次請求とデジコへの支払</div></div><div class="ph"><span class="tag p2">β2</span></div></a>
+<a class="step" href="cvboost-admin-ja/line-messages.html"><span class="tag ops who">運営</span><div><div class="t">LINE</div><div class="d">CV Boost公式LINEと登録済みOAの一覧・停止、送信ログ</div></div><div class="ph"><span class="tag p1">β1</span></div></a>
+<a class="step" href="cvboost-admin-ja/settings.html"><span class="tag ops who">運営</span><div><div class="t">共通設定</div><div class="d">ポイントルール(180日・最低交換なし)、タグ・API共通設定、ASP接続テンプレート</div></div><div class="ph"><span class="tag p1">β1</span><span class="tag p4">正式版</span></div></a>
+</div>
+<section id="answer">
+<div class="ans-head"><div><h2>フェーズ1 仕様更新</h2><p class="sub">ご依頼内容を反映した変更点・計測方式・LINE・Wallet・処理フロー・スケジュールです。<span class="ans-meta">2026/11/20 更新</span></p></div>
+<div class="ans-tools"><button type="button" onclick="document.querySelectorAll('.ans-sec').forEach(function(d){d.open=true})">すべて開く</button><button type="button" onclick="document.querySelectorAll('.ans-sec').forEach(function(d){d.open=false})">すべて閉じる</button></div></div>
+<nav class="ans-toc" aria-label="仕様更新の目次"><a href="#ans-0" onclick="document.getElementById('ans-0').open=true">概要</a><a href="#ans-1" onclick="document.getElementById('ans-1').open=true">1. 画面・メニュー一覧と変更一覧</a><a href="#ans-2" onclick="document.getElementById('ans-2').open=true">2. 計測方式（ASP／タグ／API／CSV）</a><a href="#ans-3" onclick="document.getElementById('ans-3').open=true">3. キャンペーンごとのLINEアカウント</a><a href="#ans-4" onclick="document.getElementById('ans-4').open=true">4. Walletの本人確認と方式比較</a><a href="#ans-5" onclick="document.getElementById('ans-5').open=true">5. 処理フローとID</a><a href="#ans-6" onclick="document.getElementById('ans-6').open=true">6. 特許確認の影響範囲と先行開発</a><a href="#ans-7" onclick="document.getElementById('ans-7').open=true">7. 範囲・見積・スケジュール</a><a href="#ans-8" onclick="document.getElementById('ans-8').open=true">8. 未確定事項（確認中）</a></nav>
+<details class="ans-sec" id="ans-0" open><summary>概要</summary><div class="ans-body"><p>ご依頼内容(2026/11)を反映したフェーズ1の仕様更新です。対象範囲は約96人日（4.8人月）、開発2名体制で12月〜2月の約2.5か月です。11月は修正モック・仕様・処理フロー資料・確定見積を提供し、実動作する機能はβ1・β2・正式版の3段階でリリースします。</p>
+<ul>
+<li>見積は、AI開発支援ツールを活用するシニアエンジニアの作業量（1人日＝8時間、1人月＝20人日）です。PM・デザイン・インフラ費用は含みません。</li>
+<li>日程は開発2名、本仕様の合意後に着手する前提です。体制が変わる場合は再提示します。</li>
+<li>本ポータルの画面は固定データによるモックです。実際に動作するのは、第7章の各リリースで「実稼働」と記載した機能です。</li>
+<li>特許確認の対象処理は、第5・6章で切り分けています。確認結果に応じて仕様と見積を更新します。</li>
+</ul></div></details>
+<details class="ans-sec" id="ans-1"><summary>1. 画面・メニュー一覧と変更一覧</summary><div class="ans-body"><p>フェーズ1は「運営管理画面6メニュー・ビジネス画面4メニュー・参加者画面」の3つで構成し、メディア画面は提供しません(フェーズ2で検討)。</p>
+<h3>用語</h3>
+<div class="ans-tw"><table>
+<thead>
+<tr>
+<th>用語</th>
+<th>意味</th>
+<th>旧版の表記</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ビジネス（アカウント）</td>
+<td>CV Boostを利用してキャンペーンを運用する企業（ASP、キャスティング会社、メーカー等）</td>
+<td>広告主</td>
+</tr>
+<tr>
+<td>広告主</td>
+<td>キャンペーンの対象商品・ブランドの保有者。ビジネス自身の場合も、別企業の場合もある</td>
+<td>（広告主と同一視）</td>
+</tr>
+<tr>
+<td>運用担当者</td>
+<td>ビジネスアカウントにログインする社員（オーナー／スタッフ）</td>
+<td>ユーザー</td>
+</tr>
+<tr>
+<td>参加者</td>
+<td>LINEでキャンペーンに参加し、ポイントを受け取る一般利用者</td>
+<td>会員</td>
+</tr>
+<tr>
+<td>メディア</td>
+<td>キャンペーンを紹介するメディア・インフルエンサー。フェーズ1ではアカウントを持たず、計測URLの配布先としてのみ登場</td>
+<td>メディア</td>
+</tr>
+</tbody>
+</table></div>
+<h3>運営管理画面（6メニュー）</h3>
+<div class="ans-tw"><table>
+<thead>
+<tr>
+<th>メニュー</th>
+<th>主な内容</th>
+<th>旧版からの変更</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ビジネスアカウント</td>
+<td>登録・編集・停止、オーナー招待、利用可能な外部ASPの割当</td>
+<td>「広告主」を改称。計測方式の固定設定を廃止</td>
+</tr>
+<tr>
+<td>キャンペーン状況</td>
+<td>実施中キャンペーンの参加・成果・付与・予算、全ビジネスのキャンペーン一覧と閲覧・編集（運営モード）、参加者検索（ビジネス画面の成果確認と同じ参加者中心の表示。ビジネス・ウォレット残高・交換済み・状態を表示し、行を開くとビジネス別の成果とギフト交換履歴。成果の承認・却下は行わず、必要時は運営モードで開く。不正が疑われる参加者の利用停止・再開）</td>
+<td>ダッシュボード・会員を統合。キャンペーン一覧を追加</td>
+</tr>
+<tr>
+<td>ギフト</td>
+<td>デジコ連携設定、交換履歴（発行中・失敗・結果不明の対応）。交換はウォレット残高から行い、ビジネス別の内訳は持たない</td>
+<td>「広告主」列・絞り込みを削除</td>
+</tr>
+<tr>
+<td>請求・支払</td>
+<td>ビジネスへの月次請求（付与ポイント×1円＋サービス料）と見込み、デジコへの月次支払（交換ポイントの合計）</td>
+<td>「ギフト費用」を独立したメニューに変更し改称</td>
+</tr>
+<tr>
+<td>LINE</td>
+<td>CV Boost公式アカウント（リッチメニュー、既定メッセージ）、連携済み広告主アカウントの一覧・接続状態・停止、送信ログ</td>
+<td>LINEメッセージを拡張</td>
+</tr>
+<tr>
+<td>共通設定</td>
+<td>外部ASPの接続テンプレート（第2章）、タグ・APIの共通設定、ポイントルール、運営ユーザー</td>
+<td>外部ASP・共通設定を統合。「メディア」メニューは削除</td>
+</tr>
+</tbody>
+</table></div>
+<h3>運営によるキャンペーンの閲覧・編集</h3>
+<p>運営は、全ビジネスのキャンペーンを「キャンペーン状況 › キャンペーン一覧」から閲覧・編集できます。</p>
+<ul>
+<li>「表示」「編集」は、ビジネス画面を運営モードで開きます（画面上部に運営モードの表示）。ビジネスと同じ画面・同じ入力ルールで操作するため、画面を二重に作りません。</li>
+<li>運営が保存する際は変更理由を必須とし、変更履歴に「運営」として記録します。履歴はビジネス側のキャンペーン詳細にも表示します(担当者への通知は今後の機能)。</li>
+<li>実施中にロックされる項目（キャンペーンコード、開始日、計測方式など）は、運営でも同じルールを適用します。</li>
+<li>APIキーの発行・無効化など、ビジネスのオーナー権限の操作は運営モードでは行いません。</li>
+</ul>
+<h3>ビジネス画面（4メニュー）</h3>
+<div class="ans-tw"><table>
+<thead>
+<tr>
+<th>メニュー</th>
+<th>主な内容</th>
+<th>旧版からの変更</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>キャンペーン</td>
+<td>作成・編集、広告主名、LP、条件・定額ポイント、計測方式（ASP／タグ／API／CSV）、LINEアカウント選択、公開設定。作成後、一覧の「媒体数」列の編集ボタンで媒体名を入力すると計測URLを自動発行。詳細ボタンからURLをコピーして媒体に渡す</td>
+<td>ASP専用／ワンストップ専用の作成画面を1つに統合。LINE選択と広告主名を追加。媒体の設定は作成フォームから外し、作成後に一覧から追加</td>
+</tr>
+<tr>
+<td>成果確認</td>
+<td>参加者別の成果（参加者ごとの購入・承認状況・受け取ったポイント、明細から承認・却下）、キャンペーン・媒体での絞り込み、CSV取込、月別のご利用金額（付与ポイントと請求見込み）</td>
+<td>キャンペーン詳細の成果タブと「会員」メニューを統合</td>
+</tr>
+<tr>
+<td>LINE設定</td>
+<td>利用可能なLINEアカウントの登録・接続テスト、メッセージ設定、送信状況</td>
+<td>LINEメッセージにアカウント登録を追加</td>
+</tr>
+<tr>
+<td>アカウント設定</td>
+<td>企業情報、運用担当者と権限、タグ・click_idパラメータ、広告主ごとのAPIキーと許可ドメイン、ASPアカウント情報</td>
+<td>プロフィール・ユーザー・ワンストップ連携を統合。「メディア応募」「会員」メニューは削除</td>
+</tr>
+</tbody>
+</table></div>
+<h3>参加者画面</h3>
+<div class="ans-tw"><table>
+<thead>
+<tr>
+<th>画面</th>
+<th>主な内容</th>
+<th>旧版からの変更</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>キャンペーンページ</td>
+<td>エントリー（LINE参加）と購入先への移動を分けた構成。戻ったときに参加状況・自分の成果を表示</td>
+<td>テーマA/Bを活用し、参加状況の復帰導線を追加</td>
+</tr>
+<tr>
+<td>LINE連携</td>
+<td>LINEログイン・同意、友だち追加。CV Boost用のメール・パスワード登録はなし</td>
+<td>パターンBでの認証手順を第4章の方式に合わせる</td>
+</tr>
+<tr>
+<td>Wallet</td>
+<td>保有ポイント、有効期限、広告主別の獲得内訳、履歴</td>
+<td>有効期限（180日）を表示。「無期限」を削除</td>
+</tr>
+<tr>
+<td>交換</td>
+<td>デジコ交換（入力・確認・完了・発行中・失敗）</td>
+<td>最低交換ポイントなし(1ポイントから交換可)</td>
+</tr>
+</tbody>
+</table></div>
+<h3>メディア画面</h3>
+<p>フェーズ1では提供しません（ログイン、案件検索、応募、ダッシュボード）。メディア別の計測URL発行と成果の識別は、ビジネス画面の「キャンペーン」「成果確認」で提供します。</p></div></details>
+<details class="ans-sec" id="ans-2"><summary>2. 計測方式（ASP／タグ／API／CSV）</summary><div class="ans-body"><p>4方式とも「click_idで参加者・キャンペーン・メディアを特定し、成果IDで重複を防ぐ」共通の受付処理に集約します。方式ごとの差は「どこから、どの形式で届くか」だけで、組み合わせ（タグで成果発生、API／CSVで承認）も可能です。</p>
+<h3>計測URLとclick_id</h3>
+<ul>
+<li>ビジネスはキャンペーン作成後、キャンペーン一覧の「媒体数」列から媒体を追加してメディア別計測URLを発行し、メディアに渡します（例：<code>https://cvboost.jp/c/C001?m=7K3QX2PA</code>）。メディア側のログイン・応募は不要です。CSVでの一括発行も可能です。</li>
+<li>参加者が「今すぐ購入」を押すたびに、CV Boostが <strong>click_id</strong> を発行し、購入先URL（ASP方式ではASPの計測URL）に付与します。click_id にはキャンペーン・参加者・メディアが紐づきます。MTGメモの check_id は click_id に統一します。</li>
+<li>重複防止：成果は「キャンペーン＋成果ID（注文ID等）」で1件とし、再送・再取込はステータス更新のみとします。ポイント付与は成果1件につき1回で、二重付与はデータベースで防ぎます。</li>
+</ul>
+<h3>方式別の対応</h3>
+<div class="ans-tw"><table>
+<thead>
+<tr>
+<th>方式</th>
+<th>成果の受け方</th>
+<th>承認情報の受け方</th>
+<th>導入先の作業</th>
+<th>工数（人日）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CSV</td>
+<td>ビジネス画面からアップロード（conversion_id, click_id, occurred_at, value）</td>
+<td>同じCSVの status・reason 列、または画面で承認</td>
+<td>click_id を注文データに保存し、CSVに出力</td>
+<td>2</td>
+</tr>
+<tr>
+<td>タグ</td>
+<td>購入完了ページのタグから受信（常に「未確定」）</td>
+<td>API・CSV・画面のいずれか。タグは公開コードのため自動承認しない</td>
+<td>計測タグを全ページ、CVタグを完了ページに1回設置。許可ドメイン登録</td>
+<td>5</td>
+</tr>
+<tr>
+<td>API</td>
+<td>外部システムから POST（広告主ごとのAPIキーで認証）</td>
+<td>同じAPIで status を送信</td>
+<td>click_id の保存、API呼び出しの開発</td>
+<td>3</td>
+</tr>
+<tr>
+<td>ASP連携</td>
+<td>ASPからのポストバック</td>
+<td>ASPの承認・却下ポストバック</td>
+<td>ASP管理画面でポストバックURLを設定、案件ID等を入力</td>
+<td>共通枠と初回ASP 6、追加ASP 1社あたり2〜4</td>
+</tr>
+</tbody>
+</table></div>
+<h3>共通化できる部分（タグの貼り替え不要）</h3>
+<div class="ans-tw"><table>
+<thead>
+<tr>
+<th>レベル</th>
+<th>設定する人</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>運営（共通設定）</td>
+<td>CV Boost</td>
+<td>ASPごとの接続テンプレート（追加入力項目、リンク形式、ポストバックの読み方、認証）</td>
+</tr>
+<tr>
+<td>ビジネスアカウント</td>
+<td>運用担当者</td>
+<td>タグ1セット、click_idパラメータ名、ASPのアカウント情報</td>
+</tr>
+<tr>
+<td>広告主</td>
+<td>運用担当者（オーナー）</td>
+<td>APIキー、タグの許可ドメイン</td>
+</tr>
+<tr>
+<td>キャンペーン</td>
+<td>運用担当者</td>
+<td>計測方式の選択、利用ASPと案件ID等（テンプレートで指定された項目）</td>
+</tr>
+</tbody>
+</table></div>
+<p>タグはアカウントで1セットだけ設置し、キャンペーンはclick_idで判別するため、キャンペーンごとの貼り替えは不要です。</p>
+<h3>APIキーと許可ドメインは広告主ごと</h3>
+<p>1つのビジネスが複数の広告主のキャンペーンを運用するため、APIキーと許可ドメインは広告主ごとに管理します。キャンペーンごとには発行しません（広告主のシステムは複数のキャンペーンに同じキーで送信できます）。</p>
+<ul>
+<li>送信時、キーの広告主と、click_id が示すキャンペーンの広告主が一致しない場合は拒否します。他の広告主のキャンペーンへのCV送信・ステータス変更を防ぎます。</li>
+<li>タグも同様に、許可ドメインの広告主と一致しないキャンペーンのCVは記録しません。</li>
+<li>キーが漏えいした場合の影響は、その広告主のキャンペーンだけです。他の広告主のキーはそのまま使えます。</li>
+<li>再発行時は旧キーを7日間有効とし、送信側のシステムを停止せずに切り替えられます。漏えいの疑いがある場合は即時に無効化できます。</li>
+<li>キーの発行・無効化はオーナーのみ。キーの全体は発行時に一度だけ表示します。</li>
+<li>CSVはログインした運用担当者が画面から取り込むため、APIキーは使いません（自社のキャンペーンかどうかを取込時に確認）。</li>
+</ul>
+<h3>ASP連携の接続先ごとの差分</h3>
+<p>ASPはパラメータ名・ステータス値・ポストバック形式・認証方式が異なります。この差は運営の「接続テンプレート」で吸収し、追加は設定作業が中心です。ポストバックを送らずCV Boostから取得する形式や、署名等の独自認証があるASPは個別開発（1社2〜4人日）となります。接続先ASPが決まり次第、ASPの仕様書を確認して差分を明記します。</p>
+<h3>導入先で必要な作業（URL発行だけでは計測できない点）</h3>
+<ol>
+<li>購入先ページで click_id パラメータがリダイレクト等で消えないことの確認</li>
+<li>click_id の保持：タグなら計測タグを設置、CSV・APIなら注文データに保存（カートシステムの機能または開発）</li>
+<li>成果通知：CVタグの設置（注文ID・金額の変数を設定）、またはAPI送信・CSV作成、またはASPでのポストバック設定</li>
+<li>承認・却下：確定期限までに画面・CSV・APIのいずれかで判定</li>
+<li>テスト：テストCVで受信を確認</li>
+</ol>
+<p>決済ページが別ドメイン（カートASP等）の場合や、Safariでのクッキー保持期間の制限により、タグ方式では一部の成果を拾えない可能性があります。タグは技術検証の上で提供し、保持できない条件を明示します。</p></div></details>
+<details class="ans-sec" id="ans-3"><summary>3. キャンペーンごとのLINEアカウント</summary><div class="ans-body"><p>使用するLINE公式アカウントはキャンペーンごとに選択でき、同じビジネスが異なる広告主のアカウントを使い分けられます。設定は「登録・管理・選択」の3層に分けます。</p>
+<div class="ans-tw"><table>
+<thead>
+<tr>
+<th>層</th>
+<th>画面</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>登録</td>
+<td>ビジネス：LINE設定</td>
+<td>広告主アカウントのLINEログインチャネル・Messaging APIチャネルを登録し、接続テストを行う（運営が代行登録も可能）</td>
+</tr>
+<tr>
+<td>管理</td>
+<td>運営：LINE</td>
+<td>CV Boost公式アカウントの設定、連携済みアカウントの一覧・接続状態・利用中キャンペーン・停止</td>
+</tr>
+<tr>
+<td>選択</td>
+<td>ビジネス：キャンペーン</td>
+<td>「CV Boost公式（パターンA）」または登録済みの広告主アカウント（パターンB）を選択</td>
+</tr>
+</tbody>
+</table></div>
+<h3>権限と接続情報の管理</h3>
+<ul>
+<li>接続情報（チャネルシークレット・アクセストークン）は暗号化して保存し、登録後は画面に表示しません。</li>
+<li>登録・変更できるのは、ビジネスのオーナー権限と運営のみとします。</li>
+<li>他のビジネスが登録したアカウントは表示・選択できません。同じ広告主アカウントを複数ビジネスで使う場合の許諾方法は確認中です(第8章)。</li>
+</ul>
+<h3>既存アカウント・ツールとの併用条件（パターンB）</h3>
+<div class="ans-tw"><table>
+<thead>
+<tr>
+<th>項目</th>
+<th>条件・影響</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>チャネル構成</td>
+<td>LINEログインチャネルが公式アカウントと同じプロバイダーにあり、リンク設定されていること（友だち追加の案内に必要）</td>
+</tr>
+<tr>
+<td>Webhook</td>
+<td>Messaging APIのWebhook URLは1チャネル1つ。既存ツールが使用中ならCV BoostはWebhookを使わず、友だち状態はLINEログイン時に取得します。プッシュ送信は可能です</td>
+</tr>
+<tr>
+<td>リッチメニュー</td>
+<td>CV Boostから広告主のリッチメニューは上書きしません。WalletのURLを提供し、広告主側のメニューやメッセージに設置していただく形を基本とします</td>
+</tr>
+<tr>
+<td>送信通数</td>
+<td>広告主アカウントからの通知は、広告主のプランの送信通数に含まれます</td>
+</tr>
+<tr>
+<td>参加者ID</td>
+<td>プロバイダーが異なるとLINEユーザーIDも異なります。共通Walletとの対応づけは第4章の方式で行います</td>
+</tr>
+</tbody>
+</table></div>
+<p>パターンBは、実際の広告主アカウントでの技術検証（PoC）を経て提供します。</p></div></details>
+<details class="ans-sec" id="ans-4"><summary>4. Walletの本人確認と方式比較</summary><div class="ans-body"><p>参加者の本人確認は、常に「CV BoostのLINEログインチャネル」で行う全社共通Walletを採用します(案1)。パターンBでは広告主チャネルでの認証も必要になるため、初回の同意が2回になる点をPoCで検証します。</p>
+<h3>方式の比較</h3>
+<div class="ans-tw"><table>
+<thead>
+<tr>
+<th>観点</th>
+<th>案1：全社共通Wallet（推奨）</th>
+<th>案2：広告主（プロバイダー）別Wallet</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>本人の識別</td>
+<td>CV BoostのLINEログインで得たユーザーID（1人1ID）</td>
+<td>キャンペーンのLINEアカウント側のユーザーID</td>
+</tr>
+<tr>
+<td>残高</td>
+<td>全キャンペーン合算。まとまった額で交換しやすい</td>
+<td>広告主ごとに分かれ、少額が残りやすい</td>
+</tr>
+<tr>
+<td>パターンAの参加手順</td>
+<td>LINE同意1回</td>
+<td>LINE同意1回</td>
+</tr>
+<tr>
+<td>パターンBの参加手順</td>
+<td>CV Boostと広告主の同意各1回（初回のみ）</td>
+<td>LINE同意1回</td>
+</tr>
+<tr>
+<td>Walletの入口</td>
+<td>CV Boost公式のリッチメニュー＋通知内リンク</td>
+<td>広告主ごとのメニュー＋通知内リンク</td>
+</tr>
+<tr>
+<td>運営・管理</td>
+<td>請求は付与時にビジネスへ行うため、交換時の広告主別配分は不要（デジコへの支払総額のみ管理）</td>
+<td>広告主ごとに完結し、計算は単純</td>
+</tr>
+<tr>
+<td>追加工数</td>
+<td>3〜4人日（パターンBのID対応づけ含む）</td>
+<td>1〜2人日</td>
+</tr>
+</tbody>
+</table></div>
+<h3>他人のWalletを表示させない仕組み</h3>
+<ul>
+<li>WalletのURLには参加者を特定する情報を含めません。開くたびにLINEログイン（LINEアプリ内では自動）を行い、サーバーでIDトークンを検証して本人のWalletを表示します。</li>
+<li>通知に含めるリンクも共通のWallet URLとし、転送されても他人は開けません。</li>
+<li>異なる広告主アカウントのユーザーIDを自動で同一人物とはみなしません。対応づけは、本人が両方のLINEログインを完了したときだけ記録します。</li>
+</ul>
+<h3>追加登録を避ける方法</h3>
+<ul>
+<li>CV Boost用のメール・パスワード登録は設けず、LINEログインのみとします。</li>
+<li>参加状態とclick_idはURLとサーバー側で引き継ぎ、URL保存・コード転記・受取日の記憶を参加者に求めません。</li>
+<li>LINEアプリ内ブラウザと外部ブラウザはクッキーを共有しないため、外部ブラウザで戻った場合は再度LINEログインが必要になります。引き継げない条件は検証して一覧で提示します。</li>
+</ul>
+<h3>ポイントルールと交換処理</h3>
+<div class="ans-tw"><table>
+<thead>
+<tr>
+<th>項目</th>
+<th>仕様</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>有効期限</td>
+<td>最終付与日から180日。新たな付与で残高全体を延長（要確認）</td>
+</tr>
+<tr>
+<td>最終付与の取消時</td>
+<td>直前の付与日を基準に期限を再計算（要確認）</td>
+</tr>
+<tr>
+<td>交換単位</td>
+<td>最低交換ポイントなし、1ポイント単位（12/09決定）</td>
+</tr>
+<tr>
+<td>換算</td>
+<td>1ポイント＝1円のデジコ（要確認）</td>
+</tr>
+<tr>
+<td>交換の処理</td>
+<td>申請時にポイントを確保。成功で確定、失敗で返還。結果不明は「発行中」のまま保留し、デジコに照会してから確定または返還</td>
+</tr>
+<tr>
+<td>二重発行の防止</td>
+<td>交換IDを重複防止キーとしてデジコに送信。結果不明のまま返還・再発行はしない。運営は交換履歴から照会・対応</td>
+</tr>
+<tr>
+<td>費用の記録</td>
+<td>付与は付与日とキャンペーンを台帳へ記録。交換時は有効期限管理のため古いポイントから充当し、広告主別の配分はしない</td>
+</tr>
+</tbody>
+</table></div>
+<p>デジコのAPIが結果照会と重複防止キーに対応しているかは、デジコの仕様書で確認します。</p>
+<h3>請求と支払い</h3>
+<p>ビジネスへの請求はポイントを付与した時点、デジコへの支払いは参加者がギフトに交換した時点で発生します。</p>
+<div class="ans-tw"><table>
+<thead>
+<tr>
+<th>対象</th>
+<th>計算</th>
+<th>表示する画面</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ビジネスへの請求（確定）</td>
+<td>その月に付与したポイント × 1円 ＋ サービス料（ビジネスごとに運営が設定、初期値20%）。月末締め、翌月請求</td>
+<td>ビジネス：成果確認 › ご利用金額／運営：請求・支払</td>
+</tr>
+<tr>
+<td>請求見込み</td>
+<td>確定分に、承認待ちCVの付与予定ポイントを加えた額。却下・確定期限切れは対象外、予算待ちは付与されるまで含めない</td>
+<td>同上</td>
+</tr>
+<tr>
+<td>デジコへの支払い</td>
+<td>その月に参加者がギフトに交換したポイントの合計のみ（1pt = 1円、デジコの手数料は契約による）</td>
+<td>運営：請求・支払</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>サービス料率は、運営がビジネスの作成・編集画面で設定します（初期値20%）。変更は翌月の請求から適用します。</li>
+<li>デジコへの支払いは、その月に交換が成功したポイントの合計で管理します。どのビジネスが付与したポイントかは区別しません。</li>
+<li>付与済みで未交換のポイント（ウォレット残高）は、交換されるまでデジコへの支払いは発生しません。</li>
+<li>金額は税別。1pt = 1円・サービス料率20%は暫定です。</li>
+</ul></div></details>
+<details class="ans-sec" id="ans-5"><summary>5. 処理フローとID</summary><div class="ans-body"><p>媒体URLへのアクセスからギフト交換まで、現時点のフローは9ステップです。★は特許確認の対象で、結果により変更の可能性があります。</p>
+<h3>ID一覧</h3>
+<div class="ans-tw"><table>
+<thead>
+<tr>
+<th>ID</th>
+<th>発行元</th>
+<th>意味</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>campaign_id</td>
+<td>CV Boost</td>
+<td>キャンペーンID</td>
+</tr>
+<tr>
+<td>media_link_code</td>
+<td>CV Boost</td>
+<td>媒体ごとの計測URLに含まれるコード（<code>?m=</code>）</td>
+</tr>
+<tr>
+<td>participant_id</td>
+<td>CV Boost</td>
+<td>参加者の内部ID（Walletはこれに紐づく）</td>
+</tr>
+<tr>
+<td>line_user_id</td>
+<td>LINE</td>
+<td>プロバイダー単位のユーザーID。1人の参加者が複数持つ場合あり</td>
+</tr>
+<tr>
+<td>participation_id</td>
+<td>CV Boost</td>
+<td>参加記録（キャンペーン×参加者、最初の媒体を保持）</td>
+</tr>
+<tr>
+<td>click_id</td>
+<td>CV Boost</td>
+<td>「今すぐ購入」押下ごとに発行し、購入先URLに付与</td>
+</tr>
+<tr>
+<td>conversion_id</td>
+<td>導入企業／ASP</td>
+<td>成果ID（注文番号など）。キャンペーン内で一意</td>
+</tr>
+<tr>
+<td>cv_record_id</td>
+<td>CV Boost</td>
+<td>成果の内部記録ID</td>
+</tr>
+<tr>
+<td>ledger_entry_id</td>
+<td>CV Boost</td>
+<td>ポイント台帳の明細ID（付与・交換・調整）</td>
+</tr>
+<tr>
+<td>exchange_id</td>
+<td>CV Boost</td>
+<td>交換ID。デジコへの重複防止キーを兼ねる</td>
+</tr>
+<tr>
+<td>notification_id</td>
+<td>CV Boost</td>
+<td>LINE通知の送信ログID（重複送信防止キー付き）</td>
+</tr>
+</tbody>
+</table></div>
+<h3>処理ステップ</h3>
+<div class="ans-tw"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>ステップ</th>
+<th>処理</th>
+<th>使用・記録するID</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>媒体URLアクセス</td>
+<td>キャンペーンページを表示し、URLとセッションで媒体コードを保持</td>
+<td>campaign_id, media_link_code</td>
+</tr>
+<tr>
+<td>2 ★</td>
+<td>参加（LINE連携）</td>
+<td>LINEログインでIDを取得、既存参加者と紐づけまたは新規作成、参加記録と友だち状態を保存</td>
+<td>line_user_id → participant_id, participation_id</td>
+</tr>
+<tr>
+<td>3</td>
+<td>購入ボタン</td>
+<td>click_idを発行・記録し、購入ページ（またはASPの計測URL）へ遷移</td>
+<td>click_id（キャンペーン・参加者・媒体に紐づく）</td>
+</tr>
+<tr>
+<td>4</td>
+<td>成果計測</td>
+<td>タグ／API／CSV／ASPで成果を受信、click_idからキャンペーン・参加者・媒体を特定し未確定で記録、重複は無視</td>
+<td>click_id, conversion_id → cv_record_id</td>
+</tr>
+<tr>
+<td>5 ★</td>
+<td>成果承認</td>
+<td>ステータス受信（画面／CSV／API／ASP）→承認→予算確認（不足時は予算待ち）</td>
+<td>cv_record_id</td>
+</tr>
+<tr>
+<td>6 ★</td>
+<td>ポイント付与</td>
+<td>台帳に記帳（成果ごとに1回）、有効期限を更新、ビジネスへの請求対象として記録</td>
+<td>cv_record_id → ledger_entry_id（participant_id）</td>
+</tr>
+<tr>
+<td>7 ★</td>
+<td>通知</td>
+<td>キャンペーンのOAからWalletリンク付きLINEメッセージを送信、ログ記録</td>
+<td>line_user_id（OAのプロバイダー）, notification_id</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Wallet表示</td>
+<td>LINEログイン→参加者を特定→残高・期限・履歴を表示</td>
+<td>line_user_id → participant_id</td>
+</tr>
+<tr>
+<td>9</td>
+<td>ギフト交換</td>
+<td>exchange_idを発行しポイントを仮押さえ→デジコ呼び出し（重複防止キー＝exchange_id）→成功で確定／失敗で戻し／不明は保留して照会</td>
+<td>exchange_id, ledger_entry_id</td>
+</tr>
+</tbody>
+</table></div>
+<p>★のステップ（2・5・6・7）と、付与・確定・ギフト発行を承認時に行うかWallet表示時に行うかは、弁理士の確認結果を受けて確定します。</p></div></details>
+<details class="ans-sec" id="ans-6"><summary>6. 特許確認の影響範囲と先行開発</summary><div class="ans-body"><p>画面整理・キャンペーン管理・計測受信は特許確認と並行して先行開発できます。影響を受けるのは「参加時の取得情報、IDの対応づけ、承認後の付与・確定・通知」で、この部分は差し替え可能な独立した処理として実装します。</p>
+<div class="ans-tw"><table>
+<thead>
+<tr>
+<th>区分</th>
+<th>対象</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>先行開発できる</td>
+<td>運営・ビジネス画面、認証と権限、キャンペーン管理、メディア別計測URL、LP、click_idの発行と購入先への遷移、成果受信（ASP・タグ・API・CSV）と重複防止、承認・却下の画面、デジコ連携の技術部分、運営の交換管理</td>
+</tr>
+<tr>
+<td>特許確認後に確定する</td>
+<td>参加時に取得する情報と保存先、click_id・内部参加者ID・LINEユーザーIDの対応づけ、承認時に照合・記録する内容、付与・確定・ギフト発行を承認時とWallet表示時のどちらで行うか、通知のタイミング・対象者・内容</td>
+</tr>
+</tbody>
+</table></div>
+<p>設計方針：「承認後の処理（付与・確定・通知）」を計測や画面から切り離した1つの部品にまとめ、確認結果に応じてその部品だけを差し替えます。名称をWalletに変えることだけで特許対策完了とは扱いません。弁理士確認には第5章の処理フローとID一覧を使用します。</p></div></details>
+<details class="ans-sec" id="ans-7"><summary>7. 範囲・見積・スケジュール</summary><div class="ans-body"><p>フェーズ1の全範囲は基本84人日、予備約15%を加えて96人日（4.8人月）です。開発者2名で3段階に分けてリリースし、正式版は2027年2月末頃の見込みです。11月は資料とモックの納品で、実稼働機能は含みません。</p>
+<h3>見積</h3>
+<div class="ans-tw"><table>
+<thead>
+<tr>
+<th>項目</th>
+<th>内容</th>
+<th>人日</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>基盤</td>
+<td>認証、権限、ビジネス単位のデータ分離、共通UI</td>
+<td>9</td>
+</tr>
+<tr>
+<td>LINE PoC</td>
+<td>パターンB、プロバイダー間のID連携</td>
+<td>3</td>
+</tr>
+<tr>
+<td>運営管理画面</td>
+<td>6メニュー</td>
+<td>9</td>
+</tr>
+<tr>
+<td>ビジネス画面</td>
+<td>4メニュー（媒体用URL、キャンペーン別の計測方法・LINE選択を含む）</td>
+<td>14</td>
+</tr>
+<tr>
+<td>参加者画面</td>
+<td>LP、LINE連携、Wallet、交換、遷移と状態保持</td>
+<td>12</td>
+</tr>
+<tr>
+<td>計測</td>
+<td>CSV 2、タグ 5、API 3、ASP共通枠＋初回ASP 6</td>
+<td>16</td>
+</tr>
+<tr>
+<td>ポイント・ギフト</td>
+<td>台帳、180日期限、デジコ交換、重複発行防止、デジコへの支払総額の記録</td>
+<td>8</td>
+</tr>
+<tr>
+<td>特許対応</td>
+<td>処理フロー資料、差し替え可能な処理設計</td>
+<td>2</td>
+</tr>
+<tr>
+<td>テスト・リリース</td>
+<td>E2E、結合テスト、セキュリティ確認、デプロイ、運用資料</td>
+<td>11</td>
+</tr>
+<tr>
+<td><strong>小計</strong></td>
+<td></td>
+<td><strong>84</strong></td>
+</tr>
+<tr>
+<td>予備（約15%）</td>
+<td></td>
+<td>12</td>
+</tr>
+<tr>
+<td><strong>合計</strong></td>
+<td></td>
+<td><strong>96（4.8人月）</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>初回以降のASPは1社追加ごとに2〜4人日です。</p>
+<h3>リリース計画（開発者2名）</h3>
+<div class="ans-tw"><table>
+<thead>
+<tr>
+<th>段階</th>
+<th>時期</th>
+<th>内容</th>
+<th>実稼働</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>11月納品</td>
+<td>11月末</td>
+<td>修正版モック、仕様書、処理フロー・ID資料、確定見積</td>
+<td>なし（固定データ画面）</td>
+</tr>
+<tr>
+<td>β1</td>
+<td>12月末</td>
+<td>運営・ビジネスの基本機能、キャンペーン、媒体URL、LP＋LINE（パターンA）、CSV（成果・承認）、ポイント付与、Wallet表示</td>
+<td>あり</td>
+</tr>
+<tr>
+<td>β2</td>
+<td>1月末</td>
+<td>デジコ交換、ポイントルール、タグ、API</td>
+<td>あり</td>
+</tr>
+<tr>
+<td>正式版</td>
+<td>2月末</td>
+<td>ASP（最初の1〜2社）、パターンB、複数プロバイダー間の共通Wallet、総合テスト</td>
+<td>あり</td>
+</tr>
+</tbody>
+</table></div>
+<p>各段階のポイント付与と通知は特許確認の結果に従います。12月中旬までに結果が出ない場合、β1では付与のみ行い、個別通知は保留します。</p>
+<h3>後ろ倒しにする場合の代替案と影響</h3>
+<div class="ans-tw"><table>
+<thead>
+<tr>
+<th>項目</th>
+<th>代替案</th>
+<th>影響</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>タグ、API</td>
+<td>β1はCSVのみ</td>
+<td>導入企業が注文にclick_idを保存できない場合、β2まで実運用不可</td>
+</tr>
+<tr>
+<td>ASP</td>
+<td>正式版で対応</td>
+<td>β1/β2ではASPキャンペーンは不可。最初の導入企業がASP利用なら順序を入れ替え（ASP先、タグ後）</td>
+</tr>
+<tr>
+<td>パターンB</td>
+<td>βはCV Boost OAのみ</td>
+<td>自社OAを使いたい広告主は正式版まで待機</td>
+</tr>
+<tr>
+<td>デジコ交換</td>
+<td>β1は残高表示のみ</td>
+<td>β2まで交換不可。付与済みポイントはそのまま保持</td>
+</tr>
+</tbody>
+</table></div>
+<h3>完了条件（10項）との対応</h3>
+<div class="ans-tw"><table>
+<thead>
+<tr>
+<th>完了条件</th>
+<th>対応段階</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ビジネスがキャンペーンを作成し、計測方法とLINEを設定できる</td>
+<td>β1（CSV、パターンA）→正式版（全方式、パターンB）</td>
+</tr>
+<tr>
+<td>媒体アカウントなしで媒体ごとのURLを発行できる</td>
+<td>β1</td>
+</tr>
+<tr>
+<td>LINE連携後に購入先へ遷移し、成果がキャンペーン・参加者・媒体に正しく記録される</td>
+<td>β1</td>
+</tr>
+<tr>
+<td>承認・否認とポイント付与状況を確認でき、二重付与がない</td>
+<td>β1</td>
+</tr>
+<tr>
+<td>参加者がWalletを確認し、確定ルールに沿ってデジコを受け取れる</td>
+<td>β2</td>
+</tr>
+<tr>
+<td>他人・他社の情報を閲覧・操作できない</td>
+<td>全段階</td>
+</tr>
+<tr>
+<td>LINEアプリ内・外部ブラウザで参加→購入→Wallet復帰を確認し、保持できないケースを明示</td>
+<td>β1（パターンA）→正式版（パターンB）</td>
+</tr>
+<tr>
+<td>運営が交換の発行中・エラーを確認し、重複発行せずに対応できる</td>
+<td>β2</td>
+</tr>
+<tr>
+<td>固定データ画面と実稼働機能を明確に区別</td>
+<td>各納品時に明記</td>
+</tr>
+</tbody>
+</table></div></div></details>
+<details class="ans-sec" id="ans-8"><summary>8. 未確定事項（確認中）</summary><div class="ans-body"><p>以下は確認中のため、決定後に本仕様を更新します。</p>
+<ol>
+<li>「11月の簡易ローンチ」の位置づけ(導入企業向けのデモか、実際の参加者を対象とした実運用か)</li>
+<li>最初の導入企業の種別(ASP、インフルエンサー事務所、メーカー等)、利用ASP、カートシステム、使用するOA。ASPとタグの実装順序はこれにより決定</li>
+<li>利用可能なASPを全ビジネス共通とするか、運営がビジネスごとに制限するか</li>
+<li>広告主OAの登録者(ビジネス自身／運営の代行)、1つのOAを複数ビジネスで共有する場合の可否と許可者</li>
+<li>パターンBで初回参加時に2回の同意(共通Wallet用)が必要になる点の可否</li>
+<li>180日期限:新たな付与ごとに残高全体を延長するか、最後の付与が取消された場合の期限計算</li>
+<li>換算(1ポイント＝1円)。交換単位は12/09に決定(最低交換ポイントなし・1ポイント単位)</li>
+<li>特許確認の結果が出る時期</li>
+<li>デジコAPIの仕様(結果照会、重複防止キー)と契約情報</li>
+</ol></div></details>
+</section>
+<h2>ポータル別の入口</h2>
+<p class="sub">各画面へは、以下からも移動できます。</p>
+<div class="portals">
+<div class="portal adv"><h3>ビジネス</h3><div class="who">ビジネス1 · ビジネス管理者</div><div class="links">
+<a href="cvboost-advertiser-ja/login.html">ログイン <span>→</span></a><a href="cvboost-advertiser-ja/campaigns.html">キャンペーン <span>→</span></a><a href="cvboost-advertiser-ja/results.html">成果確認 <span>→</span></a><a href="cvboost-advertiser-ja/line-messages.html">LINE設定 <span>→</span></a><a href="cvboost-advertiser-ja/profile.html">アカウント設定 <span>→</span></a></div></div>
+<div class="portal mem"><h3>参加者(モバイル)</h3><div class="who">佐藤 健太 · LINE</div><div class="links">
+<a href="cvboost-member-ja/index.html">参加者画面の一覧 <span>→</span></a><a href="cvboost-member-ja/lp-b.html?state=guest">LP テーマB <span>→</span></a><a href="cvboost-member-ja/wallet.html">ウォレット <span>→</span></a></div></div>
+<div class="portal ops"><h3>運営(管理画面)</h3><div class="who">CV Boost</div><div class="links">
+<a href="cvboost-admin-ja/login.html">ログイン <span>→</span></a><a href="cvboost-admin-ja/advertisers.html">ビジネス <span>→</span></a><a href="cvboost-admin-ja/dashboard.html">キャンペーン状況 <span>→</span></a><a href="cvboost-admin-ja/redemptions.html">ギフト <span>→</span></a><a href="cvboost-admin-ja/gift-cost.html">請求・支払 <span>→</span></a><a href="cvboost-admin-ja/line-messages.html">LINE <span>→</span></a><a href="cvboost-admin-ja/settings.html">共通設定 <span>→</span></a></div></div>
+<div class="portal med" style="opacity:.7"><h3>媒体 <span class="tag p3">フェーズ2</span></h3><div class="who">フェーズ1では提供しません(参考)</div><div class="links">
+<a href="cvboost-media-ja/login.html">ログイン <span>→</span></a><a href="cvboost-media-ja/dashboard.html">ダッシュボード <span>→</span></a><a href="cvboost-media-ja/my-campaigns.html">マイキャンペーン <span>→</span></a></div></div>
+</div>
+<p class="tip">参加者画面はスマートフォン表示を想定しています。PCではブラウザの開発者ツールでモバイル表示にするか、幅を狭めてご覧ください。</p>
+<p class="note">CV Boost 画面モック(日本語版)· メニュー構成と提供段階は「フェーズ1 仕様更新」(2026/11/20)に基づきます。データは固定のサンプルです。</p>
+</main>
+</body>
+</html>
