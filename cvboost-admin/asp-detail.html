@@ -1,32 +1,275 @@
 <!DOCTYPE html>
 <html lang="ja">
-<head>
-<script src="../auth.js"></script>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sample ASP A · CV Boost 管理画面</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/css/app.css">
-<link rel="stylesheet" href="assets/css/theme.css">
-</head>
-<body>
-<div class="ashell">
-<aside class="aside"><a class="abrand" href="dashboard.html"><span class="lm"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/><path d="M5 3v4"/><path d="M19 17v4"/><path d="M3 5h4"/><path d="M17 19h4"/></svg></span><span>CV Boost</span><span class="pill">管理</span></a><nav class="anav"><ul><li><a href="advertisers.html" class="" title="ビジネスアカウント"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg><span>ビジネスアカウント</span></a></li><li><a href="dashboard.html" class="" title="キャンペーン状況"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg><span>キャンペーン状況</span></a></li><li><a href="redemptions.html" class="" title="ギフト"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg><span>ギフト</span></a></li><li><a href="gift-cost.html" class="" title="請求・支払"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V12"/><path d="m6 3 6 9 6-9"/><path d="M7 13h10"/><path d="M7 17h10"/></svg><span>請求・支払</span></a></li><li><a href="line-messages.html" class="" title="LINE"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span>LINE</span></a></li><li><a href="settings.html" class="on" aria-current=page title="共通設定"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg><span>共通設定</span></a></li></ul></nav>
-<div class="auser"><span class="avatar av-blue ">運</span><a href="my-account.html"><b>CVBoost運用者</b><small>admin@cvboost.com</small></a><button type="button" data-open="m-logout" title="ログアウト" aria-label="ログアウト"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></button></div></aside>
-<div class="amain"><header class="atop"><h1><a class="back" href="asp.html" aria-label="戻る"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg></a>Sample ASP A <span class="badge b-green">● 有効</span></h1><div class="row"><button type="button" class="btn btn-primary" data-open="m-asp"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg><span>編集</span></button></div></header><main class="acontent"><section class="acard2"><div class="acard2-h"><h2>ASP設定</h2></div><div class="acard2-b">
-<dl class="mgrid" style="grid-template-columns:repeat(4,1fr);margin:0"><div><dt>コード</dt><dd class="mono" style="font-weight:500">asp-a</dd></div><div><dt>click_id パラメータ名</dt><dd class="mono" style="font-weight:500">uid</dd></div><div><dt>トラッキングドメイン</dt><dd style="font-weight:500">asp-a.example.jp</dd></div><div><dt>最終ポストバック</dt><dd style="font-weight:500">2026/12/12 20:41</dd></div></dl>
-<div class="grid-2 mt-24"><div><p class="small muted">ポストバックパラメータ</p><p class="mono small mt-8">click_id ← uid · 成果ID ← order_id · status ← status · CV金額 ← price · 理由 ← reason</p></div><div><p class="small muted">ステータス対応</p><p class="mono small mt-8">0 → 未確定 · 1 → 承認 · 2 → 却下</p></div></div>
-<div class="field mt-24"><label>ポストバックURL</label><div class="row"><div class="input ro mono grow"><input value="https://api.cvboost.jp/asp/postback/pk_9fQ2xL7mA3Wd5Rt" readonly></div><button type="button" class="btn btn-white" data-copy="https://api.cvboost.jp/asp/postback/pk_9fQ2xL7mA3Wd5Rt"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="14" height="14" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><span>コピー</span></button><button type="button" class="btn btn-danger-outline" data-open="m-regen"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg><span>再発行</span></button></div></div></div></section>
-<section class="acard2 mt-24" data-table><div class="acard2-h"><h2>このASPを使うキャンペーン <span class="count count-grey">48</span></h2><div class="input has-ico search"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></span><input type="search" placeholder="キャンペーン名／ID、広告主名／IDで検索" data-search ></div></div>
-<div class="table-wrap"><table class="tbl "><thead><tr><th>キャンペーン</th><th>ビジネス</th><th>プログラムID</th><th>最終ポストバック</th></tr></thead><tbody><tr><td><b style="font-weight:500">春のスキンケア新発売</b><span class="t-sub mono">C011 · 下書き</span></td><td>ビジネス1<span class="t-sub mono">ADV-001</span></td><td class="mono">PG-204518</td><td>—</td></tr><tr><td><b style="font-weight:500">冬の特別キャンペーン</b><span class="t-sub mono">C001 · 実施中</span></td><td>ビジネス1<span class="t-sub mono">ADV-001</span></td><td class="mono">PG-198220</td><td>2026/12/12 20:41</td></tr><tr><td><b style="font-weight:500">秋コレクション</b><span class="t-sub mono">C005 · 終了</span></td><td>ビジネス1<span class="t-sub mono">ADV-001</span></td><td class="mono">PG-187002</td><td>2026/10/02 11:20</td></tr><tr><td><b style="font-weight:500">サマーセール</b><span class="t-sub mono">C014 · 実施中</span></td><td>Brand C<span class="t-sub mono">ADV-0021</span></td><td class="mono">PG-221904</td><td>2026/12/12 19:05</td></tr><tr><td><b style="font-weight:500">お試しセットキャンペーン</b><span class="t-sub mono">C009 · 停止中</span></td><td>Brand B<span class="t-sub mono">ADV-0015</span></td><td class="mono">PG-200371</td><td>2026/11/28 14:32</td></tr><tr data-empty-row data-empty hidden><td colspan="4" class="empty">検索条件に一致するキャンペーンはありません。</td></tr></tbody></table></div><nav class="pagination" aria-label="ページ送り"><button type="button" class="pg" aria-label="前へ" disabled><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button><button type="button" class="pg on">1</button><button type="button" class="pg">2</button><button type="button" class="pg">3</button><button type="button" class="pg">4</button><button type="button" class="pg">5</button><button type="button" class="pg" aria-label="次へ"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></nav></section></main></div></div>
-<div class="modal sm" id="m-logout" role="dialog" aria-modal="true" aria-labelledby="m-logout-t" hidden><div class="m-box"><header class="m-head"><div class="m-ico m-ico-blue"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></div><div><h3 id="m-logout-t">ログアウト</h3></div><button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></header><div class="m-body"><p>ログアウトしますか？</p></div><footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><a class="btn btn-primary" href="login.html" ><span>ログアウト</span></a></footer></div></div>
-<div class="toast t-blue" id="t-copied" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="14" height="14" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><div><b>コピーしました</b><p>クリップボードにコピーしました。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div>
-<div class="modal lg" id="m-asp" role="dialog" aria-modal="true" aria-labelledby="m-asp-t" hidden><div class="m-box"><header class="m-head"><div class="m-ico m-ico-blue"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/></svg></div><div><h3 id="m-asp-t">ASPを編集</h3></div><button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></header><div class="m-body"><div class="grid-2"><div class="field "><div class="label-row"><label>ASP名<span class="req">*</span></label></div><div class="input"><input type="text" value="Sample ASP A" placeholder="例：Sample ASP A" ></div></div><div class="field "><div class="label-row"><label>コード<span class="req">*</span></label></div><div class="input mono"><input type="text" value="asp-a" placeholder="asp-x" ></div></div>
-<div class="field "><div class="label-row"><label>click_id パラメータ名<span class="req">*</span></label></div><div class="input mono"><input type="text" value="uid" placeholder="uid" ></div></div><div class="field "><div class="label-row"><label>トラッキングドメイン<span class="req">*</span></label></div><div class="input"><input type="text" value="asp-a.example.jp" placeholder="asp-x.example.jp" ></div></div></div>
-<div class="grid-2"><div><p class="subhd">ポストバックパラメータ</p><div class="stack-sm"><div class="row"><span style="width:90px" class="small">click_id<span class=req>*</span></span><div class="grow"><div class="input mono"><input type="text" value="uid" placeholder="" ></div></div></div><div class="row"><span style="width:90px" class="small">成果ID<span class=req>*</span></span><div class="grow"><div class="input mono"><input type="text" value="order_id" placeholder="" ></div></div></div><div class="row"><span style="width:90px" class="small">ステータス<span class=req>*</span></span><div class="grow"><div class="input mono"><input type="text" value="status" placeholder="" ></div></div></div><div class="row"><span style="width:90px" class="small">CV金額</span><div class="grow"><div class="input mono"><input type="text" value="price" placeholder="" ></div></div></div><div class="row"><span style="width:90px" class="small">理由</span><div class="grow"><div class="input mono"><input type="text" value="reason" placeholder="" ></div></div></div></div></div>
-<div><p class="subhd">ステータス対応</p><div class="stack-sm"><div class="row"><span style="width:100px" class="small">未確定</span><div class="grow"><div class="input mono"><input type="text" value="0" placeholder="" ></div></div></div><div class="row"><span style="width:100px" class="small">承認</span><div class="grow"><div class="input mono"><input type="text" value="1" placeholder="" ></div></div></div><div class="row"><span style="width:100px" class="small">却下</span><div class="grow"><div class="input mono"><input type="text" value="2" placeholder="" ></div></div></div></div></div></div>
-<div class="field "><div class="label-row"><label>ポストバックURL</label></div><div class="row"><div class="input ro mono grow"><input value="https://api.cvboost.jp/asp/postback/pk_9fQ2xL7mA3Wd5Rt" disabled></div><button type="button" class="ibtn ibtn-ghost" title="コピー" aria-label="コピー" data-copy="https://api.cvboost.jp/asp/postback/pk_9fQ2xL7mA3Wd5Rt"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="14" height="14" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg></button></div></div></div><footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><button type="button" class="btn btn-primary" data-close data-toast="t-asp"><span>ASPを保存</span></button></footer></div></div><div class="modal sm" id="m-regen" role="dialog" aria-modal="true" aria-labelledby="m-regen-t" hidden><div class="m-box"><header class="m-head"><div class="m-ico m-ico-red"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg></div><div><h3 id="m-regen-t">ポストバックURLを再発行しますか？</h3></div><button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></header><div class="m-body"><p>現在のURLはただちに無効になります。新しいURLを Sample ASP A に連携してください。連携しないと、48件すべてのキャンペーンでポストバックを受信できなくなります。</p></div><footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><button type="button" class="btn btn-danger" data-close data-toast="t-regen"><span>再発行</span></button></footer></div></div><div class="toast t-green" id="t-asp" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><div><b>ASPを保存しました</b><p>設定は新しいポストバックからすぐに適用されます。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-green" id="t-regen" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg><div><b>ポストバックURLを再発行しました</b><p>…/asp/postback/pk_Qw7Lr2Zx9Bn4Kc1 — ASPに連携してください。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div>
-<script src="assets/js/admin.js"></script>
-<script src="../shared/js/app.js"></script>
-</body>
+  <head>
+    <script src="../auth.js"></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sample ASP A · CV Boost 管理画面</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../shared/css/app.css">
+    <link rel="stylesheet" href="assets/css/theme.css">
+  </head>
+  <body>
+    <div class="ashell">
+      <aside class="aside"><a class="abrand" href="dashboard.html"><span class="lm"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/><path d="M5 3v4"/><path d="M19 17v4"/><path d="M3 5h4"/><path d="M17 19h4"/></svg></span><span>CV Boost</span><span class="pill">管理</span></a>
+        <nav class="anav">
+          <ul>
+            <li><a href="advertisers.html" class="" title="ビジネスアカウント"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg><span>ビジネスアカウント</span></a></li>
+            <li><a href="dashboard.html" class="" title="キャンペーン状況"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg><span>キャンペーン状況</span></a></li>
+            <li><a href="redemptions.html" class="" title="ギフト"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg><span>ギフト</span></a></li>
+            <li><a href="gift-cost.html" class="" title="請求・支払"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V12"/><path d="m6 3 6 9 6-9"/><path d="M7 13h10"/><path d="M7 17h10"/></svg><span>請求・支払</span></a></li>
+            <li><a href="line-messages.html" class="" title="LINE"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span>LINE</span></a></li>
+            <li><a href="settings.html" class="on" aria-current=page title="共通設定"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg><span>共通設定</span></a></li>
+          </ul>
+        </nav>
+        <div class="auser"><span class="avatar av-blue ">運</span><a href="my-account.html"><b>CVBoost運用者</b><small>admin@cvboost.com</small></a><button type="button" data-open="m-logout" title="ログアウト" aria-label="ログアウト"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></button></div>
+      </aside>
+      <div class="amain">
+        <header class="atop">
+          <h1><a class="back" href="asp.html" aria-label="戻る"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg></a>Sample ASP A <span class="badge b-green">● 有効</span></h1>
+          <div class="row"><button type="button" class="btn btn-primary" data-open="m-asp"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg><span>編集</span></button></div>
+        </header>
+        <main class="acontent">
+          <section class="acard2">
+            <div class="acard2-h">
+              <h2>ASP設定</h2>
+            </div>
+            <div class="acard2-b">
+              <dl class="mgrid" style="grid-template-columns:repeat(4,1fr);margin:0">
+                <div>
+                  <dt>コード</dt>
+                  <dd class="mono" style="font-weight:500">asp-a</dd>
+                </div>
+                <div>
+                  <dt>click_id パラメータ名</dt>
+                  <dd class="mono" style="font-weight:500">uid</dd>
+                </div>
+                <div>
+                  <dt>トラッキングドメイン</dt>
+                  <dd style="font-weight:500">asp-a.example.jp</dd>
+                </div>
+                <div>
+                  <dt>最終ポストバック</dt>
+                  <dd style="font-weight:500">2026/12/12 20:41</dd>
+                </div>
+              </dl>
+              <div class="grid-2 mt-24">
+                <div>
+                  <p class="small muted">ポストバックパラメータ</p>
+                  <p class="mono small mt-8">click_id ← uid · 成果ID ← order_id · status ← status · CV金額 ← price · 理由 ← reason</p>
+                </div>
+                <div>
+                  <p class="small muted">ステータス対応</p>
+                  <p class="mono small mt-8">0 → 未確定 · 1 → 承認 · 2 → 却下</p>
+                </div>
+              </div>
+              <div class="field mt-24"><label>ポストバックURL</label>
+                <div class="row">
+                  <div class="input ro mono grow"><input value="https://api.cvboost.jp/asp/postback/pk_9fQ2xL7mA3Wd5Rt" readonly></div>
+                  <button type="button" class="btn btn-white" data-copy="https://api.cvboost.jp/asp/postback/pk_9fQ2xL7mA3Wd5Rt"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="14" height="14" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><span>コピー</span></button><button type="button" class="btn btn-danger-outline" data-open="m-regen"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg><span>再発行</span></button>
+                </div>
+              </div>
+            </div>
+          </section>
+          <section class="acard2 mt-24" data-table>
+            <div class="acard2-h">
+              <h2>このASPを使うキャンペーン <span class="count count-grey">48</span></h2>
+              <div class="input has-ico search"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></span><input type="search" placeholder="キャンペーン名／ID、広告主名／IDで検索" data-search ></div>
+            </div>
+            <div class="table-wrap">
+              <table class="tbl ">
+                <thead>
+                  <tr>
+                    <th>キャンペーン</th>
+                    <th>ビジネス</th>
+                    <th>プログラムID</th>
+                    <th>最終ポストバック</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><b style="font-weight:500">春のスキンケア新発売</b><span class="t-sub mono">C011 · 下書き</span></td>
+                    <td>ビジネス1<span class="t-sub mono">ADV-001</span></td>
+                    <td class="mono">PG-204518</td>
+                    <td>—</td>
+                  </tr>
+                  <tr>
+                    <td><b style="font-weight:500">冬の特別キャンペーン</b><span class="t-sub mono">C001 · 実施中</span></td>
+                    <td>ビジネス1<span class="t-sub mono">ADV-001</span></td>
+                    <td class="mono">PG-198220</td>
+                    <td>2026/12/12 20:41</td>
+                  </tr>
+                  <tr>
+                    <td><b style="font-weight:500">秋コレクション</b><span class="t-sub mono">C005 · 終了</span></td>
+                    <td>ビジネス1<span class="t-sub mono">ADV-001</span></td>
+                    <td class="mono">PG-187002</td>
+                    <td>2026/10/02 11:20</td>
+                  </tr>
+                  <tr>
+                    <td><b style="font-weight:500">サマーセール</b><span class="t-sub mono">C014 · 実施中</span></td>
+                    <td>Brand C<span class="t-sub mono">ADV-0021</span></td>
+                    <td class="mono">PG-221904</td>
+                    <td>2026/12/12 19:05</td>
+                  </tr>
+                  <tr>
+                    <td><b style="font-weight:500">お試しセットキャンペーン</b><span class="t-sub mono">C009 · 停止中</span></td>
+                    <td>Brand B<span class="t-sub mono">ADV-0015</span></td>
+                    <td class="mono">PG-200371</td>
+                    <td>2026/11/28 14:32</td>
+                  </tr>
+                  <tr data-empty-row data-empty hidden>
+                    <td colspan="4" class="empty">検索条件に一致するキャンペーンはありません。</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <nav class="pagination" aria-label="ページ送り"><button type="button" class="pg" aria-label="前へ" disabled><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button><button type="button" class="pg on">1</button><button type="button" class="pg">2</button><button type="button" class="pg">3</button><button type="button" class="pg">4</button><button type="button" class="pg">5</button><button type="button" class="pg" aria-label="次へ"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></nav>
+          </section>
+        </main>
+      </div>
+    </div>
+    <div class="modal sm" id="m-logout" role="dialog" aria-modal="true" aria-labelledby="m-logout-t" hidden>
+      <div class="m-box">
+        <header class="m-head">
+          <div class="m-ico m-ico-blue"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></div>
+          <div>
+            <h3 id="m-logout-t">ログアウト</h3>
+          </div>
+          <button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+        </header>
+        <div class="m-body">
+          <p>ログアウトしますか？</p>
+        </div>
+        <footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><a class="btn btn-primary" href="login.html" ><span>ログアウト</span></a></footer>
+      </div>
+    </div>
+    <div class="toast t-blue" id="t-copied" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="14" height="14" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+      <div><b>コピーしました</b>
+        <p>クリップボードにコピーしました。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="modal lg" id="m-asp" role="dialog" aria-modal="true" aria-labelledby="m-asp-t" hidden>
+      <div class="m-box">
+        <header class="m-head">
+          <div class="m-ico m-ico-blue"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/></svg></div>
+          <div>
+            <h3 id="m-asp-t">ASPを編集</h3>
+          </div>
+          <button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+        </header>
+        <div class="m-body">
+          <div class="grid-2">
+            <div class="field ">
+              <div class="label-row"><label>ASP名<span class="req">*</span></label></div>
+              <div class="input"><input type="text" value="Sample ASP A" placeholder="例：Sample ASP A" ></div>
+            </div>
+            <div class="field ">
+              <div class="label-row"><label>コード<span class="req">*</span></label></div>
+              <div class="input mono"><input type="text" value="asp-a" placeholder="asp-x" ></div>
+            </div>
+            <div class="field ">
+              <div class="label-row"><label>click_id パラメータ名<span class="req">*</span></label></div>
+              <div class="input mono"><input type="text" value="uid" placeholder="uid" ></div>
+            </div>
+            <div class="field ">
+              <div class="label-row"><label>トラッキングドメイン<span class="req">*</span></label></div>
+              <div class="input"><input type="text" value="asp-a.example.jp" placeholder="asp-x.example.jp" ></div>
+            </div>
+          </div>
+          <div class="grid-2">
+            <div>
+              <p class="subhd">ポストバックパラメータ</p>
+              <div class="stack-sm">
+                <div class="row"><span style="width:90px" class="small">click_id<span class=req>*</span></span>
+                  <div class="grow">
+                    <div class="input mono"><input type="text" value="uid" placeholder="" ></div>
+                  </div>
+                </div>
+                <div class="row"><span style="width:90px" class="small">成果ID<span class=req>*</span></span>
+                  <div class="grow">
+                    <div class="input mono"><input type="text" value="order_id" placeholder="" ></div>
+                  </div>
+                </div>
+                <div class="row"><span style="width:90px" class="small">ステータス<span class=req>*</span></span>
+                  <div class="grow">
+                    <div class="input mono"><input type="text" value="status" placeholder="" ></div>
+                  </div>
+                </div>
+                <div class="row"><span style="width:90px" class="small">CV金額</span>
+                  <div class="grow">
+                    <div class="input mono"><input type="text" value="price" placeholder="" ></div>
+                  </div>
+                </div>
+                <div class="row"><span style="width:90px" class="small">理由</span>
+                  <div class="grow">
+                    <div class="input mono"><input type="text" value="reason" placeholder="" ></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div>
+              <p class="subhd">ステータス対応</p>
+              <div class="stack-sm">
+                <div class="row"><span style="width:100px" class="small">未確定</span>
+                  <div class="grow">
+                    <div class="input mono"><input type="text" value="0" placeholder="" ></div>
+                  </div>
+                </div>
+                <div class="row"><span style="width:100px" class="small">承認</span>
+                  <div class="grow">
+                    <div class="input mono"><input type="text" value="1" placeholder="" ></div>
+                  </div>
+                </div>
+                <div class="row"><span style="width:100px" class="small">却下</span>
+                  <div class="grow">
+                    <div class="input mono"><input type="text" value="2" placeholder="" ></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="field ">
+            <div class="label-row"><label>ポストバックURL</label></div>
+            <div class="row">
+              <div class="input ro mono grow"><input value="https://api.cvboost.jp/asp/postback/pk_9fQ2xL7mA3Wd5Rt" disabled></div>
+              <button type="button" class="ibtn ibtn-ghost" title="コピー" aria-label="コピー" data-copy="https://api.cvboost.jp/asp/postback/pk_9fQ2xL7mA3Wd5Rt"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="14" height="14" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg></button>
+            </div>
+          </div>
+        </div>
+        <footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><button type="button" class="btn btn-primary" data-close data-toast="t-asp"><span>ASPを保存</span></button></footer>
+      </div>
+    </div>
+    <div class="modal sm" id="m-regen" role="dialog" aria-modal="true" aria-labelledby="m-regen-t" hidden>
+      <div class="m-box">
+        <header class="m-head">
+          <div class="m-ico m-ico-red"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg></div>
+          <div>
+            <h3 id="m-regen-t">ポストバックURLを再発行しますか？</h3>
+          </div>
+          <button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+        </header>
+        <div class="m-body">
+          <p>現在のURLはただちに無効になります。新しいURLを Sample ASP A に連携してください。連携しないと、48件すべてのキャンペーンでポストバックを受信できなくなります。</p>
+        </div>
+        <footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><button type="button" class="btn btn-danger" data-close data-toast="t-regen"><span>再発行</span></button></footer>
+      </div>
+    </div>
+    <div class="toast t-green" id="t-asp" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+      <div><b>ASPを保存しました</b>
+        <p>設定は新しいポストバックからすぐに適用されます。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="toast t-green" id="t-regen" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg>
+      <div><b>ポストバックURLを再発行しました</b>
+        <p>…/asp/postback/pk_Qw7Lr2Zx9Bn4Kc1 — ASPに連携してください。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <script src="assets/js/admin.js"></script>
+    <script src="../shared/js/app.js"></script>
+  </body>
 </html>

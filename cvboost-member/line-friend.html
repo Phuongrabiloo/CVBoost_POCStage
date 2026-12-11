@@ -1,31 +1,33 @@
 <!DOCTYPE html>
 <html lang="ja">
-<head>
-<script src="../auth.js"></script>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>LINE公式アカウント 友だち追加（モック） | CV Boost</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/member.css">
-</head>
-<body>
-<div class="app white">
-<div class="lbar"><a class="tb-left" href="javascript:history.back()" aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></a>access.line.me</div>
-<div class="lwrap">
-<span class="mock">モック · LINEの画面</span>
-<span class="line-logo">LINE</span>
-<span class="cv-avatar lg">1</span>
-<div class="lname">CV Boost<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/></svg></div>
-<div style="font-size:13px;color:var(--muted);margin-top:-8px">公式アカウント</div>
-<p style="margin:0;font-size:14px;color:var(--body)">友だち追加すると、注文の承認・ポイント付与・デジコのギフトリンクをお知らせします。</p>
-<div class="btns">
-<a class="btn btn-line" id="add" href="lp-a.html?state=joined&amp;from=line">友だち追加</a>
-<a class="btn btn-gray" id="later" href="lp-a.html?state=joined-nofriend">あとで</a>
-</div>
-<p class="small" style="margin:0">友だち追加しなくてもキャンペーンに参加できますが、お知らせは届きません。</p>
-</div>
-<script>(function(){var t=new URLSearchParams(location.search).get('theme')==='b'?'b':'a';document.getElementById('add').href='lp-'+t+'.html?state=joined&from=line';document.getElementById('later').href='lp-'+t+'.html?state=joined-nofriend';})();</script>
-</div>
-<script src="assets/js/member.js"></script>
-</body>
+  <head>
+    <script src="../auth.js"></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>LINE公式アカウント 友だち追加（モック） | CV Boost</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/member.css">
+  </head>
+  <body>
+    <div class="app white">
+      <div class="lbar"><a class="tb-left" href="javascript:history.back()" aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></a>access.line.me</div>
+      <div class="lwrap">
+        <span class="mock">モック · LINEの画面</span>
+        <span class="line-logo">LINE</span>
+        <span class="cv-avatar lg">1</span>
+        <div class="lname">CV Boost<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <div style="font-size:13px;color:var(--muted);margin-top:-8px">公式アカウント</div>
+        <p style="margin:0;font-size:14px;color:var(--body)">友だち追加すると、注文の承認・ポイント付与・デジコのギフトリンクをお知らせします。</p>
+        <div class="btns">
+          <a class="btn btn-line" id="add" href="lp-a.html?state=joined&amp;from=line">友だち追加</a>
+          <a class="btn btn-gray" id="later" href="lp-a.html?state=joined-nofriend">あとで</a>
+        </div>
+        <p class="small" style="margin:0">友だち追加しなくてもキャンペーンに参加できますが、お知らせは届きません。</p>
+      </div>
+      <script>(function(){var t=new URLSearchParams(location.search).get('theme')==='b'?'b':'a';document.getElementById('add').href='lp-'+t+'.html?state=joined&from=line';document.getElementById('later').href='lp-'+t+'.html?state=joined-nofriend';})();</script>
+    </div>
+    <script src="assets/js/member.js"></script>
+  </body>
 </html>

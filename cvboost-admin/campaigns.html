@@ -1,36 +1,208 @@
 <!DOCTYPE html>
 <html lang="ja">
-<head>
-<script src="../auth.js"></script>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>キャンペーン一覧 · CV Boost 管理画面</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/css/app.css">
-<link rel="stylesheet" href="assets/css/theme.css">
-</head>
-<body>
-<div class="ashell">
-<aside class="aside"><a class="abrand" href="dashboard.html"><span class="lm"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/><path d="M5 3v4"/><path d="M19 17v4"/><path d="M3 5h4"/><path d="M17 19h4"/></svg></span><span>CV Boost</span><span class="pill">管理</span></a><nav class="anav"><ul><li><a href="advertisers.html" class="" title="ビジネスアカウント"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg><span>ビジネスアカウント</span></a></li><li><a href="dashboard.html" class="on" aria-current=page title="キャンペーン状況"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg><span>キャンペーン状況</span></a></li><li><a href="redemptions.html" class="" title="ギフト"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg><span>ギフト</span></a></li><li><a href="gift-cost.html" class="" title="請求・支払"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V12"/><path d="m6 3 6 9 6-9"/><path d="M7 13h10"/><path d="M7 17h10"/></svg><span>請求・支払</span></a></li><li><a href="line-messages.html" class="" title="LINE"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span>LINE</span></a></li><li><a href="settings.html" class="" title="共通設定"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg><span>共通設定</span></a></li></ul></nav>
-<div class="auser"><span class="avatar av-blue ">運</span><a href="my-account.html"><b>CVBoost運用者</b><small>admin@cvboost.com</small></a><button type="button" data-open="m-logout" title="ログアウト" aria-label="ログアウト"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></button></div></aside>
-<div class="amain"><header class="atop"><h1>キャンペーン一覧</h1><div class="row"><button type="button" class="btn btn-white" data-toast="t-export"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg><span>CSV出力</span></button></div></header><nav class="pgtabs" aria-label="サブメニュー"><a href="dashboard.html">キャンペーン状況</a><a href="campaigns.html" class="on" aria-current="page">キャンペーン一覧</a><a href="members.html">参加者検索</a></nav><main class="acontent flush"><div data-table>
-<div style="padding:16px 32px 0"><div class="alert a-blue"><div><p>全ビジネスのキャンペーンを閲覧・編集できます。「表示」「編集」はビジネス画面を<b style="display:inline;margin:0">運営モード</b>で開きます。運営が変更した内容は変更履歴に「運営」として記録され、ビジネス側にも表示されます。</p></div></div></div>
-<div class="toolbar"><div class="input has-ico search"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></span><input type="search" placeholder="キャンペーン名・ID・広告主で検索" data-search></div>
-<label class="select"><select data-filter data-key="biz"><option value="All">ビジネス：すべて</option><option value="ADV-001">ビジネス1</option><option value="ADV-002">Brand B</option><option value="ADV-003">Brand C</option></select><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label>
-<label class="select"><select data-filter data-key="status"><option value="All">ステータス：すべて</option><option value="Running">実施中</option><option value="Scheduled">開始前</option><option value="Draft">下書き</option><option value="Ended">終了</option></select><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label><span class="count-note">全7件</span></div>
-<div class="table-wrap"><table class="tbl "><thead><tr><th>キャンペーン</th><th>ビジネス</th><th>広告主</th><th>計測方法</th><th>LINE OA</th><th>期間</th><th class="right">承認CV</th><th>ステータス</th><th class="right">操作</th></tr></thead><tbody>
-<tr data-status="Running" data-biz="ADV-001"><td><a href="../cvboost-advertiser/campaign-detail.html?ops=1&amp;biz=ADV-001" style="color:inherit"><b style="font-weight:500">冬の特別キャンペーン</b></a><span class="t-sub mono">C001</span></td><td><a href="advertiser-detail.html" style="color:inherit">ビジネス1</a><span class="t-sub mono">ADV-001</span></td><td>広告主1</td><td>タグ</td><td>広告主1 公式</td><td class="nowrap">2026/12/01 – 12/31</td><td class="right">160</td><td><span class="badge b-green">実施中</span></td><td><div class="actions"><a class="ibtn ibtn-ghost" href="../cvboost-advertiser/campaign-detail.html?ops=1&amp;biz=ADV-001" title="表示" aria-label="表示"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></a><a class="ibtn ibtn-ghost" href="../cvboost-advertiser/campaign-edit.html?ops=1&amp;biz=ADV-001" title="編集" aria-label="編集"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></a></div></td></tr>
-<tr data-status="Running" data-biz="ADV-001"><td><a href="../cvboost-advertiser/campaign-detail.html?ops=1&amp;biz=ADV-001" style="color:inherit"><b style="font-weight:500">新規会員登録キャンペーン</b></a><span class="t-sub mono">C002</span></td><td><a href="advertiser-detail.html" style="color:inherit">ビジネス1</a><span class="t-sub mono">ADV-001</span></td><td>Winter Care</td><td>API</td><td>CV Boost公式</td><td class="nowrap">2026/11/15 – 12/15</td><td class="right">96</td><td><span class="badge b-green">実施中</span></td><td><div class="actions"><a class="ibtn ibtn-ghost" href="../cvboost-advertiser/campaign-detail.html?ops=1&amp;biz=ADV-001" title="表示" aria-label="表示"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></a><a class="ibtn ibtn-ghost" href="../cvboost-advertiser/campaign-edit.html?ops=1&amp;biz=ADV-001" title="編集" aria-label="編集"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></a></div></td></tr>
-<tr data-status="Scheduled" data-biz="ADV-001"><td><a href="../cvboost-advertiser/campaign-detail.html?ops=1&amp;biz=ADV-001" style="color:inherit"><b style="font-weight:500">ブラックフライデー</b></a><span class="t-sub mono">C003</span></td><td><a href="advertiser-detail.html" style="color:inherit">ビジネス1</a><span class="t-sub mono">ADV-001</span></td><td>広告主1</td><td>CSV</td><td>CV Boost公式</td><td class="nowrap">2026/11/20 – 11/30</td><td class="right">0</td><td><span class="badge b-blue">開始前</span></td><td><div class="actions"><a class="ibtn ibtn-ghost" href="../cvboost-advertiser/campaign-detail.html?ops=1&amp;biz=ADV-001" title="表示" aria-label="表示"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></a><a class="ibtn ibtn-ghost" href="../cvboost-advertiser/campaign-edit.html?ops=1&amp;biz=ADV-001" title="編集" aria-label="編集"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></a></div></td></tr>
-<tr data-status="Draft" data-biz="ADV-001"><td><a href="../cvboost-advertiser/campaign-edit-draft.html?ops=1&amp;biz=ADV-001" style="color:inherit"><b style="font-weight:500">お客様アンケート</b></a><span class="t-sub mono">C004</span></td><td><a href="advertiser-detail.html" style="color:inherit">ビジネス1</a><span class="t-sub mono">ADV-001</span></td><td>広告主1</td><td>—</td><td>—</td><td class="nowrap">未設定</td><td class="right">—</td><td><span class="badge b-grey">下書き</span></td><td><div class="actions"><a class="ibtn ibtn-ghost" href="../cvboost-advertiser/campaign-edit-draft.html?ops=1&amp;biz=ADV-001" title="表示" aria-label="表示"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></a><a class="ibtn ibtn-ghost" href="../cvboost-advertiser/campaign-edit-draft.html?ops=1&amp;biz=ADV-001" title="編集" aria-label="編集"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></a></div></td></tr>
-<tr data-status="Running" data-biz="ADV-002"><td><a href="../cvboost-advertiser/campaign-detail-asp.html?ops=1&amp;biz=ADV-002" style="color:inherit"><b style="font-weight:500">春のスキンケア</b></a><span class="t-sub mono">C011</span></td><td><a href="advertiser-detail.html" style="color:inherit">Brand B</a><span class="t-sub mono">ADV-002</span></td><td>Brand B</td><td>ASP(Sample ASP A)</td><td>CV Boost公式</td><td class="nowrap">2026/12/05 – 2027/01/31</td><td class="right">42</td><td><span class="badge b-green">実施中</span></td><td><div class="actions"><a class="ibtn ibtn-ghost" href="../cvboost-advertiser/campaign-detail-asp.html?ops=1&amp;biz=ADV-002" title="表示" aria-label="表示"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></a><a class="ibtn ibtn-ghost" href="../cvboost-advertiser/campaign-edit-asp.html?ops=1&amp;biz=ADV-002" title="編集" aria-label="編集"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></a></div></td></tr>
-<tr data-status="Running" data-biz="ADV-003"><td><a href="../cvboost-advertiser/campaign-detail.html?ops=1&amp;biz=ADV-003" style="color:inherit"><b style="font-weight:500">ペットフード定期便</b></a><span class="t-sub mono">C021</span></td><td><a href="advertiser-detail.html" style="color:inherit">Brand C</a><span class="t-sub mono">ADV-003</span></td><td>Brand C</td><td>CSV</td><td>Brand C Shop</td><td class="nowrap">2026/12/01 – 12/25</td><td class="right">18</td><td><span class="badge b-green">実施中</span></td><td><div class="actions"><a class="ibtn ibtn-ghost" href="../cvboost-advertiser/campaign-detail.html?ops=1&amp;biz=ADV-003" title="表示" aria-label="表示"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></a><a class="ibtn ibtn-ghost" href="../cvboost-advertiser/campaign-edit.html?ops=1&amp;biz=ADV-003" title="編集" aria-label="編集"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></a></div></td></tr>
-<tr data-status="Ended" data-biz="ADV-001"><td><a href="../cvboost-advertiser/campaign-detail.html?ops=1&amp;biz=ADV-001" style="color:inherit"><b style="font-weight:500">秋コレクション発売</b></a><span class="t-sub mono">C005</span></td><td><a href="advertiser-detail.html" style="color:inherit">ビジネス1</a><span class="t-sub mono">ADV-001</span></td><td>広告主1</td><td>タグ</td><td>広告主1 公式</td><td class="nowrap">2026/09/01 – 09/30</td><td class="right">212</td><td><span class="badge b-grey">終了</span></td><td><div class="actions"><a class="ibtn ibtn-ghost" href="../cvboost-advertiser/campaign-detail.html?ops=1&amp;biz=ADV-001" title="表示" aria-label="表示"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></a><a class="ibtn ibtn-ghost" href="../cvboost-advertiser/campaign-edit.html?ops=1&amp;biz=ADV-001" title="編集" aria-label="編集"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></a></div></td></tr>
-</tbody></table></div></div></main></div></div>
-<div class="modal sm" id="m-logout" role="dialog" aria-modal="true" aria-labelledby="m-logout-t" hidden><div class="m-box"><header class="m-head"><div class="m-ico m-ico-blue"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></div><div><h3 id="m-logout-t">ログアウト</h3></div><button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></header><div class="m-body"><p>ログアウトしますか？</p></div><footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><a class="btn btn-primary" href="login.html" ><span>ログアウト</span></a></footer></div></div>
-<div class="toast t-blue" id="t-copied" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="14" height="14" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><div><b>コピーしました</b><p>クリップボードにコピーしました。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div>
-<div class="toast t-blue" id="t-export" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg><div><b>CSVをダウンロードしました</b><p>members.csv（デモのため、実際のファイルは作成されません）。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div>
-<script src="assets/js/admin.js"></script>
-<script src="../shared/js/app.js"></script>
-</body>
+  <head>
+    <script src="../auth.js"></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>キャンペーン一覧 · CV Boost 管理画面</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../shared/css/app.css">
+    <link rel="stylesheet" href="assets/css/theme.css">
+  </head>
+  <body>
+    <div class="ashell">
+      <aside class="aside"><a class="abrand" href="dashboard.html"><span class="lm"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/><path d="M5 3v4"/><path d="M19 17v4"/><path d="M3 5h4"/><path d="M17 19h4"/></svg></span><span>CV Boost</span><span class="pill">管理</span></a>
+        <nav class="anav">
+          <ul>
+            <li><a href="advertisers.html" class="" title="ビジネスアカウント"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg><span>ビジネスアカウント</span></a></li>
+            <li><a href="dashboard.html" class="on" aria-current=page title="キャンペーン状況"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg><span>キャンペーン状況</span></a></li>
+            <li><a href="redemptions.html" class="" title="ギフト"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg><span>ギフト</span></a></li>
+            <li><a href="gift-cost.html" class="" title="請求・支払"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V12"/><path d="m6 3 6 9 6-9"/><path d="M7 13h10"/><path d="M7 17h10"/></svg><span>請求・支払</span></a></li>
+            <li><a href="line-messages.html" class="" title="LINE"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span>LINE</span></a></li>
+            <li><a href="settings.html" class="" title="共通設定"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg><span>共通設定</span></a></li>
+          </ul>
+        </nav>
+        <div class="auser"><span class="avatar av-blue ">運</span><a href="my-account.html"><b>CVBoost運用者</b><small>admin@cvboost.com</small></a><button type="button" data-open="m-logout" title="ログアウト" aria-label="ログアウト"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></button></div>
+      </aside>
+      <div class="amain">
+        <header class="atop">
+          <h1>キャンペーン一覧</h1>
+          <div class="row"><button type="button" class="btn btn-white" data-toast="t-export"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg><span>CSV出力</span></button></div>
+        </header>
+        <nav class="pgtabs" aria-label="サブメニュー"><a href="dashboard.html">キャンペーン状況</a><a href="campaigns.html" class="on" aria-current="page">キャンペーン一覧</a><a href="members.html">参加者検索</a></nav>
+        <main class="acontent flush">
+          <div data-table>
+            <div style="padding:16px 32px 0">
+              <div class="alert a-blue">
+                <div>
+                  <p>全ビジネスのキャンペーンを閲覧・編集できます。「表示」「編集」はビジネス画面を<b style="display:inline;margin:0">運営モード</b>で開きます。運営が変更した内容は変更履歴に「運営」として記録され、ビジネス側にも表示されます。</p>
+                </div>
+              </div>
+            </div>
+            <div class="toolbar">
+              <div class="input has-ico search"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></span><input type="search" placeholder="キャンペーン名・ID・広告主で検索" data-search></div>
+              <label class="select">
+              <select data-filter data-key="biz">
+                <option value="All">ビジネス：すべて</option>
+                <option value="ADV-001">ビジネス1</option>
+                <option value="ADV-002">Brand B</option>
+                <option value="ADV-003">Brand C</option>
+              </select>
+              <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label>
+              <label class="select">
+              <select data-filter data-key="status">
+                <option value="All">ステータス：すべて</option>
+                <option value="Running">実施中</option>
+                <option value="Scheduled">開始前</option>
+                <option value="Draft">下書き</option>
+                <option value="Ended">終了</option>
+              </select>
+              <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label><span class="count-note">全7件</span>
+            </div>
+            <div class="table-wrap">
+              <table class="tbl ">
+                <thead>
+                  <tr>
+                    <th>キャンペーン</th>
+                    <th>ビジネス</th>
+                    <th>広告主</th>
+                    <th>計測方法</th>
+                    <th>LINE OA</th>
+                    <th>期間</th>
+                    <th class="right">承認CV</th>
+                    <th>ステータス</th>
+                    <th class="right">操作</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr data-status="Running" data-biz="ADV-001">
+                    <td><a href="../cvboost-advertiser/campaign-detail.html?ops=1&amp;biz=ADV-001" style="color:inherit"><b style="font-weight:500">冬の特別キャンペーン</b></a><span class="t-sub mono">C001</span></td>
+                    <td><a href="advertiser-detail.html" style="color:inherit">ビジネス1</a><span class="t-sub mono">ADV-001</span></td>
+                    <td>広告主1</td>
+                    <td>タグ</td>
+                    <td>広告主1 公式</td>
+                    <td class="nowrap">2026/12/01 – 12/31</td>
+                    <td class="right">160</td>
+                    <td><span class="badge b-green">実施中</span></td>
+                    <td>
+                      <div class="actions"><a class="ibtn ibtn-ghost" href="../cvboost-advertiser/campaign-detail.html?ops=1&amp;biz=ADV-001" title="表示" aria-label="表示"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></a><a class="ibtn ibtn-ghost" href="../cvboost-advertiser/campaign-edit.html?ops=1&amp;biz=ADV-001" title="編集" aria-label="編集"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></a></div>
+                    </td>
+                  </tr>
+                  <tr data-status="Running" data-biz="ADV-001">
+                    <td><a href="../cvboost-advertiser/campaign-detail.html?ops=1&amp;biz=ADV-001" style="color:inherit"><b style="font-weight:500">新規会員登録キャンペーン</b></a><span class="t-sub mono">C002</span></td>
+                    <td><a href="advertiser-detail.html" style="color:inherit">ビジネス1</a><span class="t-sub mono">ADV-001</span></td>
+                    <td>Winter Care</td>
+                    <td>API</td>
+                    <td>CV Boost公式</td>
+                    <td class="nowrap">2026/11/15 – 12/15</td>
+                    <td class="right">96</td>
+                    <td><span class="badge b-green">実施中</span></td>
+                    <td>
+                      <div class="actions"><a class="ibtn ibtn-ghost" href="../cvboost-advertiser/campaign-detail.html?ops=1&amp;biz=ADV-001" title="表示" aria-label="表示"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></a><a class="ibtn ibtn-ghost" href="../cvboost-advertiser/campaign-edit.html?ops=1&amp;biz=ADV-001" title="編集" aria-label="編集"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></a></div>
+                    </td>
+                  </tr>
+                  <tr data-status="Scheduled" data-biz="ADV-001">
+                    <td><a href="../cvboost-advertiser/campaign-detail.html?ops=1&amp;biz=ADV-001" style="color:inherit"><b style="font-weight:500">ブラックフライデー</b></a><span class="t-sub mono">C003</span></td>
+                    <td><a href="advertiser-detail.html" style="color:inherit">ビジネス1</a><span class="t-sub mono">ADV-001</span></td>
+                    <td>広告主1</td>
+                    <td>CSV</td>
+                    <td>CV Boost公式</td>
+                    <td class="nowrap">2026/11/20 – 11/30</td>
+                    <td class="right">0</td>
+                    <td><span class="badge b-blue">開始前</span></td>
+                    <td>
+                      <div class="actions"><a class="ibtn ibtn-ghost" href="../cvboost-advertiser/campaign-detail.html?ops=1&amp;biz=ADV-001" title="表示" aria-label="表示"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></a><a class="ibtn ibtn-ghost" href="../cvboost-advertiser/campaign-edit.html?ops=1&amp;biz=ADV-001" title="編集" aria-label="編集"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></a></div>
+                    </td>
+                  </tr>
+                  <tr data-status="Draft" data-biz="ADV-001">
+                    <td><a href="../cvboost-advertiser/campaign-edit-draft.html?ops=1&amp;biz=ADV-001" style="color:inherit"><b style="font-weight:500">お客様アンケート</b></a><span class="t-sub mono">C004</span></td>
+                    <td><a href="advertiser-detail.html" style="color:inherit">ビジネス1</a><span class="t-sub mono">ADV-001</span></td>
+                    <td>広告主1</td>
+                    <td>—</td>
+                    <td>—</td>
+                    <td class="nowrap">未設定</td>
+                    <td class="right">—</td>
+                    <td><span class="badge b-grey">下書き</span></td>
+                    <td>
+                      <div class="actions"><a class="ibtn ibtn-ghost" href="../cvboost-advertiser/campaign-edit-draft.html?ops=1&amp;biz=ADV-001" title="表示" aria-label="表示"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></a><a class="ibtn ibtn-ghost" href="../cvboost-advertiser/campaign-edit-draft.html?ops=1&amp;biz=ADV-001" title="編集" aria-label="編集"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></a></div>
+                    </td>
+                  </tr>
+                  <tr data-status="Running" data-biz="ADV-002">
+                    <td><a href="../cvboost-advertiser/campaign-detail-asp.html?ops=1&amp;biz=ADV-002" style="color:inherit"><b style="font-weight:500">春のスキンケア</b></a><span class="t-sub mono">C011</span></td>
+                    <td><a href="advertiser-detail.html" style="color:inherit">Brand B</a><span class="t-sub mono">ADV-002</span></td>
+                    <td>Brand B</td>
+                    <td>ASP(Sample ASP A)</td>
+                    <td>CV Boost公式</td>
+                    <td class="nowrap">2026/12/05 – 2027/01/31</td>
+                    <td class="right">42</td>
+                    <td><span class="badge b-green">実施中</span></td>
+                    <td>
+                      <div class="actions"><a class="ibtn ibtn-ghost" href="../cvboost-advertiser/campaign-detail-asp.html?ops=1&amp;biz=ADV-002" title="表示" aria-label="表示"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></a><a class="ibtn ibtn-ghost" href="../cvboost-advertiser/campaign-edit-asp.html?ops=1&amp;biz=ADV-002" title="編集" aria-label="編集"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></a></div>
+                    </td>
+                  </tr>
+                  <tr data-status="Running" data-biz="ADV-003">
+                    <td><a href="../cvboost-advertiser/campaign-detail.html?ops=1&amp;biz=ADV-003" style="color:inherit"><b style="font-weight:500">ペットフード定期便</b></a><span class="t-sub mono">C021</span></td>
+                    <td><a href="advertiser-detail.html" style="color:inherit">Brand C</a><span class="t-sub mono">ADV-003</span></td>
+                    <td>Brand C</td>
+                    <td>CSV</td>
+                    <td>Brand C Shop</td>
+                    <td class="nowrap">2026/12/01 – 12/25</td>
+                    <td class="right">18</td>
+                    <td><span class="badge b-green">実施中</span></td>
+                    <td>
+                      <div class="actions"><a class="ibtn ibtn-ghost" href="../cvboost-advertiser/campaign-detail.html?ops=1&amp;biz=ADV-003" title="表示" aria-label="表示"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></a><a class="ibtn ibtn-ghost" href="../cvboost-advertiser/campaign-edit.html?ops=1&amp;biz=ADV-003" title="編集" aria-label="編集"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></a></div>
+                    </td>
+                  </tr>
+                  <tr data-status="Ended" data-biz="ADV-001">
+                    <td><a href="../cvboost-advertiser/campaign-detail.html?ops=1&amp;biz=ADV-001" style="color:inherit"><b style="font-weight:500">秋コレクション発売</b></a><span class="t-sub mono">C005</span></td>
+                    <td><a href="advertiser-detail.html" style="color:inherit">ビジネス1</a><span class="t-sub mono">ADV-001</span></td>
+                    <td>広告主1</td>
+                    <td>タグ</td>
+                    <td>広告主1 公式</td>
+                    <td class="nowrap">2026/09/01 – 09/30</td>
+                    <td class="right">212</td>
+                    <td><span class="badge b-grey">終了</span></td>
+                    <td>
+                      <div class="actions"><a class="ibtn ibtn-ghost" href="../cvboost-advertiser/campaign-detail.html?ops=1&amp;biz=ADV-001" title="表示" aria-label="表示"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></a><a class="ibtn ibtn-ghost" href="../cvboost-advertiser/campaign-edit.html?ops=1&amp;biz=ADV-001" title="編集" aria-label="編集"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></a></div>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+    <div class="modal sm" id="m-logout" role="dialog" aria-modal="true" aria-labelledby="m-logout-t" hidden>
+      <div class="m-box">
+        <header class="m-head">
+          <div class="m-ico m-ico-blue"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></div>
+          <div>
+            <h3 id="m-logout-t">ログアウト</h3>
+          </div>
+          <button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+        </header>
+        <div class="m-body">
+          <p>ログアウトしますか？</p>
+        </div>
+        <footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><a class="btn btn-primary" href="login.html" ><span>ログアウト</span></a></footer>
+      </div>
+    </div>
+    <div class="toast t-blue" id="t-copied" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="14" height="14" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+      <div><b>コピーしました</b>
+        <p>クリップボードにコピーしました。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="toast t-blue" id="t-export" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
+      <div><b>CSVをダウンロードしました</b>
+        <p>members.csv（デモのため、実際のファイルは作成されません）。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <script src="assets/js/admin.js"></script>
+    <script src="../shared/js/app.js"></script>
+  </body>
 </html>

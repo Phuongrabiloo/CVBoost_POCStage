@@ -1,8 +1,7 @@
 <!DOCTYPE html>
 <html lang="ja">
-
-<head>
-<script src="../auth.js"></script>
+  <head>
+    <script src="../auth.js"></script>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>共通設定 · CV Boost 管理画面</title>
@@ -13,273 +12,335 @@
         rel="stylesheet">
     <link rel="stylesheet" href="../shared/css/app.css">
     <link rel="stylesheet" href="assets/css/theme.css">
-</head>
-
-<body>
+  </head>
+  <body>
     <div class="ashell">
-        <aside class="aside"><a class="abrand" href="dashboard.html"><span class="lm"><svg class="i" viewBox="0 0 24 24"
+      <aside class="aside"><a class="abrand" href="dashboard.html"><span class="lm"><svg class="i" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
                         stroke-linejoin="round" aria-hidden="true">
-                        <path
+        <path
                             d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z" />
-                        <path d="M5 3v4" />
-                        <path d="M19 17v4" />
-                        <path d="M3 5h4" />
-                        <path d="M17 19h4" />
-                    </svg></span><span>CV Boost</span><span class="pill">管理</span></a>
-            <nav class="anav"><ul><li><a href="advertisers.html" class="" title="ビジネスアカウント"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg><span>ビジネスアカウント</span></a></li><li><a href="dashboard.html" class="" title="キャンペーン状況"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg><span>キャンペーン状況</span></a></li><li><a href="redemptions.html" class="" title="ギフト"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg><span>ギフト</span></a></li><li><a href="gift-cost.html" class="" title="請求・支払"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V12"/><path d="m6 3 6 9 6-9"/><path d="M7 13h10"/><path d="M7 17h10"/></svg><span>請求・支払</span></a></li><li><a href="line-messages.html" class="" title="LINE"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span>LINE</span></a></li><li><a href="settings.html" class="on" aria-current=page title="共通設定"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg><span>共通設定</span></a></li></ul></nav>
-            <div class="auser"><span class="avatar av-blue ">運</span><a href="my-account.html"><b>CVBoost運用者</b><small>admin@cvboost.com</small></a><button type="button" data-open="m-logout"
+        <path d="M5 3v4" />
+        <path d="M19 17v4" />
+        <path d="M3 5h4" />
+        <path d="M17 19h4" />
+        </svg></span><span>CV Boost</span><span class="pill">管理</span></a>
+        <nav class="anav">
+          <ul>
+            <li><a href="advertisers.html" class="" title="ビジネスアカウント"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg><span>ビジネスアカウント</span></a></li>
+            <li><a href="dashboard.html" class="" title="キャンペーン状況"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg><span>キャンペーン状況</span></a></li>
+            <li><a href="redemptions.html" class="" title="ギフト"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg><span>ギフト</span></a></li>
+            <li><a href="gift-cost.html" class="" title="請求・支払"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V12"/><path d="m6 3 6 9 6-9"/><path d="M7 13h10"/><path d="M7 17h10"/></svg><span>請求・支払</span></a></li>
+            <li><a href="line-messages.html" class="" title="LINE"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span>LINE</span></a></li>
+            <li><a href="settings.html" class="on" aria-current=page title="共通設定"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg><span>共通設定</span></a></li>
+          </ul>
+        </nav>
+        <div class="auser"><span class="avatar av-blue ">運</span><a href="my-account.html"><b>CVBoost運用者</b><small>admin@cvboost.com</small></a><button type="button" data-open="m-logout"
                     title="ログアウト" aria-label="ログアウト"><svg class="i" viewBox="0 0 24 24" fill="none"
                         stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
                         aria-hidden="true">
-                        <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
-                        <path d="m16 17 5-5-5-5" />
-                        <path d="M21 12H9" />
-                    </svg></button></div>
-        </aside>
-        <div class="amain">
-            <header class="atop">
-                <h1>共通設定</h1>
-                <div class="row"><button type="button" class="btn btn-primary"
-                        data-toast="t-saved"><span>変更を保存</span></button></div>
-            </header>
-            <nav class="pgtabs" aria-label="サブメニュー"><a href="settings.html" class="on" aria-current="page">基本設定・ポイントルール</a><a href="asp.html">ASP接続テンプレート</a></nav><main class="acontent flush">
-                <div class="settings-row">
-                    <div>
-                        <h3>CV Boost公式LINE</h3>
-                        <p>パターンAのキャンペーンで、参加者のLINEログインと通知に使います。OAの一覧・停止は「LINE」メニューで管理します。</p>
-                        <p class="mt-8"><span class="badge b-green">● 接続済み</span></p>
-                    </div>
-                    <div class="stack">
-                        <div class="field ">
-                            <div class="label-row"><label>LINE OA ID<span class="req">*</span></label></div>
-                            <div class="input"><input type="text" value="@cvboost" placeholder=""></div>
-                        </div>
-                        <p class="subhd">LINEログインチャネル</p>
-                        <div class="grid-2">
-                            <div class="field ">
-                                <div class="label-row"><label>チャネルID<span class="req">*</span></label></div>
-                                <div class="input"><input type="text" value="2000000001" placeholder=""></div>
-                            </div>
-                            <div class="field ">
-                                <div class="label-row"><label>チャネルシークレット<span class="req">*</span></label></div>
-                                <div class="input"><input type="password" value="secretsecret1234"><span
-                                        class="inp-suf"><button type="button" class="pw-eye" aria-label="表示"><span
-                                                class="i-show"><svg class="i" viewBox="0 0 24 24" fill="none"
-                                                    stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
-                                                    stroke-linejoin="round" aria-hidden="true">
-                                                    <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" />
-                                                    <circle cx="12" cy="12" r="3" />
-                                                </svg></span><span class="i-hide" style="display:none"><svg class="i"
-                                                    viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                                    stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
-                                                    aria-hidden="true">
-                                                    <path d="M9.88 9.88a3 3 0 1 0 4.24 4.24" />
-                                                    <path
-                                                        d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68" />
-                                                    <path
-                                                        d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61" />
-                                                    <path d="m2 2 20 20" />
-                                                </svg></span></button></span></div>
-                            </div>
-                        </div>
-                        <p class="subhd">Messaging APIチャネル</p>
-                        <div class="grid-2">
-                            <div class="field ">
-                                <div class="label-row"><label>チャネルID<span class="req">*</span></label></div>
-                                <div class="input"><input type="text" value="2000000002" placeholder=""></div>
-                            </div>
-                            <div class="field ">
-                                <div class="label-row"><label>チャネルアクセストークン<span class="req">*</span></label></div>
-                                <div class="input"><input type="password" value="tokentokentokentokentoken12"><span
-                                        class="inp-suf"><button type="button" class="pw-eye" aria-label="表示"><span
-                                                class="i-show"><svg class="i" viewBox="0 0 24 24" fill="none"
-                                                    stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
-                                                    stroke-linejoin="round" aria-hidden="true">
-                                                    <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" />
-                                                    <circle cx="12" cy="12" r="3" />
-                                                </svg></span><span class="i-hide" style="display:none"><svg class="i"
-                                                    viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                                    stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
-                                                    aria-hidden="true">
-                                                    <path d="M9.88 9.88a3 3 0 1 0 4.24 4.24" />
-                                                    <path
-                                                        d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68" />
-                                                    <path
-                                                        d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61" />
-                                                    <path d="m2 2 20 20" />
-                                                </svg></span></button></span></div>
-                            </div>
-                        </div>
-                    </div>
+          <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+          <path d="m16 17 5-5-5-5" />
+          <path d="M21 12H9" />
+          </svg></button>
+        </div>
+      </aside>
+      <div class="amain">
+        <header class="atop">
+          <h1>共通設定</h1>
+          <div class="row"><button type="button" class="btn btn-primary"
+                        data-toast="t-saved"><span>変更を保存</span></button>
+          </div>
+        </header>
+        <nav class="pgtabs" aria-label="サブメニュー"><a href="settings.html" class="on" aria-current="page">基本設定・ポイントルール</a><a href="asp.html">ASP接続テンプレート</a></nav>
+        <main class="acontent flush">
+          <div class="settings-row">
+            <div>
+              <h3>CV Boost公式LINE</h3>
+              <p>パターンAのキャンペーンで、参加者のLINEログインと通知に使います。OAの一覧・停止は「LINE」メニューで管理します。</p>
+              <p class="mt-8"><span class="badge b-green">● 接続済み</span></p>
+            </div>
+            <div class="stack">
+              <div class="field ">
+                <div class="label-row"><label>LINE OA ID<span class="req">*</span></label></div>
+                <div class="input"><input type="text" value="@cvboost" placeholder=""></div>
+              </div>
+              <p class="subhd">LINEログインチャネル</p>
+              <div class="grid-2">
+                <div class="field ">
+                  <div class="label-row"><label>チャネルID<span class="req">*</span></label></div>
+                  <div class="input"><input type="text" value="2000000001" placeholder=""></div>
                 </div>
-                <div class="settings-row">
-                    <div>
-                        <h3>Digico連携</h3>
-                        <p>ギフトはDigico経由で発行します。</p>
-                        <p class="mt-8"><span class="badge b-green">● 接続済み</span></p>
-                    </div>
-                    <div class="stack">
-                        <div class="field ">
-                            <div class="label-row"><label>APIエンドポイント<span class="req">*</span></label></div>
-                            <div class="input mono"><input type="text" value="https://api.digico.jp/v1" placeholder="">
-                            </div>
-                        </div>
-                        <div class="field ">
-                            <div class="label-row"><label>APIキー<span class="req">*</span></label></div>
-                            <div class="input"><input type="password" value="digicokey12345678901"><span
+                <div class="field ">
+                  <div class="label-row"><label>チャネルシークレット<span class="req">*</span></label></div>
+                  <div class="input"><input type="password" value="secretsecret1234"><span
+                                        class="inp-suf"><button type="button" class="pw-eye" aria-label="表示"><span
+                                                class="i-show"><svg class="i" viewBox="0 0 24 24" fill="none"
+                                                    stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                                                    stroke-linejoin="round" aria-hidden="true">
+                    <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" />
+                    <circle cx="12" cy="12" r="3" />
+                    </svg></span><span class="i-hide" style="display:none"><svg class="i"
+                                                    viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                                    stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                                                    aria-hidden="true">
+                    <path d="M9.88 9.88a3 3 0 1 0 4.24 4.24" />
+                    <path
+                                                        d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68" />
+                    <path
+                                                        d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61" />
+                    <path d="m2 2 20 20" />
+                    </svg></span></button></span>
+                  </div>
+                </div>
+              </div>
+              <p class="subhd">Messaging APIチャネル</p>
+              <div class="grid-2">
+                <div class="field ">
+                  <div class="label-row"><label>チャネルID<span class="req">*</span></label></div>
+                  <div class="input"><input type="text" value="2000000002" placeholder=""></div>
+                </div>
+                <div class="field ">
+                  <div class="label-row"><label>チャネルアクセストークン<span class="req">*</span></label></div>
+                  <div class="input"><input type="password" value="tokentokentokentokentoken12"><span
+                                        class="inp-suf"><button type="button" class="pw-eye" aria-label="表示"><span
+                                                class="i-show"><svg class="i" viewBox="0 0 24 24" fill="none"
+                                                    stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                                                    stroke-linejoin="round" aria-hidden="true">
+                    <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" />
+                    <circle cx="12" cy="12" r="3" />
+                    </svg></span><span class="i-hide" style="display:none"><svg class="i"
+                                                    viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                                    stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                                                    aria-hidden="true">
+                    <path d="M9.88 9.88a3 3 0 1 0 4.24 4.24" />
+                    <path
+                                                        d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68" />
+                    <path
+                                                        d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61" />
+                    <path d="m2 2 20 20" />
+                    </svg></span></button></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="settings-row">
+            <div>
+              <h3>Digico連携</h3>
+              <p>ギフトはDigico経由で発行します。</p>
+              <p class="mt-8"><span class="badge b-green">● 接続済み</span></p>
+            </div>
+            <div class="stack">
+              <div class="field ">
+                <div class="label-row"><label>APIエンドポイント<span class="req">*</span></label></div>
+                <div class="input mono"><input type="text" value="https://api.digico.jp/v1" placeholder=""></div>
+              </div>
+              <div class="field ">
+                <div class="label-row"><label>APIキー<span class="req">*</span></label></div>
+                <div class="input"><input type="password" value="digicokey12345678901"><span
                                     class="inp-suf"><button type="button" class="pw-eye" aria-label="表示"><span
                                             class="i-show"><svg class="i" viewBox="0 0 24 24" fill="none"
                                                 stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
                                                 stroke-linejoin="round" aria-hidden="true">
-                                                <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" />
-                                                <circle cx="12" cy="12" r="3" />
-                                            </svg></span><span class="i-hide" style="display:none"><svg class="i"
+                  <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" />
+                  <circle cx="12" cy="12" r="3" />
+                  </svg></span><span class="i-hide" style="display:none"><svg class="i"
                                                 viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
                                                 stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                                <path d="M9.88 9.88a3 3 0 1 0 4.24 4.24" />
-                                                <path
+                  <path d="M9.88 9.88a3 3 0 1 0 4.24 4.24" />
+                  <path
                                                     d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68" />
-                                                <path
+                  <path
                                                     d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61" />
-                                                <path d="m2 2 20 20" />
-                                            </svg></span></button></span></div>
-                        </div>
-                        <div class="row-between"><span class="muted small" data-last>最終確認：2026/11/12 09:00 ·
-                                OK</span><button type="button" class="btn btn-white" data-test><svg class="i"
+                  <path d="m2 2 20 20" />
+                  </svg></span></button></span>
+                </div>
+              </div>
+              <div class="row-between"><span class="muted small" data-last>最終確認：2026/11/12 09:00 · OK</span><button type="button" class="btn btn-white" data-test><svg class="i"
                                     viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
                                     stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                    <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" />
-                                    <path d="M21 3v5h-5" />
-                                    <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" />
-                                    <path d="M8 16H3v5" />
-                                </svg><span>接続テスト</span></button></div>
-                    </div>
+                <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" />
+                <path d="M21 3v5h-5" />
+                <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" />
+                <path d="M8 16H3v5" />
+                </svg><span>接続テスト</span></button>
+              </div>
+            </div>
+          </div>
+          <div class="settings-row">
+            <div>
+              <h3 id="points">ポイントルール</h3>
+              <p>全キャンペーン共通のルールです。フェーズ1では、キャンペーンごとに設定した固定ポイントを付与します。購入金額に応じた割合での付与はフェーズ2で対応予定です。</p>
+            </div>
+            <div class="stack" style="max-width:520px">
+              <div class="grid-2">
+                <div class="field ">
+                  <div class="label-row"><label>有効期限<span class="req">*</span></label></div>
+                  <div class="input"><input type="text" value="180" placeholder=""><span class="inp-suf">日</span></div>
+                  <p class="hint">最後にポイントを付与した日から起算します。新たに付与すると、保有ポイント全体の有効期限が延長されます。</p>
                 </div>
-                <div class="settings-row">
-                    <div>
-                        <h3 id="points">ポイントルール</h3>
-                        <p>全キャンペーン共通のルールです。フェーズ1では、キャンペーンごとに設定した固定ポイントを付与します。購入金額に応じた割合での付与はフェーズ2で対応予定です。</p>
-                    </div>
-                    <div class="stack" style="max-width:520px"><div class="grid-2"><div class="field "><div class="label-row"><label>有効期限<span class="req">*</span></label></div><div class="input"><input type="text" value="180" placeholder=""><span class="inp-suf">日</span></div><p class="hint">最後にポイントを付与した日から起算します。新たに付与すると、保有ポイント全体の有効期限が延長されます。</p></div>
-<div class="field "><div class="label-row"><label>最低交換ポイント</label></div><div class="input"><input type="text" value="なし" placeholder="" disabled><span class="inp-suf">pt</span></div><p class="hint">最低交換ポイントは設けません。1pt単位で保有ポイントまで交換できます。</p></div></div>
-<div class="field "><div class="label-row"><label>失効前のお知らせ</label></div><div class="input"><input type="text" value="30" placeholder=""><span class="inp-suf">日前</span></div><p class="hint">LINEで「ポイント失効間近」のお知らせを送るタイミングです。</p></div>
-
-                        <div class="field ">
-                            <div class="label-row"><label>1ポイントあたり<span class="req">*</span></label></div>
-                            <div class="input has-ico"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24"
+                <div class="field ">
+                  <div class="label-row"><label>最低交換ポイント</label></div>
+                  <div class="input"><input type="text" value="なし" placeholder="" disabled><span class="inp-suf">pt</span></div>
+                  <p class="hint">最低交換ポイントは設けません。1pt単位で保有ポイントまで交換できます。</p>
+                </div>
+              </div>
+              <div class="field ">
+                <div class="label-row"><label>失効前のお知らせ</label></div>
+                <div class="input"><input type="text" value="30" placeholder=""><span class="inp-suf">日前</span></div>
+                <p class="hint">LINEで「ポイント失効間近」のお知らせを送るタイミングです。</p>
+              </div>
+              <div class="field ">
+                <div class="label-row"><label>1ポイントあたり<span class="req">*</span></label></div>
+                <div class="input has-ico"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24"
                                         fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
                                         stroke-linejoin="round" aria-hidden="true">
-                                        <circle cx="8" cy="8" r="6" />
-                                        <path d="M18.09 10.37A6 6 0 1 1 10.34 18" />
-                                        <path d="M7 6h1v4" />
-                                        <path d="m16.71 13.88.7.71-2.82 2.82" />
-                                    </svg></span><input type="text" value="1" placeholder=""><span
-                                    class="inp-suf">円</span></div>
-                        </div>
-                        <div class="alert a-amber"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  <circle cx="8" cy="8" r="6" />
+                  <path d="M18.09 10.37A6 6 0 1 1 10.34 18" />
+                  <path d="M7 6h1v4" />
+                  <path d="m16.71 13.88.7.71-2.82 2.82" />
+                  </svg></span><input type="text" value="1" placeholder=""><span
+                                    class="inp-suf">円</span>
+                </div>
+              </div>
+              <div class="alert a-amber"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" />
-                                <path d="M12 9v4" />
-                                <path d="M12 17h.01" />
-                            </svg>
-                            <div>
-                                <p>1 pt = 1円 は暫定です。有効期限180日はお客様のご依頼（2026/11）に基づきます。最低交換ポイントは設けません（12/09決定）。</p>
-                            </div>
-                        </div>
-                        <p class="hint">レートを変更しても表示金額が変わるだけで、ポイント残高は変わりません。</p>
-                    </div>
+                <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" />
+                <path d="M12 9v4" />
+                <path d="M12 17h.01" />
+                </svg>
+                <div>
+                  <p>1 pt = 1円 は暫定です。有効期限180日はお客様のご依頼（2026/11）に基づきます。最低交換ポイントは設けません（12/09決定）。</p>
                 </div>
-            <div class="settings-row">
-                    <div>
-                        <h3>計測の共通設定</h3>
-                        <p>ワンストップ（タグ／API／CSV）で計測するキャンペーンに適用される、システム全体の設定です。ASP計測のキャンペーンはASPのタグとポストバックで計測するため、この設定は使用しません。</p>
-                    </div>
-                    <div class="stack" style="max-width:640px">
-                        <div class="alert a-blue"><div><b>共通設定とビジネスごとの設定</b><p>タグのファイルは全ビジネス共通です。どのビジネスの成果かは、タグに含まれる<b style="display:inline;margin:0">ビジネスID</b>で判別します。</p></div></div>
-                        <div class="cmp2">
-                          <div class="cmp-c"><span class="cmp-t">共通（この画面）</span><ul><li>タグの配信ドメイン</li><li>click_idパラメータ名の初期値</li><li>CV受信APIのレート制限</li></ul></div>
-                          <div class="cmp-c own"><span class="cmp-t">ビジネスごと（ビジネスの「アカウント設定 › 計測連携」）</span><ul><li>タグ（ビジネスID入り）</li><li>許可ドメイン</li><li>APIキー</li><li>click_idパラメータ名</li></ul></div>
-                        </div>
-                        <div class="preview-box"><span class="lbl">ビジネスがサイトに設置するタグの例</span><code>&lt;script src="https://<mark>tag.cvboost.jp</mark>/v1/cvb.js" data-account="<mark class="own">ADV-001</mark>" async&gt;&lt;/script&gt;</code><span class="lbl" style="display:block;margin-top:6px;font-size:12px"><mark>共通</mark> <mark class="own">ビジネスごと</mark></span></div>
-                        <div class="field "><div class="label-row"><label>タグの配信ドメイン</label></div><div class="input ro mono"><input type="text" value="tag.cvboost.jp" disabled></div><p class="lockw">変更すると全ビジネスのサイトに設置済みのタグが動作しなくなるため、この画面では変更できません。</p></div>
-                        <div class="field "><div class="label-row"><label>click_idパラメータ名の初期値</label></div><div class="input mono"><input type="text" value="cvb_click_id"></div><p class="hint">新規作成するビジネスに設定されるパラメータ名です。既存のビジネスには影響しません。サイトの既存パラメータと重複する場合は、ビジネスごとに変更できます。</p></div>
-                        <div class="field "><div class="label-row"><label>CV受信APIのレート制限</label></div><div class="input"><input type="text" value="600"><span class="inp-suf">件／分（APIキーごと）</span></div><p class="hint">APIキーごとの上限です。上限を超えた送信はエラーとなるため、送信元で再送してください。</p></div>
-                    </div>
+              </div>
+              <p class="hint">レートを変更しても表示金額が変わるだけで、ポイント残高は変わりません。</p>
+            </div>
+          </div>
+          <div class="settings-row">
+            <div>
+              <h3>計測の共通設定</h3>
+              <p>ワンストップ（タグ／API／CSV）で計測するキャンペーンに適用される、システム全体の設定です。ASP計測のキャンペーンはASPのタグとポストバックで計測するため、この設定は使用しません。</p>
+            </div>
+            <div class="stack" style="max-width:640px">
+              <div class="alert a-blue">
+                <div><b>共通設定とビジネスごとの設定</b>
+                  <p>タグのファイルは全ビジネス共通です。どのビジネスの成果かは、タグに含まれる<b style="display:inline;margin:0">ビジネスID</b>で判別します。</p>
                 </div>
-</main>
-        </div>
+              </div>
+              <div class="cmp2">
+                <div class="cmp-c"><span class="cmp-t">共通（この画面）</span>
+                  <ul>
+                    <li>タグの配信ドメイン</li>
+                    <li>click_idパラメータ名の初期値</li>
+                    <li>CV受信APIのレート制限</li>
+                  </ul>
+                </div>
+                <div class="cmp-c own"><span class="cmp-t">ビジネスごと（ビジネスの「アカウント設定 › 計測連携」）</span>
+                  <ul>
+                    <li>タグ（ビジネスID入り）</li>
+                    <li>許可ドメイン</li>
+                    <li>APIキー</li>
+                    <li>click_idパラメータ名</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="preview-box"><span class="lbl">ビジネスがサイトに設置するタグの例</span><code>&lt;script src="https://<mark>tag.cvboost.jp</mark>/v1/cvb.js" data-account="<mark class="own">ADV-001</mark>" async&gt;&lt;/script&gt;</code><span class="lbl" style="display:block;margin-top:6px;font-size:12px"><mark>共通</mark> <mark class="own">ビジネスごと</mark></span></div>
+              <div class="field ">
+                <div class="label-row"><label>タグの配信ドメイン</label></div>
+                <div class="input ro mono"><input type="text" value="tag.cvboost.jp" disabled></div>
+                <p class="lockw">変更すると全ビジネスのサイトに設置済みのタグが動作しなくなるため、この画面では変更できません。</p>
+              </div>
+              <div class="field ">
+                <div class="label-row"><label>click_idパラメータ名の初期値</label></div>
+                <div class="input mono"><input type="text" value="cvb_click_id"></div>
+                <p class="hint">新規作成するビジネスに設定されるパラメータ名です。既存のビジネスには影響しません。サイトの既存パラメータと重複する場合は、ビジネスごとに変更できます。</p>
+              </div>
+              <div class="field ">
+                <div class="label-row"><label>CV受信APIのレート制限</label></div>
+                <div class="input"><input type="text" value="600"><span class="inp-suf">件／分（APIキーごと）</span></div>
+                <p class="hint">APIキーごとの上限です。上限を超えた送信はエラーとなるため、送信元で再送してください。</p>
+              </div>
+            </div>
+          </div>
+        </main>
+      </div>
     </div>
     <div class="modal sm" id="m-logout" role="dialog" aria-modal="true" aria-labelledby="m-logout-t" hidden>
-        <div class="m-box">
-            <header class="m-head">
-                <div class="m-ico m-ico-blue"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      <div class="m-box">
+        <header class="m-head">
+          <div class="m-ico m-ico-blue"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                         stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
-                        <path d="m16 17 5-5-5-5" />
-                        <path d="M21 12H9" />
-                    </svg></div>
-                <div>
-                    <h3 id="m-logout-t">ログアウト</h3>
-                </div><button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24"
+            <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+            <path d="m16 17 5-5-5-5" />
+            <path d="M21 12H9" />
+            </svg>
+          </div>
+          <div>
+            <h3 id="m-logout-t">ログアウト</h3>
+          </div>
+          <button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
                         stroke-linejoin="round" aria-hidden="true">
-                        <path d="M18 6 6 18" />
-                        <path d="m6 6 12 12" />
-                    </svg></button>
-            </header>
-            <div class="m-body">
-                <p>ログアウトしますか？</p>
-            </div>
-            <footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><a
-                    class="btn btn-primary" href="login.html"><span>ログアウト</span></a></footer>
+          <path d="M18 6 6 18" />
+          <path d="m6 6 12 12" />
+          </svg></button>
+        </header>
+        <div class="m-body">
+          <p>ログアウトしますか？</p>
         </div>
+        <footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><a
+                    class="btn btn-primary" href="login.html"><span>ログアウト</span></a>
+        </footer>
+      </div>
     </div>
     <div class="toast t-blue" id="t-copied" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none"
             stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <rect x="8" y="8" width="14" height="14" rx="2" />
-            <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
-        </svg>
-        <div><b>コピーしました</b>
-            <p>クリップボードにコピーしました。</p>
-        </div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24"
+      <rect x="8" y="8" width="14" height="14" rx="2" />
+      <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+      </svg>
+      <div><b>コピーしました</b>
+        <p>クリップボードにコピーしました。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24"
                 fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
                 aria-hidden="true">
-                <path d="M18 6 6 18" />
-                <path d="m6 6 12 12" />
-            </svg></button>
+      <path d="M18 6 6 18" />
+      <path d="m6 6 12 12" />
+      </svg></button>
     </div>
     <div class="toast t-green" id="t-saved" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none"
             stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="10" />
-            <path d="m9 12 2 2 4-4" />
-        </svg>
-        <div><b>設定を保存しました</b>
-            <p>変更はすぐに反映されます。</p>
-        </div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24"
+      <circle cx="12" cy="12" r="10" />
+      <path d="m9 12 2 2 4-4" />
+      </svg>
+      <div><b>設定を保存しました</b>
+        <p>変更はすぐに反映されます。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24"
                 fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
                 aria-hidden="true">
-                <path d="M18 6 6 18" />
-                <path d="m6 6 12 12" />
-            </svg></button>
+      <path d="M18 6 6 18" />
+      <path d="m6 6 12 12" />
+      </svg></button>
     </div>
     <div class="toast t-green" id="t-ok" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none"
             stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="10" />
-            <path d="m9 12 2 2 4-4" />
-        </svg>
-        <div><b>接続OK</b>
-            <p>Digicoから182msで応答がありました。</p>
-        </div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24"
+      <circle cx="12" cy="12" r="10" />
+      <path d="m9 12 2 2 4-4" />
+      </svg>
+      <div><b>接続OK</b>
+        <p>Digicoから182msで応答がありました。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24"
                 fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
                 aria-hidden="true">
-                <path d="M18 6 6 18" />
-                <path d="m6 6 12 12" />
-            </svg></button>
+      <path d="M18 6 6 18" />
+      <path d="m6 6 12 12" />
+      </svg></button>
     </div>
     <script>var tb = document.querySelector("[data-test]"); tb.addEventListener("click", function () { tb.disabled = true; tb.querySelector("span").textContent = "テスト中…"; setTimeout(function () { tb.disabled = false; tb.querySelector("span").textContent = "接続テスト"; document.querySelector("[data-last]").textContent = "最終確認:たった今 · OK"; window.CVB.toast("t-ok") }, 800) });</script>
     <script src="assets/js/admin.js"></script>
     <script src="../shared/js/app.js"></script>
-</body>
-
+  </body>
 </html>

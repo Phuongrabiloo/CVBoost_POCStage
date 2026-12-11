@@ -1,60 +1,451 @@
 <!DOCTYPE html>
 <html lang="ja">
-<head>
-<script src="../auth.js"></script>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>メディア応募 · CV Boost ビジネス</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/css/app.css"><link rel="stylesheet" href="assets/css/advertiser.css">
-<script>try{if(localStorage.getItem('cvb-collapsed')==='1')document.documentElement.classList.add('collapsed')}catch(e){}</script>
-</head>
-<body class="app ">
-<div class="shell"><aside class="sidebar">
-  <div class="sb-top">
-    <a class="logo" href="campaigns.html"><span class="logo-mark"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/><path d="M5 3v4"/><path d="M19 17v4"/><path d="M3 5h4"/><path d="M17 19h4"/></svg></span><span class="logo-txt">CV Boost</span></a>
-    <button type="button" class="sb-toggle" data-collapse title="サイドバーを折りたたむ" aria-label="サイドバーの切り替え"><svg class="i i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18"/><path d="m16 15-3-3 3-3"/></svg><svg class="i i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18"/><path d="m14 9 3 3-3 3"/></svg></button>
-    <span class="adv-tag">ビジネス1</span>
-  </div>
-  <nav class="sb-nav"><div class="nav-group"><p class="nav-label">メニュー</p><ul><li><a href="campaigns.html" class="nav-a" title="キャンペーン"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg><span>キャンペーン</span></a></li><li><a href="results.html" class="nav-a" title="成果確認"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg><span>成果確認</span></a></li><li><a href="line-messages.html" class="nav-a" title="LINE設定"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span>LINE設定</span></a></li><li><a href="profile.html" class="nav-a" title="アカウント設定"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg><span>アカウント設定</span></a></li></ul></div></nav>
-  <div class="sb-user">
-    <a class="sb-me" href="profile.html" title="プロフィール"><span class="avatar av-blue ">管</span><span class="sb-me-txt"><b>ビジネス管理者</b><small>admin@advertiser1.jp</small></span></a>
-    <button type="button" class="btn btn-soft btn-sm sb-logout" data-open="m-logout"><span>ログアウト</span></button>
-    <button type="button" class="ibtn ibtn-ghost sb-logout-ico" data-open="m-logout" title="ログアウト" aria-label="ログアウト"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></button>
-  </div>
-</aside><div class="main"><header class="topbar"><div class="tb-title"><h1>メディア応募<span class="p2-note">フェーズ2 · メニュー非表示</span></h1></div><div class="tb-actions"></div></header><main class="content"><section class="card" data-table>
-<div class="toolbar"><div class="input has-ico search"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></span><input type="search" placeholder="メディア名で検索" data-search ></div><label class="select"><select data-filter data-key="camp"><option value="All">キャンペーン: すべて</option><option value="Winter Deal">キャンペーン: 冬の特別キャンペーン</option><option value="Black Friday">キャンペーン: ブラックフライデー</option><option value="Autumn collection launch">キャンペーン: 秋コレクション発売</option></select><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label><label class="select"><select data-filter data-key="status"><option value="All">ステータス: すべて</option><option value="Pending">ステータス: 審査中</option><option value="Approved">ステータス: 承認</option><option value="Stopped">ステータス: 停止</option><option value="Rejected">ステータス: 却下</option></select><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label><label class="select"><select data-filter data-key="type"><option value="All">種別: すべて</option><option value="Blog">種別: ブログ</option><option value="Influencer">種別: インフルエンサー</option><option value="Website">種別: ウェブサイト</option></select><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label><span class="spacer"></span><span class="count" style="height:26px;padding:0 10px;font-size:13px">審査待ち 3件</span></div>
-<div class="table-wrap"><table class="tbl "><thead><tr><th>メディア</th><th>種別</th><th>キャンペーン</th><th>応募日時</th><th>ステータス</th><th class="right">操作</th></tr></thead><tbody><tr data-status="Pending" data-type="Blog" data-camp="冬の特別キャンペーン"><td><div class="person"><span class="avatar av-pink solid">SB</span><b>Sakura Beauty Blog</b></div></td><td><span class="badge b-grey">ブログ</span></td>
-<td>冬の特別キャンペーン</td><td>2026/12/11</td><td><span class="badge b-amber">審査中</span></td><td><div class="actions" style="align-items:center"><button type="button" class="btn btn-link" data-open="sp-media" data-backdrop="sp-bd" data-media="Sakura Beauty Blog"><span>プロフィールを見る</span></button><button type="button" class="btn btn-white btn-sm" style="color:var(--green);border-color:var(--green-line)" data-toast="t-approved-app"><span>承認</span></button><button type="button" class="btn btn-white btn-sm" style="color:var(--red);border-color:var(--red-line)" data-open="m-reject-app" data-media="Sakura Beauty Blog" data-camp="冬の特別キャンペーン"><span>却下</span></button></div></td></tr><tr data-status="Pending" data-type="Influencer" data-camp="冬の特別キャンペーン"><td><div class="person"><span class="avatar av-violet solid">KF</span><b>Kenji Fit</b></div></td><td><span class="badge b-grey">インフルエンサー</span></td>
-<td>冬の特別キャンペーン</td><td>2026/12/12</td><td><span class="badge b-amber">審査中</span></td><td><div class="actions" style="align-items:center"><button type="button" class="btn btn-link" data-open="sp-media" data-backdrop="sp-bd" data-media="Kenji Fit"><span>プロフィールを見る</span></button><button type="button" class="btn btn-white btn-sm" style="color:var(--green);border-color:var(--green-line)" data-toast="t-approved-app"><span>承認</span></button><button type="button" class="btn btn-white btn-sm" style="color:var(--red);border-color:var(--red-line)" data-open="m-reject-app" data-media="Kenji Fit" data-camp="冬の特別キャンペーン"><span>却下</span></button></div></td></tr><tr data-status="Pending" data-type="Influencer" data-camp="ブラックフライデー"><td><div class="person"><span class="avatar av-green solid">LV</span><b>Lan Vlog</b></div></td><td><span class="badge b-grey">インフルエンサー</span></td>
-<td>ブラックフライデー</td><td>2026/11/18</td><td><span class="badge b-amber">審査中</span></td><td><div class="actions" style="align-items:center"><button type="button" class="btn btn-link" data-open="sp-media" data-backdrop="sp-bd" data-media="Lan Vlog"><span>プロフィールを見る</span></button><button type="button" class="btn btn-white btn-sm" style="color:var(--green);border-color:var(--green-line)" data-toast="t-approved-app"><span>承認</span></button><button type="button" class="btn btn-white btn-sm" style="color:var(--red);border-color:var(--red-line)" data-open="m-reject-app" data-media="Lan Vlog" data-camp="ブラックフライデー"><span>却下</span></button></div></td></tr><tr data-status="Approved" data-type="Influencer" data-camp="冬の特別キャンペーン"><td><div class="person"><span class="avatar av-amber solid">HB</span><a href="media-detail.html" style="color:inherit"><b>Hana Beauty</b></a></div></td><td><span class="badge b-grey">インフルエンサー</span></td>
-<td>冬の特別キャンペーン</td><td>2026/11/28</td><td><span class="badge b-green">承認</span></td><td><div class="actions" style="align-items:center"><button type="button" class="btn btn-link" data-open="sp-media" data-backdrop="sp-bd" data-media="Hana Beauty"><span>プロフィールを見る</span></button><button type="button" class="btn btn-white btn-sm" data-open="m-stop" data-media="Hana Beauty" data-camp="冬の特別キャンペーン"><span>提携を停止</span></button></div></td></tr><tr data-status="Approved" data-type="Influencer" data-camp="秋コレクション発売"><td><div class="person"><span class="avatar av-amber solid">HB</span><a href="media-detail.html" style="color:inherit"><b>Hana Beauty</b></a></div></td><td><span class="badge b-grey">インフルエンサー</span></td>
-<td>秋コレクション発売</td><td>2026/09/02</td><td><span class="badge b-green">承認</span></td><td><div class="actions" style="align-items:center"><button type="button" class="btn btn-link" data-open="sp-media" data-backdrop="sp-bd" data-media="Hana Beauty"><span>プロフィールを見る</span></button><button type="button" class="btn btn-white btn-sm" data-open="m-stop" data-media="Hana Beauty" data-camp="秋コレクション発売"><span>提携を停止</span></button></div></td></tr><tr data-status="Approved" data-type="Blog" data-camp="冬の特別キャンペーン"><td><div class="person"><span class="avatar av-teal solid">MB</span><b>Mommy Review</b></div></td><td><span class="badge b-grey">ブログ</span></td>
-<td>冬の特別キャンペーン</td><td>2026/11/29</td><td><span class="badge b-green">承認</span></td><td><div class="actions" style="align-items:center"><button type="button" class="btn btn-link" data-open="sp-media" data-backdrop="sp-bd" data-media="Mommy Review"><span>プロフィールを見る</span></button><button type="button" class="btn btn-white btn-sm" data-open="m-stop" data-media="Mommy Review" data-camp="冬の特別キャンペーン"><span>提携を停止</span></button></div></td></tr><tr data-status="Stopped" data-type="Website" data-camp="ブラックフライデー"><td><div class="person"><span class="avatar av-blue solid">TD</span><b>Tokyo Deals</b></div></td><td><span class="badge b-grey">ウェブサイト</span></td>
-<td>ブラックフライデー</td><td>2026/11/15</td><td><span class="badge b-grey">停止</span></td><td><div class="actions" style="align-items:center"><button type="button" class="btn btn-link" data-open="sp-media" data-backdrop="sp-bd" data-media="Tokyo Deals"><span>プロフィールを見る</span></button><button type="button" class="btn btn-white btn-sm" data-toast="t-resumed-p"><span>再開</span></button></div></td></tr><tr data-status="Rejected" data-type="Website" data-camp="冬の特別キャンペーン"><td><div class="person"><span class="avatar av-grey solid">CH</span><b>Coupon Hub</b></div></td><td><span class="badge b-grey">ウェブサイト</span></td>
-<td>冬の特別キャンペーン</td><td>2026/12/04</td><td><span class="badge b-red">却下</span></td><td><div class="actions" style="align-items:center"><button type="button" class="btn btn-link" data-open="m-reason-app"><span>理由を見る</span></button></div></td></tr><tr data-status="Rejected" data-type="Website" data-camp="冬の特別キャンペーン"><td><div class="person"><span class="avatar av-red solid">DS</span><b>Deal Spam 24</b></div></td><td><span class="badge b-grey">ウェブサイト</span></td>
-<td>冬の特別キャンペーン</td><td>2026/12/05</td><td><span class="badge b-red">却下 · ブロック</span></td><td><div class="actions" style="align-items:center"><button type="button" class="btn btn-link" data-open="m-reason-app"><span>理由を見る</span></button><button type="button" class="btn btn-white btn-sm" data-toast="t-unblocked"><span>ブロック解除</span></button></div></td></tr><tr data-empty-row data-empty hidden><td colspan="6" class="empty">条件に一致する応募はありません。</td></tr></tbody></table></div>
-<div class="card-list-foot" style="min-height:120px"><nav class="pagination" aria-label="ページ送り"><button type="button" class="pg" aria-label="前へ" disabled><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button><button type="button" class="pg on">1</button><button type="button" class="pg">2</button><button type="button" class="pg">3</button><button type="button" class="pg">4</button><button type="button" class="pg">5</button><button type="button" class="pg" aria-label="次へ"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></nav></div></section>
-<p class="hint mt-16">メディアは CV Boost が作成し、CV Boost のメディアを受け付けるキャンペーンに応募します。承認・却下・提携停止はここでも各キャンペーンの「応募」タブでも行えます(操作もデータも同じです)。</p></main></div></div><div class="modal " id="m-reject-app" role="dialog" aria-modal="true" aria-labelledby="m-reject-app-t" hidden><div class="m-box"><header class="m-head"><div class="m-ico m-ico-red"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></div><div><h3 id="m-reject-app-t">応募を却下</h3><p class="m-sub"><span data-fill-media>Kenji Fit</span> · 冬の特別キャンペーン</p></div><button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></header><div class="m-body"><div class="field "><div class="label-row"><label>却下理由<span class="req">*</span></label></div><div class="input ta"><textarea rows="3" placeholder="" >現時点ではオーディエンスが女性向けスキンケア商品に合っていません。</textarea></div><p class="hint">この理由はメディアに表示されます。</p></div>
-<label class="check" style="align-items:flex-start"><input type="checkbox" style="margin-top:3px"><span><b>却下して再応募をブロック</b><br><span class="muted small">ブロックを解除するまで、メディアはこのキャンペーンに再応募できません。</span></span></label></div><footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><button type="button" class="btn btn-danger" data-close data-toast="t-rejected-app"><span>却下</span></button></footer></div></div><div class="modal sm" id="m-stop" role="dialog" aria-modal="true" aria-labelledby="m-stop-t" hidden><div class="m-box"><header class="m-head"><div class="m-ico m-ico-red"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/></svg></div><div><h3 id="m-stop-t"><span data-fill-media>Hana Beauty</span> との提携を停止しますか?</h3><p class="m-sub">キャンペーン: 冬の特別キャンペーン</p></div><button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></header><div class="m-body"><ul class="dots-list"><li>メディアの紹介リンクは新規参加者を受け付けなくなり、LPには「このリンクは無効です」と表示されます。</li>
-<li>リンク経由で参加済みの参加者は、通常どおりクリック・購入・承認・ポイント受取ができます。</li><li>統計は保持されます。メディアは引き続きログインでき、キャンペーンは「停止」と表示されます。</li>
-<li>提携はいつでも再開でき、以前のリンクが新たな承認なしで再び使えます。</li></ul></div><footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><button type="button" class="btn btn-danger" data-close data-toast="t-stopped"><span>提携を停止</span></button></footer></div></div><div class="modal sm" id="m-reason-app" role="dialog" aria-modal="true" aria-labelledby="m-reason-app-t" hidden><div class="m-box"><header class="m-head"><div><h3 id="m-reason-app-t">却下理由</h3></div><button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></header><div class="m-body"><div class="person"><span class="avatar av-red solid">DS</span><div><b>Deal Spam 24</b><small><span class="badge b-red">却下 · ブロック</span></small></div></div>
-<dl class="kv"><dt>応募日時</dt><dd>2026/12/05 02:14</dd><dt>却下日時</dt><dd>2026/12/05 09:30</dd><dt>却下者</dt><dd>ビジネス管理者</dd></dl>
-<div class="box"><p class="small muted">理由(メディアに表示)</p><p>クーポンコードを大量に転載するだけで商品レビューのないスパムチャネル。</p></div>
-<div class="alert a-amber"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/></svg><div><p>ブロック中:このメディアはこのキャンペーンに再応募できません。再応募を許可するにはブロックを解除してください。</p></div></div></div><footer class="m-foot"><button type="button" class="btn btn-white" data-close data-toast="t-unblocked"><span>ブロック解除</span></button><button type="button" class="btn btn-primary" data-close><span>閉じる</span></button></footer></div></div><div class="sp-backdrop" id="sp-bd" hidden></div>
-<aside class="side-panel" id="sp-media" role="dialog" aria-modal="true" aria-labelledby="sp-media-t" hidden>
-<header class="sp-head"><span class="avatar av-violet solid">KF</span><div class="grow"><h3 id="sp-media-t" data-sp-name>Kenji Fit</h3><p class="muted small">インフルエンサー · 2回目の応募 · 2026/12/12</p></div><button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></header>
-<div class="sp-body"><div><p class="small" style="font-weight:600;color:var(--muted);margin-bottom:8px">プロフィール(メディアが随時更新)</p>
-<dl class="kv"><dt>チャネル</dt><dd><a href="#" onclick="return false">instagram.com/kenjifit</a></dd><dt>フォロワー</dt><dd>38,200</dd><dt>テーマ</dt><dd>フィットネス、メンズスキンケア</dd><dt>自己紹介</dt><dd style="font-weight:400">体を鍛える男性向けにスキンケア商品をレビュー、週3回投稿。</dd></dl></div>
-<div><p class="small" style="font-weight:600;color:var(--muted);margin-bottom:12px">応募履歴(メディアと同じタイムライン)</p><ul class="timeline"><li class="amber"><b>再応募(2回目)</b><time>2026/12/12 09:05</time><p class=muted>チャネルに保湿クリームのレビューを2件追加しました。</p></li><li class="r"><b>却下</b><time>2026/12/06 15:30</time><p class=muted>理由:チャネルにまだコスメ・スキンケアのレビューがありません。</p></li><li class="m"><b>応募(1回目)</b><time>2026/12/05 20:10</time></li></ul></div></div>
-<footer class="sp-foot"><button type="button" class="btn btn-white" data-open="m-reject-app"><span>却下</span></button><button type="button" class="btn btn-primary" data-close data-toast="t-approved-app"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>承認して紹介リンクを作成</span></button></footer></aside><div class="toast t-blue" id="t-paused" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg><div><b>キャンペーンを停止しました</b><p>「冬の特別キャンペーン」で新規参加者の受付を停止しました。2026/12/31まではいつでも再開できます。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-green" id="t-resumed" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 14 9-14 9V3z"/></svg><div><b>キャンペーンを再開しました</b><p>「冬の特別キャンペーン」で新規参加者の受付を再開しました。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-green" id="t-budget" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><div><b>予算を増額しました</b><p>ポイント予算総額が 600,000 pt になりました。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-green" id="t-link" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg><div><b>外部リンクを作成しました</b><p>Instagram @xyz · boost.example.com/c/C001?ref=Vw3kP9qLs2</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-green" id="t-saved-link" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><div><b>リンクを更新しました</b><p>ラベルとメモを保存しました。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-blue" id="t-export" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg><div><b>CSVをダウンロードしました</b><p>links_C001.csv(デモのためファイルは作成されません)。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-blue" id="t-copied" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="14" height="14" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><div><b>リンクをコピーしました</b><p>URL全体をクリップボードにコピーしました。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-green" id="t-approved-app" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><div><b>応募を承認しました</b><p>メディア用の紹介リンクを作成し、メディアに送信しました。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-red" id="t-rejected-app" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg><div><b>応募を却下しました</b><p>メディアは理由を確認できます。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-blue" id="t-stopped" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/></svg><div><b>提携停止</b><p>メディアの紹介リンクでの新規参加者受付を停止しました。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-green" id="t-unblocked" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><div><b>メディアのブロックを解除しました</b><p>Deal Spam 24 はこのキャンペーンに再応募できるようになりました。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-green" id="t-approved-cv" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><div><b>CVを承認しました</b><p>ポイントを付与し、参加者にLINEで通知しました。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-red" id="t-rejected-cv" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg><div><b>CVを却下しました</b><p>ORD-889 · 保留中の500ポイントは予算に戻りました。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-green" id="t-imported-cv" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><div><b>CSVを処理しました</b><p>新規CV 12件 · ステータス更新 5件 · エラー行 4件は取り込まれませんでした。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-blue" id="t-intake" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><div><b>CV受信履歴</b><p>Sample ASP A からの最終ポストバック:2026/12/12 20:41(デモ)。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-green" id="t-saved" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><div><b>変更を保存しました</b><p>「冬の特別キャンペーン」を更新しました。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-green" id="t-resumed-p" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><div><b>提携を再開しました</b><p>以前のリンクが再び使えます。新たな承認は不要です。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><script>
+  <head>
+    <script src="../auth.js"></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>メディア応募 · CV Boost ビジネス</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../shared/css/app.css">
+    <link rel="stylesheet" href="assets/css/advertiser.css">
+    <script>try{if(localStorage.getItem('cvb-collapsed')==='1')document.documentElement.classList.add('collapsed')}catch(e){}</script>
+  </head>
+  <body class="app ">
+    <div class="shell">
+      <aside class="sidebar">
+        <div class="sb-top">
+          <a class="logo" href="campaigns.html"><span class="logo-mark"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/><path d="M5 3v4"/><path d="M19 17v4"/><path d="M3 5h4"/><path d="M17 19h4"/></svg></span><span class="logo-txt">CV Boost</span></a>
+          <button type="button" class="sb-toggle" data-collapse title="サイドバーを折りたたむ" aria-label="サイドバーの切り替え"><svg class="i i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18"/><path d="m16 15-3-3 3-3"/></svg><svg class="i i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18"/><path d="m14 9 3 3-3 3"/></svg></button>
+          <span class="adv-tag">ビジネス1</span>
+        </div>
+        <nav class="sb-nav">
+          <div class="nav-group">
+            <p class="nav-label">メニュー</p>
+            <ul>
+              <li><a href="campaigns.html" class="nav-a" title="キャンペーン"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg><span>キャンペーン</span></a></li>
+              <li><a href="results.html" class="nav-a" title="成果確認"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg><span>成果確認</span></a></li>
+              <li><a href="line-messages.html" class="nav-a" title="LINE設定"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span>LINE設定</span></a></li>
+              <li><a href="profile.html" class="nav-a" title="アカウント設定"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg><span>アカウント設定</span></a></li>
+            </ul>
+          </div>
+        </nav>
+        <div class="sb-user">
+          <a class="sb-me" href="profile.html" title="プロフィール"><span class="avatar av-blue ">管</span><span class="sb-me-txt"><b>ビジネス管理者</b><small>admin@advertiser1.jp</small></span></a>
+          <button type="button" class="btn btn-soft btn-sm sb-logout" data-open="m-logout"><span>ログアウト</span></button>
+          <button type="button" class="ibtn ibtn-ghost sb-logout-ico" data-open="m-logout" title="ログアウト" aria-label="ログアウト"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></button>
+        </div>
+      </aside>
+      <div class="main">
+        <header class="topbar">
+          <div class="tb-title">
+            <h1>メディア応募<span class="p2-note">フェーズ2 · メニュー非表示</span></h1>
+          </div>
+          <div class="tb-actions"></div>
+        </header>
+        <main class="content">
+          <section class="card" data-table>
+            <div class="toolbar">
+              <div class="input has-ico search"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></span><input type="search" placeholder="メディア名で検索" data-search ></div>
+              <label class="select">
+              <select data-filter data-key="camp">
+                <option value="All">キャンペーン: すべて</option>
+                <option value="Winter Deal">キャンペーン: 冬の特別キャンペーン</option>
+                <option value="Black Friday">キャンペーン: ブラックフライデー</option>
+                <option value="Autumn collection launch">キャンペーン: 秋コレクション発売</option>
+              </select>
+              <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label><label class="select">
+              <select data-filter data-key="status">
+                <option value="All">ステータス: すべて</option>
+                <option value="Pending">ステータス: 審査中</option>
+                <option value="Approved">ステータス: 承認</option>
+                <option value="Stopped">ステータス: 停止</option>
+                <option value="Rejected">ステータス: 却下</option>
+              </select>
+              <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label><label class="select">
+              <select data-filter data-key="type">
+                <option value="All">種別: すべて</option>
+                <option value="Blog">種別: ブログ</option>
+                <option value="Influencer">種別: インフルエンサー</option>
+                <option value="Website">種別: ウェブサイト</option>
+              </select>
+              <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label><span class="spacer"></span><span class="count" style="height:26px;padding:0 10px;font-size:13px">審査待ち 3件</span>
+            </div>
+            <div class="table-wrap">
+              <table class="tbl ">
+                <thead>
+                  <tr>
+                    <th>メディア</th>
+                    <th>種別</th>
+                    <th>キャンペーン</th>
+                    <th>応募日時</th>
+                    <th>ステータス</th>
+                    <th class="right">操作</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr data-status="Pending" data-type="Blog" data-camp="冬の特別キャンペーン">
+                    <td>
+                      <div class="person"><span class="avatar av-pink solid">SB</span><b>Sakura Beauty Blog</b></div>
+                    </td>
+                    <td><span class="badge b-grey">ブログ</span></td>
+                    <td>冬の特別キャンペーン</td>
+                    <td>2026/12/11</td>
+                    <td><span class="badge b-amber">審査中</span></td>
+                    <td>
+                      <div class="actions" style="align-items:center"><button type="button" class="btn btn-link" data-open="sp-media" data-backdrop="sp-bd" data-media="Sakura Beauty Blog"><span>プロフィールを見る</span></button><button type="button" class="btn btn-white btn-sm" style="color:var(--green);border-color:var(--green-line)" data-toast="t-approved-app"><span>承認</span></button><button type="button" class="btn btn-white btn-sm" style="color:var(--red);border-color:var(--red-line)" data-open="m-reject-app" data-media="Sakura Beauty Blog" data-camp="冬の特別キャンペーン"><span>却下</span></button></div>
+                    </td>
+                  </tr>
+                  <tr data-status="Pending" data-type="Influencer" data-camp="冬の特別キャンペーン">
+                    <td>
+                      <div class="person"><span class="avatar av-violet solid">KF</span><b>Kenji Fit</b></div>
+                    </td>
+                    <td><span class="badge b-grey">インフルエンサー</span></td>
+                    <td>冬の特別キャンペーン</td>
+                    <td>2026/12/12</td>
+                    <td><span class="badge b-amber">審査中</span></td>
+                    <td>
+                      <div class="actions" style="align-items:center"><button type="button" class="btn btn-link" data-open="sp-media" data-backdrop="sp-bd" data-media="Kenji Fit"><span>プロフィールを見る</span></button><button type="button" class="btn btn-white btn-sm" style="color:var(--green);border-color:var(--green-line)" data-toast="t-approved-app"><span>承認</span></button><button type="button" class="btn btn-white btn-sm" style="color:var(--red);border-color:var(--red-line)" data-open="m-reject-app" data-media="Kenji Fit" data-camp="冬の特別キャンペーン"><span>却下</span></button></div>
+                    </td>
+                  </tr>
+                  <tr data-status="Pending" data-type="Influencer" data-camp="ブラックフライデー">
+                    <td>
+                      <div class="person"><span class="avatar av-green solid">LV</span><b>Lan Vlog</b></div>
+                    </td>
+                    <td><span class="badge b-grey">インフルエンサー</span></td>
+                    <td>ブラックフライデー</td>
+                    <td>2026/11/18</td>
+                    <td><span class="badge b-amber">審査中</span></td>
+                    <td>
+                      <div class="actions" style="align-items:center"><button type="button" class="btn btn-link" data-open="sp-media" data-backdrop="sp-bd" data-media="Lan Vlog"><span>プロフィールを見る</span></button><button type="button" class="btn btn-white btn-sm" style="color:var(--green);border-color:var(--green-line)" data-toast="t-approved-app"><span>承認</span></button><button type="button" class="btn btn-white btn-sm" style="color:var(--red);border-color:var(--red-line)" data-open="m-reject-app" data-media="Lan Vlog" data-camp="ブラックフライデー"><span>却下</span></button></div>
+                    </td>
+                  </tr>
+                  <tr data-status="Approved" data-type="Influencer" data-camp="冬の特別キャンペーン">
+                    <td>
+                      <div class="person"><span class="avatar av-amber solid">HB</span><a href="media-detail.html" style="color:inherit"><b>Hana Beauty</b></a></div>
+                    </td>
+                    <td><span class="badge b-grey">インフルエンサー</span></td>
+                    <td>冬の特別キャンペーン</td>
+                    <td>2026/11/28</td>
+                    <td><span class="badge b-green">承認</span></td>
+                    <td>
+                      <div class="actions" style="align-items:center"><button type="button" class="btn btn-link" data-open="sp-media" data-backdrop="sp-bd" data-media="Hana Beauty"><span>プロフィールを見る</span></button><button type="button" class="btn btn-white btn-sm" data-open="m-stop" data-media="Hana Beauty" data-camp="冬の特別キャンペーン"><span>提携を停止</span></button></div>
+                    </td>
+                  </tr>
+                  <tr data-status="Approved" data-type="Influencer" data-camp="秋コレクション発売">
+                    <td>
+                      <div class="person"><span class="avatar av-amber solid">HB</span><a href="media-detail.html" style="color:inherit"><b>Hana Beauty</b></a></div>
+                    </td>
+                    <td><span class="badge b-grey">インフルエンサー</span></td>
+                    <td>秋コレクション発売</td>
+                    <td>2026/09/02</td>
+                    <td><span class="badge b-green">承認</span></td>
+                    <td>
+                      <div class="actions" style="align-items:center"><button type="button" class="btn btn-link" data-open="sp-media" data-backdrop="sp-bd" data-media="Hana Beauty"><span>プロフィールを見る</span></button><button type="button" class="btn btn-white btn-sm" data-open="m-stop" data-media="Hana Beauty" data-camp="秋コレクション発売"><span>提携を停止</span></button></div>
+                    </td>
+                  </tr>
+                  <tr data-status="Approved" data-type="Blog" data-camp="冬の特別キャンペーン">
+                    <td>
+                      <div class="person"><span class="avatar av-teal solid">MB</span><b>Mommy Review</b></div>
+                    </td>
+                    <td><span class="badge b-grey">ブログ</span></td>
+                    <td>冬の特別キャンペーン</td>
+                    <td>2026/11/29</td>
+                    <td><span class="badge b-green">承認</span></td>
+                    <td>
+                      <div class="actions" style="align-items:center"><button type="button" class="btn btn-link" data-open="sp-media" data-backdrop="sp-bd" data-media="Mommy Review"><span>プロフィールを見る</span></button><button type="button" class="btn btn-white btn-sm" data-open="m-stop" data-media="Mommy Review" data-camp="冬の特別キャンペーン"><span>提携を停止</span></button></div>
+                    </td>
+                  </tr>
+                  <tr data-status="Stopped" data-type="Website" data-camp="ブラックフライデー">
+                    <td>
+                      <div class="person"><span class="avatar av-blue solid">TD</span><b>Tokyo Deals</b></div>
+                    </td>
+                    <td><span class="badge b-grey">ウェブサイト</span></td>
+                    <td>ブラックフライデー</td>
+                    <td>2026/11/15</td>
+                    <td><span class="badge b-grey">停止</span></td>
+                    <td>
+                      <div class="actions" style="align-items:center"><button type="button" class="btn btn-link" data-open="sp-media" data-backdrop="sp-bd" data-media="Tokyo Deals"><span>プロフィールを見る</span></button><button type="button" class="btn btn-white btn-sm" data-toast="t-resumed-p"><span>再開</span></button></div>
+                    </td>
+                  </tr>
+                  <tr data-status="Rejected" data-type="Website" data-camp="冬の特別キャンペーン">
+                    <td>
+                      <div class="person"><span class="avatar av-grey solid">CH</span><b>Coupon Hub</b></div>
+                    </td>
+                    <td><span class="badge b-grey">ウェブサイト</span></td>
+                    <td>冬の特別キャンペーン</td>
+                    <td>2026/12/04</td>
+                    <td><span class="badge b-red">却下</span></td>
+                    <td>
+                      <div class="actions" style="align-items:center"><button type="button" class="btn btn-link" data-open="m-reason-app"><span>理由を見る</span></button></div>
+                    </td>
+                  </tr>
+                  <tr data-status="Rejected" data-type="Website" data-camp="冬の特別キャンペーン">
+                    <td>
+                      <div class="person"><span class="avatar av-red solid">DS</span><b>Deal Spam 24</b></div>
+                    </td>
+                    <td><span class="badge b-grey">ウェブサイト</span></td>
+                    <td>冬の特別キャンペーン</td>
+                    <td>2026/12/05</td>
+                    <td><span class="badge b-red">却下 · ブロック</span></td>
+                    <td>
+                      <div class="actions" style="align-items:center"><button type="button" class="btn btn-link" data-open="m-reason-app"><span>理由を見る</span></button><button type="button" class="btn btn-white btn-sm" data-toast="t-unblocked"><span>ブロック解除</span></button></div>
+                    </td>
+                  </tr>
+                  <tr data-empty-row data-empty hidden>
+                    <td colspan="6" class="empty">条件に一致する応募はありません。</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="card-list-foot" style="min-height:120px">
+              <nav class="pagination" aria-label="ページ送り"><button type="button" class="pg" aria-label="前へ" disabled><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button><button type="button" class="pg on">1</button><button type="button" class="pg">2</button><button type="button" class="pg">3</button><button type="button" class="pg">4</button><button type="button" class="pg">5</button><button type="button" class="pg" aria-label="次へ"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></nav>
+            </div>
+          </section>
+          <p class="hint mt-16">メディアは CV Boost が作成し、CV Boost のメディアを受け付けるキャンペーンに応募します。承認・却下・提携停止はここでも各キャンペーンの「応募」タブでも行えます(操作もデータも同じです)。</p>
+        </main>
+      </div>
+    </div>
+    <div class="modal " id="m-reject-app" role="dialog" aria-modal="true" aria-labelledby="m-reject-app-t" hidden>
+      <div class="m-box">
+        <header class="m-head">
+          <div class="m-ico m-ico-red"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></div>
+          <div>
+            <h3 id="m-reject-app-t">応募を却下</h3>
+            <p class="m-sub"><span data-fill-media>Kenji Fit</span> · 冬の特別キャンペーン</p>
+          </div>
+          <button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+        </header>
+        <div class="m-body">
+          <div class="field ">
+            <div class="label-row"><label>却下理由<span class="req">*</span></label></div>
+            <div class="input ta"><textarea rows="3" placeholder="" >現時点ではオーディエンスが女性向けスキンケア商品に合っていません。</textarea></div>
+            <p class="hint">この理由はメディアに表示されます。</p>
+          </div>
+          <label class="check" style="align-items:flex-start"><input type="checkbox" style="margin-top:3px"><span><b>却下して再応募をブロック</b><br><span class="muted small">ブロックを解除するまで、メディアはこのキャンペーンに再応募できません。</span></span></label>
+        </div>
+        <footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><button type="button" class="btn btn-danger" data-close data-toast="t-rejected-app"><span>却下</span></button></footer>
+      </div>
+    </div>
+    <div class="modal sm" id="m-stop" role="dialog" aria-modal="true" aria-labelledby="m-stop-t" hidden>
+      <div class="m-box">
+        <header class="m-head">
+          <div class="m-ico m-ico-red"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/></svg></div>
+          <div>
+            <h3 id="m-stop-t"><span data-fill-media>Hana Beauty</span> との提携を停止しますか?</h3>
+            <p class="m-sub">キャンペーン: 冬の特別キャンペーン</p>
+          </div>
+          <button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+        </header>
+        <div class="m-body">
+          <ul class="dots-list">
+            <li>メディアの紹介リンクは新規参加者を受け付けなくなり、LPには「このリンクは無効です」と表示されます。</li>
+            <li>リンク経由で参加済みの参加者は、通常どおりクリック・購入・承認・ポイント受取ができます。</li>
+            <li>統計は保持されます。メディアは引き続きログインでき、キャンペーンは「停止」と表示されます。</li>
+            <li>提携はいつでも再開でき、以前のリンクが新たな承認なしで再び使えます。</li>
+          </ul>
+        </div>
+        <footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><button type="button" class="btn btn-danger" data-close data-toast="t-stopped"><span>提携を停止</span></button></footer>
+      </div>
+    </div>
+    <div class="modal sm" id="m-reason-app" role="dialog" aria-modal="true" aria-labelledby="m-reason-app-t" hidden>
+      <div class="m-box">
+        <header class="m-head">
+          <div>
+            <h3 id="m-reason-app-t">却下理由</h3>
+          </div>
+          <button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+        </header>
+        <div class="m-body">
+          <div class="person"><span class="avatar av-red solid">DS</span>
+            <div><b>Deal Spam 24</b><small><span class="badge b-red">却下 · ブロック</span></small></div>
+          </div>
+          <dl class="kv">
+            <dt>応募日時</dt>
+            <dd>2026/12/05 02:14</dd>
+            <dt>却下日時</dt>
+            <dd>2026/12/05 09:30</dd>
+            <dt>却下者</dt>
+            <dd>ビジネス管理者</dd>
+          </dl>
+          <div class="box">
+            <p class="small muted">理由(メディアに表示)</p>
+            <p>クーポンコードを大量に転載するだけで商品レビューのないスパムチャネル。</p>
+          </div>
+          <div class="alert a-amber"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/></svg>
+            <div>
+              <p>ブロック中:このメディアはこのキャンペーンに再応募できません。再応募を許可するにはブロックを解除してください。</p>
+            </div>
+          </div>
+        </div>
+        <footer class="m-foot"><button type="button" class="btn btn-white" data-close data-toast="t-unblocked"><span>ブロック解除</span></button><button type="button" class="btn btn-primary" data-close><span>閉じる</span></button></footer>
+      </div>
+    </div>
+    <div class="sp-backdrop" id="sp-bd" hidden></div>
+    <aside class="side-panel" id="sp-media" role="dialog" aria-modal="true" aria-labelledby="sp-media-t" hidden>
+      <header class="sp-head"><span class="avatar av-violet solid">KF</span>
+        <div class="grow">
+          <h3 id="sp-media-t" data-sp-name>Kenji Fit</h3>
+          <p class="muted small">インフルエンサー · 2回目の応募 · 2026/12/12</p>
+        </div>
+        <button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+      </header>
+      <div class="sp-body">
+        <div>
+          <p class="small" style="font-weight:600;color:var(--muted);margin-bottom:8px">プロフィール(メディアが随時更新)</p>
+          <dl class="kv">
+            <dt>チャネル</dt>
+            <dd><a href="#" onclick="return false">instagram.com/kenjifit</a></dd>
+            <dt>フォロワー</dt>
+            <dd>38,200</dd>
+            <dt>テーマ</dt>
+            <dd>フィットネス、メンズスキンケア</dd>
+            <dt>自己紹介</dt>
+            <dd style="font-weight:400">体を鍛える男性向けにスキンケア商品をレビュー、週3回投稿。</dd>
+          </dl>
+        </div>
+        <div>
+          <p class="small" style="font-weight:600;color:var(--muted);margin-bottom:12px">応募履歴(メディアと同じタイムライン)</p>
+          <ul class="timeline">
+            <li class="amber"><b>再応募(2回目)</b><time>2026/12/12 09:05</time>
+              <p class=muted>チャネルに保湿クリームのレビューを2件追加しました。</p>
+            </li>
+            <li class="r"><b>却下</b><time>2026/12/06 15:30</time>
+              <p class=muted>理由:チャネルにまだコスメ・スキンケアのレビューがありません。</p>
+            </li>
+            <li class="m"><b>応募(1回目)</b><time>2026/12/05 20:10</time></li>
+          </ul>
+        </div>
+      </div>
+      <footer class="sp-foot"><button type="button" class="btn btn-white" data-open="m-reject-app"><span>却下</span></button><button type="button" class="btn btn-primary" data-close data-toast="t-approved-app"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>承認して紹介リンクを作成</span></button></footer>
+    </aside>
+    <div class="toast t-blue" id="t-paused" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>
+      <div><b>キャンペーンを停止しました</b>
+        <p>「冬の特別キャンペーン」で新規参加者の受付を停止しました。2026/12/31まではいつでも再開できます。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="toast t-green" id="t-resumed" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 14 9-14 9V3z"/></svg>
+      <div><b>キャンペーンを再開しました</b>
+        <p>「冬の特別キャンペーン」で新規参加者の受付を再開しました。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="toast t-green" id="t-budget" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+      <div><b>予算を増額しました</b>
+        <p>ポイント予算総額が 600,000 pt になりました。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="toast t-green" id="t-link" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+      <div><b>外部リンクを作成しました</b>
+        <p>Instagram @xyz · boost.example.com/c/C001?ref=Vw3kP9qLs2</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="toast t-green" id="t-saved-link" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+      <div><b>リンクを更新しました</b>
+        <p>ラベルとメモを保存しました。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="toast t-blue" id="t-export" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
+      <div><b>CSVをダウンロードしました</b>
+        <p>links_C001.csv(デモのためファイルは作成されません)。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="toast t-blue" id="t-copied" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="14" height="14" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+      <div><b>リンクをコピーしました</b>
+        <p>URL全体をクリップボードにコピーしました。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="toast t-green" id="t-approved-app" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+      <div><b>応募を承認しました</b>
+        <p>メディア用の紹介リンクを作成し、メディアに送信しました。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="toast t-red" id="t-rejected-app" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      <div><b>応募を却下しました</b>
+        <p>メディアは理由を確認できます。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="toast t-blue" id="t-stopped" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/></svg>
+      <div><b>提携停止</b>
+        <p>メディアの紹介リンクでの新規参加者受付を停止しました。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="toast t-green" id="t-unblocked" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+      <div><b>メディアのブロックを解除しました</b>
+        <p>Deal Spam 24 はこのキャンペーンに再応募できるようになりました。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="toast t-green" id="t-approved-cv" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+      <div><b>CVを承認しました</b>
+        <p>ポイントを付与し、参加者にLINEで通知しました。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="toast t-red" id="t-rejected-cv" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      <div><b>CVを却下しました</b>
+        <p>ORD-889 · 保留中の500ポイントは予算に戻りました。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="toast t-green" id="t-imported-cv" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+      <div><b>CSVを処理しました</b>
+        <p>新規CV 12件 · ステータス更新 5件 · エラー行 4件は取り込まれませんでした。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="toast t-blue" id="t-intake" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+      <div><b>CV受信履歴</b>
+        <p>Sample ASP A からの最終ポストバック:2026/12/12 20:41(デモ)。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="toast t-green" id="t-saved" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+      <div><b>変更を保存しました</b>
+        <p>「冬の特別キャンペーン」を更新しました。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="toast t-green" id="t-resumed-p" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+      <div><b>提携を再開しました</b>
+        <p>以前のリンクが再び使えます。新たな承認は不要です。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <script>
 document.addEventListener('modal:open', function (e) {
   var t = e.detail.trigger || {}, m = e.target;
   if (t.dataset && t.dataset.media) m.querySelectorAll('[data-fill-media]').forEach(function (x) { x.textContent = t.dataset.media; });
   if (t.dataset && t.dataset.camp) { var s = m.querySelector('.m-sub'); if (s) s.innerHTML = (m.id === 'm-stop' ? 'キャンペーン:' : (t.dataset.media + ' · ')) + t.dataset.camp; }
 });
-</script><div class="modal sm" id="m-logout" role="dialog" aria-modal="true" aria-labelledby="m-logout-t" hidden><div class="m-box"><header class="m-head"><div class="m-ico m-ico-blue"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></div><div><h3 id="m-logout-t">ログアウト</h3></div><button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></header><div class="m-body"><p>ログアウトしますか?</p></div><footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><a class="btn btn-primary" href="login.html" ><span>ログアウト</span></a></footer></div></div><script src="../shared/js/app.js"></script>
-<script>
+    </script>
+    <div class="modal sm" id="m-logout" role="dialog" aria-modal="true" aria-labelledby="m-logout-t" hidden>
+      <div class="m-box">
+        <header class="m-head">
+          <div class="m-ico m-ico-blue"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></div>
+          <div>
+            <h3 id="m-logout-t">ログアウト</h3>
+          </div>
+          <button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+        </header>
+        <div class="m-body">
+          <p>ログアウトしますか?</p>
+        </div>
+        <footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><a class="btn btn-primary" href="login.html" ><span>ログアウト</span></a></footer>
+      </div>
+    </div>
+    <script src="../shared/js/app.js"></script>
+    <script>
 /* 運営モード:運営管理画面からビジネス画面を開いたときに表示(モック) */
 (function(){var p=new URLSearchParams(location.search),k='cvb_ops';try{if(p.get('ops')==='1')sessionStorage.setItem(k,p.get('biz')||'ADV-001');if(p.get('ops')==='0')sessionStorage.removeItem(k);var on=sessionStorage.getItem(k);}catch(e){var on=p.get('ops')==='1'?'ADV-001':null;}
 if(!on)return;var names={'ADV-001':'ビジネス1','ADV-002':'Brand B','ADV-003':'Brand C'};
@@ -62,6 +453,6 @@ var d=document.createElement('div');d.className='opsbar';d.setAttribute('role','
 d.innerHTML='<span class="ops-tag">運営モード</span><span>CVBoost運用者として「'+(names[on]||on)+'」の画面を表示しています。変更は運営の操作として変更履歴に記録されます。</span><a href="../cvboost-admin/campaigns.html" id="ops-exit">運営画面に戻る</a>';
 document.body.insertBefore(d,document.body.firstChild);document.body.classList.add('ops-mode');
 document.getElementById('ops-exit').addEventListener('click',function(){try{sessionStorage.removeItem(k)}catch(e){}});})();
-</script>
-</body>
+    </script>
+  </body>
 </html>

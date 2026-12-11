@@ -1,44 +1,230 @@
 <!DOCTYPE html>
 <html lang="ja">
-<head>
-<script src="../auth.js"></script>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ビジネスアカウント一覧 · CV Boost 管理画面</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/css/app.css">
-<link rel="stylesheet" href="assets/css/theme.css">
-</head>
-<body>
-<div class="ashell">
-<aside class="aside"><a class="abrand" href="dashboard.html"><span class="lm"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/><path d="M5 3v4"/><path d="M19 17v4"/><path d="M3 5h4"/><path d="M17 19h4"/></svg></span><span>CV Boost</span><span class="pill">管理</span></a><nav class="anav"><ul><li><a href="advertisers.html" class="on" aria-current=page title="ビジネスアカウント"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg><span>ビジネスアカウント</span></a></li><li><a href="dashboard.html" class="" title="キャンペーン状況"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg><span>キャンペーン状況</span></a></li><li><a href="redemptions.html" class="" title="ギフト"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg><span>ギフト</span></a></li><li><a href="gift-cost.html" class="" title="請求・支払"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V12"/><path d="m6 3 6 9 6-9"/><path d="M7 13h10"/><path d="M7 17h10"/></svg><span>請求・支払</span></a></li><li><a href="line-messages.html" class="" title="LINE"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span>LINE</span></a></li><li><a href="settings.html" class="" title="共通設定"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg><span>共通設定</span></a></li></ul></nav>
-<div class="auser"><span class="avatar av-blue ">運</span><a href="my-account.html"><b>CVBoost運用者</b><small>admin@cvboost.com</small></a><button type="button" data-open="m-logout" title="ログアウト" aria-label="ログアウト"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></button></div></aside>
-<div class="amain"><header class="atop"><h1>ビジネスアカウント一覧</h1><div class="row"><a class="btn btn-primary" href="advertiser-new.html" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg><span>新規作成</span></a></div></header><main class="acontent flush"><div data-table><div class="toolbar"><div class="input has-ico search"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></span><input type="search" placeholder="ビジネス名・オーナー・メールで検索" data-search ></div><label class="select"><select data-filter data-key="oa"><option value="All">LINE OA：すべて</option><option value="Own OA">LINE OA：登録済み</option><option value="Shared OA">LINE OA：未登録</option></select><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label><label class="select"><select data-filter data-key="status"><option value="All">ステータス：すべて</option><option value="Active">ステータス：有効</option><option value="Paused">ステータス：停止中</option></select><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label><span class="count-note">全5件</span></div>
-<div class="table-wrap"><table class="tbl "><thead><tr><th>ビジネス名</th><th>LINE公式アカウント</th><th>利用可能なASP</th><th>オーナー</th><th>担当者数</th><th>ステータス</th><th>作成日</th><th class="right">操作</th></tr></thead><tbody><tr data-status="Active" data-oa="Own OA" data-method="One-stop ASP"><td><a href="advertiser-detail.html" style="font-weight:500;color:var(--ink)">ビジネス1</a><span class="t-sub mono">ADV-001</span></td>
-<td><span class="badge b-own">登録済み</span><span class="t-sub mono">@advertiser1</span></td><td><span class="badge b-asp">Sample ASP A</span> <span class="badge b-asp">Sample ASP B</span></td>
-<td><b style="font-weight:500">ビジネス管理者</b><span class="t-sub">admin@advertiser1.jp</span></td><td>4</td><td><span class="dot-st ">有効</span></td><td>2026/11/02</td>
-<td><div class="actions rel"><a class="ibtn ibtn-ghost" href="advertiser-detail.html" title="編集" aria-label="編集" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg></a><button type="button" class="ibtn" data-menu="mm-ADV-001" aria-label="その他の操作"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="12" cy="19" r="1"/></svg></button>
-<div class="menu" id="mm-ADV-001" hidden><button type="button" data-open="m-pause" data-adv="ビジネス1" data-n="4"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>利用停止</button><button type="button" data-toast="t-resend"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>ログインメールを再送</button></div></div></td></tr><tr data-status="Active" data-oa="Shared OA" data-method="ASP"><td><a href="advertiser-detail.html" style="font-weight:500;color:var(--ink)">Brand B</a><span class="t-sub mono">ADV-002</span></td>
-<td><span class="muted">未登録</span></td><td><span class="badge b-asp">Sample ASP A</span></td>
-<td><b style="font-weight:500">Phạm Quang</b><span class="t-sub">quang@brandb.jp</span></td><td>2</td><td><span class="dot-st ">有効</span></td><td>2026/11/03</td>
-<td><div class="actions rel"><a class="ibtn ibtn-ghost" href="advertiser-detail.html" title="編集" aria-label="編集" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg></a><button type="button" class="ibtn" data-menu="mm-ADV-002" aria-label="その他の操作"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="12" cy="19" r="1"/></svg></button>
-<div class="menu" id="mm-ADV-002" hidden><button type="button" data-open="m-pause" data-adv="Brand B" data-n="2"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>利用停止</button><button type="button" data-toast="t-resend"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>ログインメールを再送</button></div></div></td></tr><tr data-status="Active" data-oa="Own OA" data-method="One-stop"><td><a href="advertiser-detail.html" style="font-weight:500;color:var(--ink)">Brand C</a><span class="t-sub mono">ADV-003</span></td>
-<td><span class="badge b-own">登録済み</span><span class="t-sub mono">@brandc_shop</span></td><td><span class="muted">—</span></td>
-<td><b style="font-weight:500">Đỗ Lan</b><span class="t-sub">lan@brandc.com</span><span class="t-sub" style="color:var(--amber)">未ログイン</span></td><td>1</td><td><span class="dot-st ">有効</span></td><td>2026/11/05</td>
-<td><div class="actions rel"><a class="ibtn ibtn-ghost" href="advertiser-detail.html" title="編集" aria-label="編集" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg></a><button type="button" class="ibtn" data-menu="mm-ADV-003" aria-label="その他の操作"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="12" cy="19" r="1"/></svg></button>
-<div class="menu" id="mm-ADV-003" hidden><button type="button" data-open="m-pause" data-adv="Brand C" data-n="1"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>利用停止</button><button type="button" data-toast="t-resend"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>ログインメールを再送</button></div></div></td></tr><tr data-status="Paused" data-oa="Shared OA" data-method="One-stop"><td><a href="advertiser-detail.html" style="font-weight:500;color:var(--ink)">Brand D</a><span class="t-sub mono">ADV-004</span></td>
-<td><span class="muted">未登録</span></td><td><span class="muted">—</span></td>
-<td><b style="font-weight:500">Vũ Nam</b><span class="t-sub">nam.vu@brandd.vn</span></td><td>3</td><td><span class="dot-st off">停止中</span></td><td>2026/11/06</td>
-<td><div class="actions rel"><a class="ibtn ibtn-ghost" href="advertiser-detail.html" title="編集" aria-label="編集" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg></a><button type="button" class="ibtn" data-menu="mm-ADV-004" aria-label="その他の操作"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="12" cy="19" r="1"/></svg></button>
-<div class="menu" id="mm-ADV-004" hidden><button type="button" data-open="m-reactivate" data-adv="Brand D" data-n="3"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 14 9-14 9V3z"/></svg>利用再開</button><button type="button" data-toast="t-resend"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>ログインメールを再送</button></div></div></td></tr><tr data-status="Active" data-oa="Own OA" data-method="One-stop ASP"><td><a href="advertiser-detail.html" style="font-weight:500;color:var(--ink)">Brand E</a><span class="t-sub mono">ADV-005</span></td>
-<td><span class="badge b-own">登録済み</span><span class="t-sub mono">@brand_e</span></td><td><span class="badge b-asp">Sample ASP A</span> <span class="badge b-asp">Sample ASP B</span></td>
-<td><b style="font-weight:500">Hoàng Mai</b><span class="t-sub">mai@brande.jp</span></td><td>6</td><td><span class="dot-st ">有効</span></td><td>2026/11/08</td>
-<td><div class="actions rel"><a class="ibtn ibtn-ghost" href="advertiser-detail.html" title="編集" aria-label="編集" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg></a><button type="button" class="ibtn" data-menu="mm-ADV-005" aria-label="その他の操作"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="12" cy="19" r="1"/></svg></button>
-<div class="menu" id="mm-ADV-005" hidden><button type="button" data-open="m-pause" data-adv="Brand E" data-n="6"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>利用停止</button><button type="button" data-toast="t-resend"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>ログインメールを再送</button></div></div></td></tr><tr data-empty-row data-empty hidden><td colspan="8" class="empty">条件に一致するビジネスアカウントはありません。</td></tr></tbody></table></div></div>
-<div style="background:#fff;min-height:200px;display:flex;align-items:flex-end;justify-content:center"><nav class="pagination" aria-label="ページ送り"><button type="button" class="pg" aria-label="前へ" disabled><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button><button type="button" class="pg on">1</button><button type="button" class="pg">2</button><button type="button" class="pg">3</button><button type="button" class="pg">4</button><button type="button" class="pg">5</button><button type="button" class="pg" aria-label="次へ"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></nav></div></main></div></div>
-<div class="modal sm" id="m-logout" role="dialog" aria-modal="true" aria-labelledby="m-logout-t" hidden><div class="m-box"><header class="m-head"><div class="m-ico m-ico-blue"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></div><div><h3 id="m-logout-t">ログアウト</h3></div><button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></header><div class="m-body"><p>ログアウトしますか？</p></div><footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><a class="btn btn-primary" href="login.html" ><span>ログアウト</span></a></footer></div></div>
-<div class="toast t-blue" id="t-copied" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="14" height="14" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><div><b>コピーしました</b><p>クリップボードにコピーしました。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div>
-<div class="modal sm" id="m-pause" role="dialog" aria-modal="true" aria-labelledby="m-pause-t" hidden><div class="m-box"><header class="m-head"><div class="m-ico m-ico-amber"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg></div><div><h3 id="m-pause-t">利用停止</h3></div><button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></header><div class="m-body"><p><b><span data-a>Brand B</span> の利用を停止しますか？</b></p><p class="muted">オーナー・スタッフの <span data-n>2</span> アカウントがすべて無効になり、ログイン中のユーザーもログアウトされます。利用を再開するまでログインできません。データと操作履歴はそのまま保持されます。</p></div><footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><button type="button" class="btn btn-danger" data-close data-pause-ok><span>停止する</span></button></footer></div></div><div class="modal sm" id="m-reactivate" role="dialog" aria-modal="true" aria-labelledby="m-reactivate-t" hidden><div class="m-box"><header class="m-head"><div class="m-ico m-ico-green"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 14 9-14 9V3z"/></svg></div><div><h3 id="m-reactivate-t">利用再開</h3></div><button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></header><div class="m-body"><p><b><span data-a>Brand D</span> の利用を再開しますか？</b></p><p class="muted">オーナー・スタッフの <span data-n>3</span> アカウントが有効になり、これまでのパスワードでログインできるようになります。</p></div><footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><button type="button" class="btn btn-primary" data-close data-react-ok><span>再開する</span></button></footer></div></div><div class="toast t-blue" id="t-paused" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg><div><b>利用を停止しました</b><p>すべてのアカウントが無効になりました。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-green" id="t-react" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 14 9-14 9V3z"/></svg><div><b>利用を再開しました</b><p>すべてのアカウントでログインできるようになりました。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-green" id="t-resend" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><div><b>ログインメールを送信しました</b><p>新しい仮パスワードをオーナーに送信しました。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-green" id="t-created" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><div><b>ビジネスアカウントを作成しました</b><p>Brand F · ログイン情報を tu.ngo@brandf.jp に送信しました。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><script>
+  <head>
+    <script src="../auth.js"></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ビジネスアカウント一覧 · CV Boost 管理画面</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../shared/css/app.css">
+    <link rel="stylesheet" href="assets/css/theme.css">
+  </head>
+  <body>
+    <div class="ashell">
+      <aside class="aside"><a class="abrand" href="dashboard.html"><span class="lm"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/><path d="M5 3v4"/><path d="M19 17v4"/><path d="M3 5h4"/><path d="M17 19h4"/></svg></span><span>CV Boost</span><span class="pill">管理</span></a>
+        <nav class="anav">
+          <ul>
+            <li><a href="advertisers.html" class="on" aria-current=page title="ビジネスアカウント"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg><span>ビジネスアカウント</span></a></li>
+            <li><a href="dashboard.html" class="" title="キャンペーン状況"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg><span>キャンペーン状況</span></a></li>
+            <li><a href="redemptions.html" class="" title="ギフト"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg><span>ギフト</span></a></li>
+            <li><a href="gift-cost.html" class="" title="請求・支払"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V12"/><path d="m6 3 6 9 6-9"/><path d="M7 13h10"/><path d="M7 17h10"/></svg><span>請求・支払</span></a></li>
+            <li><a href="line-messages.html" class="" title="LINE"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span>LINE</span></a></li>
+            <li><a href="settings.html" class="" title="共通設定"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg><span>共通設定</span></a></li>
+          </ul>
+        </nav>
+        <div class="auser"><span class="avatar av-blue ">運</span><a href="my-account.html"><b>CVBoost運用者</b><small>admin@cvboost.com</small></a><button type="button" data-open="m-logout" title="ログアウト" aria-label="ログアウト"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></button></div>
+      </aside>
+      <div class="amain">
+        <header class="atop">
+          <h1>ビジネスアカウント一覧</h1>
+          <div class="row"><a class="btn btn-primary" href="advertiser-new.html" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg><span>新規作成</span></a></div>
+        </header>
+        <main class="acontent flush">
+          <div data-table>
+            <div class="toolbar">
+              <div class="input has-ico search"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></span><input type="search" placeholder="ビジネス名・オーナー・メールで検索" data-search ></div>
+              <label class="select">
+              <select data-filter data-key="oa">
+                <option value="All">LINE OA：すべて</option>
+                <option value="Own OA">LINE OA：登録済み</option>
+                <option value="Shared OA">LINE OA：未登録</option>
+              </select>
+              <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label><label class="select">
+              <select data-filter data-key="status">
+                <option value="All">ステータス：すべて</option>
+                <option value="Active">ステータス：有効</option>
+                <option value="Paused">ステータス：停止中</option>
+              </select>
+              <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label><span class="count-note">全5件</span>
+            </div>
+            <div class="table-wrap">
+              <table class="tbl ">
+                <thead>
+                  <tr>
+                    <th>ビジネス名</th>
+                    <th>LINE公式アカウント</th>
+                    <th>利用可能なASP</th>
+                    <th>オーナー</th>
+                    <th>担当者数</th>
+                    <th>ステータス</th>
+                    <th>作成日</th>
+                    <th class="right">操作</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr data-status="Active" data-oa="Own OA" data-method="One-stop ASP">
+                    <td><a href="advertiser-detail.html" style="font-weight:500;color:var(--ink)">ビジネス1</a><span class="t-sub mono">ADV-001</span></td>
+                    <td><span class="badge b-own">登録済み</span><span class="t-sub mono">@advertiser1</span></td>
+                    <td><span class="badge b-asp">Sample ASP A</span> <span class="badge b-asp">Sample ASP B</span></td>
+                    <td><b style="font-weight:500">ビジネス管理者</b><span class="t-sub">admin@advertiser1.jp</span></td>
+                    <td>4</td>
+                    <td><span class="dot-st ">有効</span></td>
+                    <td>2026/11/02</td>
+                    <td>
+                      <div class="actions rel"><a class="ibtn ibtn-ghost" href="advertiser-detail.html" title="編集" aria-label="編集" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg></a><button type="button" class="ibtn" data-menu="mm-ADV-001" aria-label="その他の操作"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="12" cy="19" r="1"/></svg></button>
+                        <div class="menu" id="mm-ADV-001" hidden><button type="button" data-open="m-pause" data-adv="ビジネス1" data-n="4"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>利用停止</button><button type="button" data-toast="t-resend"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>ログインメールを再送</button></div>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr data-status="Active" data-oa="Shared OA" data-method="ASP">
+                    <td><a href="advertiser-detail.html" style="font-weight:500;color:var(--ink)">Brand B</a><span class="t-sub mono">ADV-002</span></td>
+                    <td><span class="muted">未登録</span></td>
+                    <td><span class="badge b-asp">Sample ASP A</span></td>
+                    <td><b style="font-weight:500">Phạm Quang</b><span class="t-sub">quang@brandb.jp</span></td>
+                    <td>2</td>
+                    <td><span class="dot-st ">有効</span></td>
+                    <td>2026/11/03</td>
+                    <td>
+                      <div class="actions rel"><a class="ibtn ibtn-ghost" href="advertiser-detail.html" title="編集" aria-label="編集" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg></a><button type="button" class="ibtn" data-menu="mm-ADV-002" aria-label="その他の操作"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="12" cy="19" r="1"/></svg></button>
+                        <div class="menu" id="mm-ADV-002" hidden><button type="button" data-open="m-pause" data-adv="Brand B" data-n="2"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>利用停止</button><button type="button" data-toast="t-resend"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>ログインメールを再送</button></div>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr data-status="Active" data-oa="Own OA" data-method="One-stop">
+                    <td><a href="advertiser-detail.html" style="font-weight:500;color:var(--ink)">Brand C</a><span class="t-sub mono">ADV-003</span></td>
+                    <td><span class="badge b-own">登録済み</span><span class="t-sub mono">@brandc_shop</span></td>
+                    <td><span class="muted">—</span></td>
+                    <td><b style="font-weight:500">Đỗ Lan</b><span class="t-sub">lan@brandc.com</span><span class="t-sub" style="color:var(--amber)">未ログイン</span></td>
+                    <td>1</td>
+                    <td><span class="dot-st ">有効</span></td>
+                    <td>2026/11/05</td>
+                    <td>
+                      <div class="actions rel"><a class="ibtn ibtn-ghost" href="advertiser-detail.html" title="編集" aria-label="編集" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg></a><button type="button" class="ibtn" data-menu="mm-ADV-003" aria-label="その他の操作"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="12" cy="19" r="1"/></svg></button>
+                        <div class="menu" id="mm-ADV-003" hidden><button type="button" data-open="m-pause" data-adv="Brand C" data-n="1"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>利用停止</button><button type="button" data-toast="t-resend"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>ログインメールを再送</button></div>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr data-status="Paused" data-oa="Shared OA" data-method="One-stop">
+                    <td><a href="advertiser-detail.html" style="font-weight:500;color:var(--ink)">Brand D</a><span class="t-sub mono">ADV-004</span></td>
+                    <td><span class="muted">未登録</span></td>
+                    <td><span class="muted">—</span></td>
+                    <td><b style="font-weight:500">Vũ Nam</b><span class="t-sub">nam.vu@brandd.vn</span></td>
+                    <td>3</td>
+                    <td><span class="dot-st off">停止中</span></td>
+                    <td>2026/11/06</td>
+                    <td>
+                      <div class="actions rel"><a class="ibtn ibtn-ghost" href="advertiser-detail.html" title="編集" aria-label="編集" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg></a><button type="button" class="ibtn" data-menu="mm-ADV-004" aria-label="その他の操作"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="12" cy="19" r="1"/></svg></button>
+                        <div class="menu" id="mm-ADV-004" hidden><button type="button" data-open="m-reactivate" data-adv="Brand D" data-n="3"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 14 9-14 9V3z"/></svg>利用再開</button><button type="button" data-toast="t-resend"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>ログインメールを再送</button></div>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr data-status="Active" data-oa="Own OA" data-method="One-stop ASP">
+                    <td><a href="advertiser-detail.html" style="font-weight:500;color:var(--ink)">Brand E</a><span class="t-sub mono">ADV-005</span></td>
+                    <td><span class="badge b-own">登録済み</span><span class="t-sub mono">@brand_e</span></td>
+                    <td><span class="badge b-asp">Sample ASP A</span> <span class="badge b-asp">Sample ASP B</span></td>
+                    <td><b style="font-weight:500">Hoàng Mai</b><span class="t-sub">mai@brande.jp</span></td>
+                    <td>6</td>
+                    <td><span class="dot-st ">有効</span></td>
+                    <td>2026/11/08</td>
+                    <td>
+                      <div class="actions rel"><a class="ibtn ibtn-ghost" href="advertiser-detail.html" title="編集" aria-label="編集" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg></a><button type="button" class="ibtn" data-menu="mm-ADV-005" aria-label="その他の操作"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="12" cy="19" r="1"/></svg></button>
+                        <div class="menu" id="mm-ADV-005" hidden><button type="button" data-open="m-pause" data-adv="Brand E" data-n="6"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>利用停止</button><button type="button" data-toast="t-resend"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>ログインメールを再送</button></div>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr data-empty-row data-empty hidden>
+                    <td colspan="8" class="empty">条件に一致するビジネスアカウントはありません。</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div style="background:#fff;min-height:200px;display:flex;align-items:flex-end;justify-content:center">
+            <nav class="pagination" aria-label="ページ送り"><button type="button" class="pg" aria-label="前へ" disabled><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button><button type="button" class="pg on">1</button><button type="button" class="pg">2</button><button type="button" class="pg">3</button><button type="button" class="pg">4</button><button type="button" class="pg">5</button><button type="button" class="pg" aria-label="次へ"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></nav>
+          </div>
+        </main>
+      </div>
+    </div>
+    <div class="modal sm" id="m-logout" role="dialog" aria-modal="true" aria-labelledby="m-logout-t" hidden>
+      <div class="m-box">
+        <header class="m-head">
+          <div class="m-ico m-ico-blue"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></div>
+          <div>
+            <h3 id="m-logout-t">ログアウト</h3>
+          </div>
+          <button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+        </header>
+        <div class="m-body">
+          <p>ログアウトしますか？</p>
+        </div>
+        <footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><a class="btn btn-primary" href="login.html" ><span>ログアウト</span></a></footer>
+      </div>
+    </div>
+    <div class="toast t-blue" id="t-copied" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="14" height="14" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+      <div><b>コピーしました</b>
+        <p>クリップボードにコピーしました。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="modal sm" id="m-pause" role="dialog" aria-modal="true" aria-labelledby="m-pause-t" hidden>
+      <div class="m-box">
+        <header class="m-head">
+          <div class="m-ico m-ico-amber"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg></div>
+          <div>
+            <h3 id="m-pause-t">利用停止</h3>
+          </div>
+          <button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+        </header>
+        <div class="m-body">
+          <p><b><span data-a>Brand B</span> の利用を停止しますか？</b></p>
+          <p class="muted">オーナー・スタッフの <span data-n>2</span> アカウントがすべて無効になり、ログイン中のユーザーもログアウトされます。利用を再開するまでログインできません。データと操作履歴はそのまま保持されます。</p>
+        </div>
+        <footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><button type="button" class="btn btn-danger" data-close data-pause-ok><span>停止する</span></button></footer>
+      </div>
+    </div>
+    <div class="modal sm" id="m-reactivate" role="dialog" aria-modal="true" aria-labelledby="m-reactivate-t" hidden>
+      <div class="m-box">
+        <header class="m-head">
+          <div class="m-ico m-ico-green"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 14 9-14 9V3z"/></svg></div>
+          <div>
+            <h3 id="m-reactivate-t">利用再開</h3>
+          </div>
+          <button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+        </header>
+        <div class="m-body">
+          <p><b><span data-a>Brand D</span> の利用を再開しますか？</b></p>
+          <p class="muted">オーナー・スタッフの <span data-n>3</span> アカウントが有効になり、これまでのパスワードでログインできるようになります。</p>
+        </div>
+        <footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><button type="button" class="btn btn-primary" data-close data-react-ok><span>再開する</span></button></footer>
+      </div>
+    </div>
+    <div class="toast t-blue" id="t-paused" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>
+      <div><b>利用を停止しました</b>
+        <p>すべてのアカウントが無効になりました。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="toast t-green" id="t-react" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 14 9-14 9V3z"/></svg>
+      <div><b>利用を再開しました</b>
+        <p>すべてのアカウントでログインできるようになりました。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="toast t-green" id="t-resend" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+      <div><b>ログインメールを送信しました</b>
+        <p>新しい仮パスワードをオーナーに送信しました。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="toast t-green" id="t-created" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+      <div><b>ビジネスアカウントを作成しました</b>
+        <p>Brand F · ログイン情報を tu.ngo@brandf.jp に送信しました。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <script>
 document.addEventListener('modal:open', function (e) {
   var t = e.detail.trigger || {}, m = e.target; if (!t.dataset || !t.dataset.adv) return;
   m.querySelector('[data-a]').textContent = t.dataset.adv; m.querySelector('[data-n]').textContent = t.dataset.n;
@@ -50,8 +236,8 @@ document.addEventListener('modal:open', function (e) {
     window.CVB.toast(pause ? 't-paused' : 't-react');
   };
 });
-</script>
-<script src="assets/js/admin.js"></script>
-<script src="../shared/js/app.js"></script>
-</body>
+    </script>
+    <script src="assets/js/admin.js"></script>
+    <script src="../shared/js/app.js"></script>
+  </body>
 </html>

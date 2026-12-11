@@ -1,56 +1,220 @@
 <!DOCTYPE html>
 <html lang="ja">
-<head>
-<script src="../auth.js"></script>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>キャンペーン · CV Boost メディア</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/css/app.css">
-<link rel="stylesheet" href="assets/css/theme.css">
-</head>
-<body>
-<div class="mshell">
-<header class="mhead">
-  <a class="mlogo" href="dashboard.html">CV Boost.</a>
-  <div class="rel"><button type="button" class="acct" data-menu="m-acct"><span class="avatar">S</span><span>Sakura Beauty Blog</span><span class="badge">メディア</span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
-    <div class="menu" id="m-acct" hidden><p class="mhd">sakura@beautyblog.jp でログイン中</p><a href="profile.html"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M20 21a8 8 0 0 0-16 0"/></svg>プロフィール</a><a href="my-campaigns.html"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/><path d="m9 13 2 2 4-4"/></svg>マイキャンペーン</a><hr><button type="button" data-open="m-logout"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg>ログアウト</button></div></div>
-  <a class="newchip" href="campaigns.html"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/><path d="M5 3v4"/><path d="M19 17v4"/><path d="M3 5h4"/><path d="M17 19h4"/></svg><span>新着キャンペーン 3件</span></a>
-  <span class="spacer"></span>
-  <div class="rel"><button type="button" class="prof-pill" data-menu="m-prof"><span class="ring" style="--p:60"><b>60%</b></span><span>プロフィールを完成させましょう</span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
-    <div class="menu" id="m-prof" hidden style="min-width:280px"><p class="mhd">100%まであと</p><a href="profile.html#channels"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>チャネル</a><a href="profile.html#audience"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>広告ルール</a><hr><a href="profile.html"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>プロフィールを開く</a></div></div>
-  <div class="rel"><button type="button" class="me-btn" data-menu="m-me" aria-label="アカウントメニュー">SB</button>
-    <div class="menu" id="m-me" hidden><a href="profile.html"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M20 21a8 8 0 0 0-16 0"/></svg>プロフィール</a><button type="button" data-open="m-logout"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg>ログアウト</button></div></div>
-</header>
-<div class="mbody">
-<aside class="mside"><nav><ul>
-<li><a class="mnav" href="dashboard.html" title="ダッシュボード"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg><span>ダッシュボード</span></a></li>
-<li><a class="mnav on" href="campaigns.html" aria-current="page" title="キャンペーン"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg><span>キャンペーン</span><svg class="i chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a></li>
-<li><a class="mnav" href="my-campaigns.html" title="マイキャンペーン"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/><path d="m9 13 2 2 4-4"/></svg><span>マイキャンペーン</span><svg class="i chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a></li>
-<li><a class="mnav" href="profile.html" title="プロフィール"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M20 21a8 8 0 0 0-16 0"/></svg><span>プロフィール</span></a></li>
-</ul></nav>
-<div class="newbox"><h4><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/><path d="M5 3v4"/><path d="M19 17v4"/><path d="M3 5h4"/><path d="M17 19h4"/></svg>新着キャンペーン</h4><a href="campaign-pet-food.html">ペットフードサンプル<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m12 16 4-4-4-4"/><path d="M8 12h8"/></svg></a><a href="campaign-granola.html">朝のグラノーラお試し<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m12 16 4-4-4-4"/><path d="M8 12h8"/></svg></a><a href="campaign-hair-oil.html">ヘアオイル新発売<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m12 16 4-4-4-4"/><path d="M8 12h8"/></svg></a></div>
-<button type="button" class="mlogout" data-open="m-logout"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg><span>ログアウト</span></button>
-</aside>
-<main class="mmain"><div class="ph"><h1>キャンペーン</h1></div>
-<section class="mcard" data-table><div class="toolbar" style="padding:18px 22px"><div class="input has-ico search"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></span><input type="search" placeholder="キャンペーンまたは広告主で検索" data-search ></div><label class="select"><select data-filter><option value="All">ステータス: すべて</option><option value="Not applied">ステータス: 未応募</option><option value="Pending review">ステータス: 審査中</option><option value="Approved">ステータス: 承認</option><option value="Rejected">ステータス: 却下</option><option value="Rejected · can't re-apply">ステータス: 却下 · 再応募不可</option><option value="Partnership stopped">ステータス: 提携停止</option></select><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label><label class="select " ><select><option>期間: 指定なし</option><option>期間: 実施中</option><option>期間: 今月開始</option></select><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label></div>
-<div class="table-wrap"><table class="tbl mtbl"><thead><tr><th>キャンペーン</th><th>商品</th><th>期間</th><th>ステータス</th><th class="right">操作</th></tr></thead><tbody><tr data-status="Pending review"><td><a href="my-campaign-brand-a-winter.html" class="lnk" style="font-weight:600">冬の特別キャンペーン</a><span class="t-sub">広告主1</span></td><td>Winter Care 保湿クリーム 50ml</td><td class="nowrap">2026/12/01 – 12/31</td>
-<td><span class="badge b-amber dot-badge">審査中</span></td><td><div class="actions"></div></td></tr>
-<tr data-status="Not applied"><td><a href="campaign-spring.html" class="lnk" style="font-weight:600">春のスキンケアお試しセット</a><span class="t-sub">Sakura Cosmetics</span></td><td>ハイドラセラム お試しキット</td><td class="nowrap">2027/03/01 – 04/30</td>
-<td><span class="badge b-grey dot-badge">未応募</span></td><td><div class="actions"><a class="btn btn-primary btn-sm" href="campaign-spring.html" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg><span>応募する</span></a></div></td></tr><tr data-status="Pending review"><td><a href="my-campaign-coffee.html" class="lnk" style="font-weight:600">新規会員コーヒーボックス</a><span class="t-sub">Mori Coffee</span></td><td>ドリップバッグ 30個入り</td><td class="nowrap">2027/02/15 – 05/15</td>
-<td><span class="badge b-amber dot-badge">審査中</span></td><td><div class="actions"></div></td></tr><tr data-status="Approved"><td><a href="my-campaign-protein.html" class="lnk" style="font-weight:600">プロテインスターターキャンペーン</a><span class="t-sub">FitLab</span></td><td>ホエイプロテイン 1kg</td><td class="nowrap">2027/01/10 – 06/30</td>
-<td><span class="badge b-green dot-badge">承認</span></td><td><div class="actions"><button type="button" class="btn btn-white btn-sm" data-copy="https://cvboost.jp/c/C003?ref=k7Qx2mPa9T"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="14" height="14" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><span>リンクをコピー</span></button></div></td></tr><tr data-status="Rejected"><td><a href="my-campaign-sunscreen.html" class="lnk" style="font-weight:600">夏の日焼け止め新発売</a><span class="t-sub">Hana Lab</span></td><td>UVジェル SPF50</td><td class="nowrap">2027/03/20 – 07/31</td>
-<td><span class="badge b-red dot-badge">却下</span></td><td><div class="actions"><a class="btn btn-primary btn-sm" href="my-campaign-sunscreen.html#history" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg><span>再応募</span></a></div></td></tr><tr data-status="Rejected · can't re-apply"><td><a href="my-campaign-baby-food.html" class="lnk" style="font-weight:600">オーガニックベビーフード</a><span class="t-sub">Tsubomi Foods</span></td><td>野菜ピューレセット</td><td class="nowrap">2027/03/01 – 04/15</td>
-<td><span class="badge b-red dot-badge">却下 · 再応募不可</span></td><td><div class="actions"></div></td></tr><tr data-status="Partnership stopped"><td><a href="my-campaign-winter.html" class="lnk" style="font-weight:600">冬のハンドクリーム</a><span class="t-sub">Hana Lab</span></td><td>シアハンドクリーム</td><td class="nowrap">2027/01/05 – 04/30</td>
-<td><span class="badge b-amber dot-badge">提携停止</span></td><td><div class="actions"></div></td></tr><tr data-status="Not applied"><td><a href="campaign-pet-food.html" class="lnk" style="font-weight:600">ペットフードサンプル</a><span class="t-sub">Wanko Kitchen <span class="badge b-amber badge-sm">停止中</span></span></td><td>グレインフリー サンプルパック</td><td class="nowrap">2027/03/05 – 03/31</td>
-<td><span class="badge b-grey dot-badge">未応募</span></td><td><div class="actions"></div></td></tr><tr data-status="Not applied"><td><a href="campaign-granola.html" class="lnk" style="font-weight:600">朝のグラノーラお試し</a><span class="t-sub">Hoshi Foods</span></td><td>グラノーラ 3種セット</td><td class="nowrap">2027/03/10 – 05/31</td>
-<td><span class="badge b-grey dot-badge">未応募</span></td><td><div class="actions"><a class="btn btn-primary btn-sm" href="campaign-granola.html" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg><span>応募する</span></a></div></td></tr><tr data-status="Not applied"><td><a href="campaign-hair-oil.html" class="lnk" style="font-weight:600">ヘアオイル新発売</a><span class="t-sub">Lumi Hair</span></td><td>アルガンヘアオイル 50ml</td><td class="nowrap">2027/03/15 – 06/15</td>
-<td><span class="badge b-grey dot-badge">未応募</span></td><td><div class="actions"><a class="btn btn-primary btn-sm" href="campaign-hair-oil.html" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg><span>応募する</span></a></div></td></tr><tr data-empty-row data-empty hidden><td colspan="5" class="empty">検索条件に一致するキャンペーンはありません。</td></tr></tbody></table></div>
-<div class="row-between" style="padding:6px 22px"><span class="muted small">9件中 1〜9件を表示</span><nav class="pagination" aria-label="ページ送り"><button type="button" class="pg" aria-label="前へ" disabled><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button><button type="button" class="pg on">1</button><button type="button" class="pg">2</button><button type="button" class="pg">3</button><button type="button" class="pg" aria-label="次へ"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></nav></div></section></main>
-</div></div>
-<div class="modal sm" id="m-logout" role="dialog" aria-modal="true" aria-labelledby="m-logout-t" hidden><div class="m-box"><header class="m-head"><div class="m-ico m-ico-red"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></div><div><h3 id="m-logout-t">ログアウトしますか?</h3></div><button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></header><div class="m-body"><p>再度ログインするにはメールアドレスとパスワードが必要です。</p></div><footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><a class="btn btn-danger" href="login.html" ><span>ログアウト</span></a></footer></div></div>
-<div class="toast t-blue" id="t-copied" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="14" height="14" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><div><b>リンクをコピーしました</b><p>紹介リンクをクリップボードにコピーしました。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div>
-
-<script src="assets/js/media.js"></script>
-<script src="../shared/js/app.js"></script></body>
+  <head>
+    <script src="../auth.js"></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>キャンペーン · CV Boost メディア</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../shared/css/app.css">
+    <link rel="stylesheet" href="assets/css/theme.css">
+  </head>
+  <body>
+    <div class="mshell">
+      <header class="mhead">
+        <a class="mlogo" href="dashboard.html">CV Boost.</a>
+        <div class="rel"><button type="button" class="acct" data-menu="m-acct"><span class="avatar">S</span><span>Sakura Beauty Blog</span><span class="badge">メディア</span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <div class="menu" id="m-acct" hidden>
+            <p class="mhd">sakura@beautyblog.jp でログイン中</p>
+            <a href="profile.html"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M20 21a8 8 0 0 0-16 0"/></svg>プロフィール</a><a href="my-campaigns.html"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/><path d="m9 13 2 2 4-4"/></svg>マイキャンペーン</a>
+            <hr>
+            <button type="button" data-open="m-logout"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg>ログアウト</button>
+          </div>
+        </div>
+        <a class="newchip" href="campaigns.html"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/><path d="M5 3v4"/><path d="M19 17v4"/><path d="M3 5h4"/><path d="M17 19h4"/></svg><span>新着キャンペーン 3件</span></a>
+        <span class="spacer"></span>
+        <div class="rel"><button type="button" class="prof-pill" data-menu="m-prof"><span class="ring" style="--p:60"><b>60%</b></span><span>プロフィールを完成させましょう</span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <div class="menu" id="m-prof" hidden style="min-width:280px">
+            <p class="mhd">100%まであと</p>
+            <a href="profile.html#channels"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>チャネル</a><a href="profile.html#audience"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>広告ルール</a>
+            <hr>
+            <a href="profile.html"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>プロフィールを開く</a>
+          </div>
+        </div>
+        <div class="rel"><button type="button" class="me-btn" data-menu="m-me" aria-label="アカウントメニュー">SB</button>
+          <div class="menu" id="m-me" hidden><a href="profile.html"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M20 21a8 8 0 0 0-16 0"/></svg>プロフィール</a><button type="button" data-open="m-logout"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg>ログアウト</button></div>
+        </div>
+      </header>
+      <div class="mbody">
+        <aside class="mside">
+          <nav>
+            <ul>
+              <li><a class="mnav" href="dashboard.html" title="ダッシュボード"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg><span>ダッシュボード</span></a></li>
+              <li><a class="mnav on" href="campaigns.html" aria-current="page" title="キャンペーン"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg><span>キャンペーン</span><svg class="i chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a></li>
+              <li><a class="mnav" href="my-campaigns.html" title="マイキャンペーン"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/><path d="m9 13 2 2 4-4"/></svg><span>マイキャンペーン</span><svg class="i chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a></li>
+              <li><a class="mnav" href="profile.html" title="プロフィール"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M20 21a8 8 0 0 0-16 0"/></svg><span>プロフィール</span></a></li>
+            </ul>
+          </nav>
+          <div class="newbox">
+            <h4><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/><path d="M5 3v4"/><path d="M19 17v4"/><path d="M3 5h4"/><path d="M17 19h4"/></svg>新着キャンペーン</h4>
+            <a href="campaign-pet-food.html">ペットフードサンプル<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m12 16 4-4-4-4"/><path d="M8 12h8"/></svg></a><a href="campaign-granola.html">朝のグラノーラお試し<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m12 16 4-4-4-4"/><path d="M8 12h8"/></svg></a><a href="campaign-hair-oil.html">ヘアオイル新発売<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m12 16 4-4-4-4"/><path d="M8 12h8"/></svg></a>
+          </div>
+          <button type="button" class="mlogout" data-open="m-logout"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg><span>ログアウト</span></button>
+        </aside>
+        <main class="mmain">
+          <div class="ph">
+            <h1>キャンペーン</h1>
+          </div>
+          <section class="mcard" data-table>
+            <div class="toolbar" style="padding:18px 22px">
+              <div class="input has-ico search"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></span><input type="search" placeholder="キャンペーンまたは広告主で検索" data-search ></div>
+              <label class="select">
+              <select data-filter>
+                <option value="All">ステータス: すべて</option>
+                <option value="Not applied">ステータス: 未応募</option>
+                <option value="Pending review">ステータス: 審査中</option>
+                <option value="Approved">ステータス: 承認</option>
+                <option value="Rejected">ステータス: 却下</option>
+                <option value="Rejected · can't re-apply">ステータス: 却下 · 再応募不可</option>
+                <option value="Partnership stopped">ステータス: 提携停止</option>
+              </select>
+              <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label><label class="select " >
+              <select>
+                <option>期間: 指定なし</option>
+                <option>期間: 実施中</option>
+                <option>期間: 今月開始</option>
+              </select>
+              <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label>
+            </div>
+            <div class="table-wrap">
+              <table class="tbl mtbl">
+                <thead>
+                  <tr>
+                    <th>キャンペーン</th>
+                    <th>商品</th>
+                    <th>期間</th>
+                    <th>ステータス</th>
+                    <th class="right">操作</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr data-status="Pending review">
+                    <td><a href="my-campaign-brand-a-winter.html" class="lnk" style="font-weight:600">冬の特別キャンペーン</a><span class="t-sub">広告主1</span></td>
+                    <td>Winter Care 保湿クリーム 50ml</td>
+                    <td class="nowrap">2026/12/01 – 12/31</td>
+                    <td><span class="badge b-amber dot-badge">審査中</span></td>
+                    <td>
+                      <div class="actions"></div>
+                    </td>
+                  </tr>
+                  <tr data-status="Not applied">
+                    <td><a href="campaign-spring.html" class="lnk" style="font-weight:600">春のスキンケアお試しセット</a><span class="t-sub">Sakura Cosmetics</span></td>
+                    <td>ハイドラセラム お試しキット</td>
+                    <td class="nowrap">2027/03/01 – 04/30</td>
+                    <td><span class="badge b-grey dot-badge">未応募</span></td>
+                    <td>
+                      <div class="actions"><a class="btn btn-primary btn-sm" href="campaign-spring.html" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg><span>応募する</span></a></div>
+                    </td>
+                  </tr>
+                  <tr data-status="Pending review">
+                    <td><a href="my-campaign-coffee.html" class="lnk" style="font-weight:600">新規会員コーヒーボックス</a><span class="t-sub">Mori Coffee</span></td>
+                    <td>ドリップバッグ 30個入り</td>
+                    <td class="nowrap">2027/02/15 – 05/15</td>
+                    <td><span class="badge b-amber dot-badge">審査中</span></td>
+                    <td>
+                      <div class="actions"></div>
+                    </td>
+                  </tr>
+                  <tr data-status="Approved">
+                    <td><a href="my-campaign-protein.html" class="lnk" style="font-weight:600">プロテインスターターキャンペーン</a><span class="t-sub">FitLab</span></td>
+                    <td>ホエイプロテイン 1kg</td>
+                    <td class="nowrap">2027/01/10 – 06/30</td>
+                    <td><span class="badge b-green dot-badge">承認</span></td>
+                    <td>
+                      <div class="actions"><button type="button" class="btn btn-white btn-sm" data-copy="https://cvboost.jp/c/C003?ref=k7Qx2mPa9T"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="14" height="14" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><span>リンクをコピー</span></button></div>
+                    </td>
+                  </tr>
+                  <tr data-status="Rejected">
+                    <td><a href="my-campaign-sunscreen.html" class="lnk" style="font-weight:600">夏の日焼け止め新発売</a><span class="t-sub">Hana Lab</span></td>
+                    <td>UVジェル SPF50</td>
+                    <td class="nowrap">2027/03/20 – 07/31</td>
+                    <td><span class="badge b-red dot-badge">却下</span></td>
+                    <td>
+                      <div class="actions"><a class="btn btn-primary btn-sm" href="my-campaign-sunscreen.html#history" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg><span>再応募</span></a></div>
+                    </td>
+                  </tr>
+                  <tr data-status="Rejected · can't re-apply">
+                    <td><a href="my-campaign-baby-food.html" class="lnk" style="font-weight:600">オーガニックベビーフード</a><span class="t-sub">Tsubomi Foods</span></td>
+                    <td>野菜ピューレセット</td>
+                    <td class="nowrap">2027/03/01 – 04/15</td>
+                    <td><span class="badge b-red dot-badge">却下 · 再応募不可</span></td>
+                    <td>
+                      <div class="actions"></div>
+                    </td>
+                  </tr>
+                  <tr data-status="Partnership stopped">
+                    <td><a href="my-campaign-winter.html" class="lnk" style="font-weight:600">冬のハンドクリーム</a><span class="t-sub">Hana Lab</span></td>
+                    <td>シアハンドクリーム</td>
+                    <td class="nowrap">2027/01/05 – 04/30</td>
+                    <td><span class="badge b-amber dot-badge">提携停止</span></td>
+                    <td>
+                      <div class="actions"></div>
+                    </td>
+                  </tr>
+                  <tr data-status="Not applied">
+                    <td><a href="campaign-pet-food.html" class="lnk" style="font-weight:600">ペットフードサンプル</a><span class="t-sub">Wanko Kitchen <span class="badge b-amber badge-sm">停止中</span></span></td>
+                    <td>グレインフリー サンプルパック</td>
+                    <td class="nowrap">2027/03/05 – 03/31</td>
+                    <td><span class="badge b-grey dot-badge">未応募</span></td>
+                    <td>
+                      <div class="actions"></div>
+                    </td>
+                  </tr>
+                  <tr data-status="Not applied">
+                    <td><a href="campaign-granola.html" class="lnk" style="font-weight:600">朝のグラノーラお試し</a><span class="t-sub">Hoshi Foods</span></td>
+                    <td>グラノーラ 3種セット</td>
+                    <td class="nowrap">2027/03/10 – 05/31</td>
+                    <td><span class="badge b-grey dot-badge">未応募</span></td>
+                    <td>
+                      <div class="actions"><a class="btn btn-primary btn-sm" href="campaign-granola.html" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg><span>応募する</span></a></div>
+                    </td>
+                  </tr>
+                  <tr data-status="Not applied">
+                    <td><a href="campaign-hair-oil.html" class="lnk" style="font-weight:600">ヘアオイル新発売</a><span class="t-sub">Lumi Hair</span></td>
+                    <td>アルガンヘアオイル 50ml</td>
+                    <td class="nowrap">2027/03/15 – 06/15</td>
+                    <td><span class="badge b-grey dot-badge">未応募</span></td>
+                    <td>
+                      <div class="actions"><a class="btn btn-primary btn-sm" href="campaign-hair-oil.html" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg><span>応募する</span></a></div>
+                    </td>
+                  </tr>
+                  <tr data-empty-row data-empty hidden>
+                    <td colspan="5" class="empty">検索条件に一致するキャンペーンはありません。</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="row-between" style="padding:6px 22px"><span class="muted small">9件中 1〜9件を表示</span>
+              <nav class="pagination" aria-label="ページ送り"><button type="button" class="pg" aria-label="前へ" disabled><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button><button type="button" class="pg on">1</button><button type="button" class="pg">2</button><button type="button" class="pg">3</button><button type="button" class="pg" aria-label="次へ"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></nav>
+            </div>
+          </section>
+        </main>
+      </div>
+    </div>
+    <div class="modal sm" id="m-logout" role="dialog" aria-modal="true" aria-labelledby="m-logout-t" hidden>
+      <div class="m-box">
+        <header class="m-head">
+          <div class="m-ico m-ico-red"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></div>
+          <div>
+            <h3 id="m-logout-t">ログアウトしますか?</h3>
+          </div>
+          <button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+        </header>
+        <div class="m-body">
+          <p>再度ログインするにはメールアドレスとパスワードが必要です。</p>
+        </div>
+        <footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><a class="btn btn-danger" href="login.html" ><span>ログアウト</span></a></footer>
+      </div>
+    </div>
+    <div class="toast t-blue" id="t-copied" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="14" height="14" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+      <div><b>リンクをコピーしました</b>
+        <p>紹介リンクをクリップボードにコピーしました。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <script src="assets/js/media.js"></script>
+    <script src="../shared/js/app.js"></script>
+  </body>
 </html>

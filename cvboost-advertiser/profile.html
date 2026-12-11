@@ -1,40 +1,156 @@
 <!DOCTYPE html>
 <html lang="ja">
-<head>
-<script src="../auth.js"></script>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>プロフィール · CV Boost ビジネス</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/css/app.css"><link rel="stylesheet" href="assets/css/advertiser.css">
-<script>try{if(localStorage.getItem('cvb-collapsed')==='1')document.documentElement.classList.add('collapsed')}catch(e){}</script>
-</head>
-<body class="app ">
-<div class="shell"><aside class="sidebar">
-  <div class="sb-top">
-    <a class="logo" href="campaigns.html"><span class="logo-mark"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/><path d="M5 3v4"/><path d="M19 17v4"/><path d="M3 5h4"/><path d="M17 19h4"/></svg></span><span class="logo-txt">CV Boost</span></a>
-    <button type="button" class="sb-toggle" data-collapse title="サイドバーを折りたたむ" aria-label="サイドバーの切り替え"><svg class="i i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18"/><path d="m16 15-3-3 3-3"/></svg><svg class="i i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18"/><path d="m14 9 3 3-3 3"/></svg></button>
-    <span class="adv-tag">ビジネス1</span>
-  </div>
-  <nav class="sb-nav"><div class="nav-group"><p class="nav-label">メニュー</p><ul><li><a href="campaigns.html" class="nav-a" title="キャンペーン"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg><span>キャンペーン</span></a></li><li><a href="results.html" class="nav-a" title="成果確認"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg><span>成果確認</span></a></li><li><a href="line-messages.html" class="nav-a" title="LINE設定"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span>LINE設定</span></a></li><li><a href="profile.html" class="nav-a on" title="アカウント設定" aria-current="page"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg><span>アカウント設定</span></a></li></ul></div></nav>
-  <div class="sb-user">
-    <a class="sb-me" href="profile.html" title="プロフィール"><span class="avatar av-blue ">管</span><span class="sb-me-txt"><b>ビジネス管理者</b><small>admin@advertiser1.jp</small></span></a>
-    <button type="button" class="btn btn-soft btn-sm sb-logout" data-open="m-logout"><span>ログアウト</span></button>
-    <button type="button" class="ibtn ibtn-ghost sb-logout-ico" data-open="m-logout" title="ログアウト" aria-label="ログアウト"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></button>
-  </div>
-</aside><div class="main"><header class="topbar"><div class="tb-title"><h1>アカウント設定</h1></div><div class="tb-actions"></div></header><nav class="pgtabs" aria-label="サブメニュー"><a href="profile.html" class="on" aria-current="page">プロフィール・会社情報</a><a href="users.html">運用担当者</a><a href="one-stop-integration.html">計測連携</a></nav><main class="content"><section class="card card-pad" style="max-width:1100px;margin-bottom:24px"><h2 class="card-title">会社情報</h2><div class="grid-2"><div class="field"><div class="label-row"><label>ビジネス名</label></div><div class="input ro"><input value="ビジネス1" disabled></div><p class="hint">変更をご希望の場合は、CV Boost運営までご連絡ください。</p></div><div class="field"><div class="label-row"><label>ビジネスID</label></div><div class="input ro mono"><input value="ADV-001" disabled></div></div></div><div class="field mt-16"><div class="label-row"><label>取り扱う広告主（ブランド）</label></div><p class="muted" style="margin:0">広告主1 · Winter Care — キャンペーン作成時に入力した広告主名が一覧で表示されます。</p></div></section><div class="split-2" style="max-width:1100px">
-<section class="card card-pad"><h2 class="card-title">個人情報</h2>
-<div class="profile-head" style="margin-bottom:22px"><span class="avatar av-blue lg">管</span><div><b style="font-size:17px">ビジネス管理者</b><p><span class="badge b-blue">オーナー</span></p></div></div>
-<div class="stack"><div class="field "><div class="label-row"><label>名前<span class="req">*</span></label></div><div class="input"><input type="text" value="ビジネス管理者" placeholder="" ></div></div><div class="field "><div class="label-row"><label>メールアドレス</label></div><div class="input ro"><input value="admin@advertiser1.jp" disabled></div><p class="hint">ログイン用のメールアドレスです（変更できません）。</p></div>
-<div class="grid-2"><div class="field "><div class="label-row"><label>ビジネス</label></div><div class="input ro"><input value="ビジネス1" disabled></div></div><div class="field "><div class="label-row"><label>権限</label></div><div class="input ro"><input value="オーナー" disabled></div></div></div></div>
-<div class="row mt-24" style="justify-content:flex-end"><button type="button" class="btn btn-primary" data-toast="t-saved"><span>変更を保存</span></button></div></section>
-<form class="card card-pad" data-pw-form onsubmit="event.preventDefault();window.CVB.toast('t-pw')"><h2 class="card-title">パスワード変更</h2><div class="stack">
-<div class="field "><div class="label-row"><label>現在のパスワード<span class="req">*</span></label></div><div class="input has-ico"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/><path d="M12 15v2"/></svg></span><input type="password" name="cur" value="" placeholder="現在のパスワードを入力" autocomplete="new-password" ><span class="inp-suf"><button type="button" class="pw-eye" aria-label="パスワードを表示"><span class="i-show" style="display:none"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></span><span class="i-hide"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/><path d="m2 2 20 20"/></svg></span></button></span></div></div>
-<div class="field "><div class="label-row"><label>新しいパスワード<span class="req">*</span></label></div><div class="input has-ico"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/><path d="M12 15v2"/></svg></span><input type="password" name="pw" value="" placeholder="8文字以上" autocomplete="new-password" data-pw><span class="inp-suf"><button type="button" class="pw-eye" aria-label="パスワードを表示"><span class="i-show" style="display:none"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></span><span class="i-hide"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/><path d="m2 2 20 20"/></svg></span></button></span></div></div>
-<div class="field "><div class="label-row"><label>新しいパスワード（確認）<span class="req">*</span></label></div><div class="input has-ico"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/><path d="M12 15v2"/></svg></span><input type="password" name="pw2" value="" placeholder="新しいパスワードを再入力" autocomplete="new-password" data-pw2><span class="inp-suf"><button type="button" class="pw-eye" aria-label="パスワードを表示"><span class="i-show" style="display:none"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></span><span class="i-hide"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/><path d="m2 2 20 20"/></svg></span></button></span></div></div>
-<ul class="pw-rules"><li data-rule="len"><svg class="i i-c" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><svg class="i i-o" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>8文字以上</li><li data-rule="mix"><svg class="i i-c" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><svg class="i i-o" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>英字と数字を含む</li><li data-rule="match"><svg class="i i-c" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><svg class="i i-o" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>パスワードが一致しています</li></ul></div>
-<div class="row mt-24" style="justify-content:flex-end"><button type="submit" class="btn btn-primary">パスワード変更</button></div></form></div></main></div></div><div class="toast t-green" id="t-saved" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><div><b>プロフィールを保存しました</b><p>名前を更新しました。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-green" id="t-pw" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><div><b>パスワードを変更しました</b><p>次回ログイン時から新しいパスワードを使用してください。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="modal sm" id="m-logout" role="dialog" aria-modal="true" aria-labelledby="m-logout-t" hidden><div class="m-box"><header class="m-head"><div class="m-ico m-ico-blue"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></div><div><h3 id="m-logout-t">ログアウト</h3></div><button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></header><div class="m-body"><p>ログアウトしますか？</p></div><footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><a class="btn btn-primary" href="login.html" ><span>ログアウト</span></a></footer></div></div><script src="../shared/js/app.js"></script>
-<script>
+  <head>
+    <script src="../auth.js"></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>プロフィール · CV Boost ビジネス</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../shared/css/app.css">
+    <link rel="stylesheet" href="assets/css/advertiser.css">
+    <script>try{if(localStorage.getItem('cvb-collapsed')==='1')document.documentElement.classList.add('collapsed')}catch(e){}</script>
+  </head>
+  <body class="app ">
+    <div class="shell">
+      <aside class="sidebar">
+        <div class="sb-top">
+          <a class="logo" href="campaigns.html"><span class="logo-mark"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/><path d="M5 3v4"/><path d="M19 17v4"/><path d="M3 5h4"/><path d="M17 19h4"/></svg></span><span class="logo-txt">CV Boost</span></a>
+          <button type="button" class="sb-toggle" data-collapse title="サイドバーを折りたたむ" aria-label="サイドバーの切り替え"><svg class="i i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18"/><path d="m16 15-3-3 3-3"/></svg><svg class="i i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18"/><path d="m14 9 3 3-3 3"/></svg></button>
+          <span class="adv-tag">ビジネス1</span>
+        </div>
+        <nav class="sb-nav">
+          <div class="nav-group">
+            <p class="nav-label">メニュー</p>
+            <ul>
+              <li><a href="campaigns.html" class="nav-a" title="キャンペーン"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg><span>キャンペーン</span></a></li>
+              <li><a href="results.html" class="nav-a" title="成果確認"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg><span>成果確認</span></a></li>
+              <li><a href="line-messages.html" class="nav-a" title="LINE設定"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span>LINE設定</span></a></li>
+              <li><a href="profile.html" class="nav-a on" title="アカウント設定" aria-current="page"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg><span>アカウント設定</span></a></li>
+            </ul>
+          </div>
+        </nav>
+        <div class="sb-user">
+          <a class="sb-me" href="profile.html" title="プロフィール"><span class="avatar av-blue ">管</span><span class="sb-me-txt"><b>ビジネス管理者</b><small>admin@advertiser1.jp</small></span></a>
+          <button type="button" class="btn btn-soft btn-sm sb-logout" data-open="m-logout"><span>ログアウト</span></button>
+          <button type="button" class="ibtn ibtn-ghost sb-logout-ico" data-open="m-logout" title="ログアウト" aria-label="ログアウト"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></button>
+        </div>
+      </aside>
+      <div class="main">
+        <header class="topbar">
+          <div class="tb-title">
+            <h1>アカウント設定</h1>
+          </div>
+          <div class="tb-actions"></div>
+        </header>
+        <nav class="pgtabs" aria-label="サブメニュー"><a href="profile.html" class="on" aria-current="page">プロフィール・会社情報</a><a href="users.html">運用担当者</a><a href="one-stop-integration.html">計測連携</a></nav>
+        <main class="content">
+          <section class="card card-pad" style="max-width:1100px;margin-bottom:24px">
+            <h2 class="card-title">会社情報</h2>
+            <div class="grid-2">
+              <div class="field">
+                <div class="label-row"><label>ビジネス名</label></div>
+                <div class="input ro"><input value="ビジネス1" disabled></div>
+                <p class="hint">変更をご希望の場合は、CV Boost運営までご連絡ください。</p>
+              </div>
+              <div class="field">
+                <div class="label-row"><label>ビジネスID</label></div>
+                <div class="input ro mono"><input value="ADV-001" disabled></div>
+              </div>
+            </div>
+            <div class="field mt-16">
+              <div class="label-row"><label>取り扱う広告主（ブランド）</label></div>
+              <p class="muted" style="margin:0">広告主1 · Winter Care — キャンペーン作成時に入力した広告主名が一覧で表示されます。</p>
+            </div>
+          </section>
+          <div class="split-2" style="max-width:1100px">
+            <section class="card card-pad">
+              <h2 class="card-title">個人情報</h2>
+              <div class="profile-head" style="margin-bottom:22px"><span class="avatar av-blue lg">管</span>
+                <div><b style="font-size:17px">ビジネス管理者</b>
+                  <p><span class="badge b-blue">オーナー</span></p>
+                </div>
+              </div>
+              <div class="stack">
+                <div class="field ">
+                  <div class="label-row"><label>名前<span class="req">*</span></label></div>
+                  <div class="input"><input type="text" value="ビジネス管理者" placeholder="" ></div>
+                </div>
+                <div class="field ">
+                  <div class="label-row"><label>メールアドレス</label></div>
+                  <div class="input ro"><input value="admin@advertiser1.jp" disabled></div>
+                  <p class="hint">ログイン用のメールアドレスです（変更できません）。</p>
+                </div>
+                <div class="grid-2">
+                  <div class="field ">
+                    <div class="label-row"><label>ビジネス</label></div>
+                    <div class="input ro"><input value="ビジネス1" disabled></div>
+                  </div>
+                  <div class="field ">
+                    <div class="label-row"><label>権限</label></div>
+                    <div class="input ro"><input value="オーナー" disabled></div>
+                  </div>
+                </div>
+              </div>
+              <div class="row mt-24" style="justify-content:flex-end"><button type="button" class="btn btn-primary" data-toast="t-saved"><span>変更を保存</span></button></div>
+            </section>
+            <form class="card card-pad" data-pw-form onsubmit="event.preventDefault();window.CVB.toast('t-pw')">
+              <h2 class="card-title">パスワード変更</h2>
+              <div class="stack">
+                <div class="field ">
+                  <div class="label-row"><label>現在のパスワード<span class="req">*</span></label></div>
+                  <div class="input has-ico"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/><path d="M12 15v2"/></svg></span><input type="password" name="cur" value="" placeholder="現在のパスワードを入力" autocomplete="new-password" ><span class="inp-suf"><button type="button" class="pw-eye" aria-label="パスワードを表示"><span class="i-show" style="display:none"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></span><span class="i-hide"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/><path d="m2 2 20 20"/></svg></span></button></span></div>
+                </div>
+                <div class="field ">
+                  <div class="label-row"><label>新しいパスワード<span class="req">*</span></label></div>
+                  <div class="input has-ico"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/><path d="M12 15v2"/></svg></span><input type="password" name="pw" value="" placeholder="8文字以上" autocomplete="new-password" data-pw><span class="inp-suf"><button type="button" class="pw-eye" aria-label="パスワードを表示"><span class="i-show" style="display:none"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></span><span class="i-hide"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/><path d="m2 2 20 20"/></svg></span></button></span></div>
+                </div>
+                <div class="field ">
+                  <div class="label-row"><label>新しいパスワード（確認）<span class="req">*</span></label></div>
+                  <div class="input has-ico"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/><path d="M12 15v2"/></svg></span><input type="password" name="pw2" value="" placeholder="新しいパスワードを再入力" autocomplete="new-password" data-pw2><span class="inp-suf"><button type="button" class="pw-eye" aria-label="パスワードを表示"><span class="i-show" style="display:none"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></span><span class="i-hide"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/><path d="m2 2 20 20"/></svg></span></button></span></div>
+                </div>
+                <ul class="pw-rules">
+                  <li data-rule="len"><svg class="i i-c" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><svg class="i i-o" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>8文字以上</li>
+                  <li data-rule="mix"><svg class="i i-c" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><svg class="i i-o" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>英字と数字を含む</li>
+                  <li data-rule="match"><svg class="i i-c" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><svg class="i i-o" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>パスワードが一致しています</li>
+                </ul>
+              </div>
+              <div class="row mt-24" style="justify-content:flex-end"><button type="submit" class="btn btn-primary">パスワード変更</button></div>
+            </form>
+          </div>
+        </main>
+      </div>
+    </div>
+    <div class="toast t-green" id="t-saved" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+      <div><b>プロフィールを保存しました</b>
+        <p>名前を更新しました。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="toast t-green" id="t-pw" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+      <div><b>パスワードを変更しました</b>
+        <p>次回ログイン時から新しいパスワードを使用してください。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="modal sm" id="m-logout" role="dialog" aria-modal="true" aria-labelledby="m-logout-t" hidden>
+      <div class="m-box">
+        <header class="m-head">
+          <div class="m-ico m-ico-blue"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></div>
+          <div>
+            <h3 id="m-logout-t">ログアウト</h3>
+          </div>
+          <button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+        </header>
+        <div class="m-body">
+          <p>ログアウトしますか？</p>
+        </div>
+        <footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><a class="btn btn-primary" href="login.html" ><span>ログアウト</span></a></footer>
+      </div>
+    </div>
+    <script src="../shared/js/app.js"></script>
+    <script>
 /* 運営モード:運営管理画面からビジネス画面を開いたときに表示(モック) */
 (function(){var p=new URLSearchParams(location.search),k='cvb_ops';try{if(p.get('ops')==='1')sessionStorage.setItem(k,p.get('biz')||'ADV-001');if(p.get('ops')==='0')sessionStorage.removeItem(k);var on=sessionStorage.getItem(k);}catch(e){var on=p.get('ops')==='1'?'ADV-001':null;}
 if(!on)return;var names={'ADV-001':'ビジネス1','ADV-002':'Brand B','ADV-003':'Brand C'};
@@ -42,6 +158,6 @@ var d=document.createElement('div');d.className='opsbar';d.setAttribute('role','
 d.innerHTML='<span class="ops-tag">運営モード</span><span>CVBoost運用者として「'+(names[on]||on)+'」の画面を表示しています。変更は運営の操作として変更履歴に記録されます。</span><a href="../cvboost-admin/campaigns.html" id="ops-exit">運営画面に戻る</a>';
 document.body.insertBefore(d,document.body.firstChild);document.body.classList.add('ops-mode');
 document.getElementById('ops-exit').addEventListener('click',function(){try{sessionStorage.removeItem(k)}catch(e){}});})();
-</script>
-</body>
+    </script>
+  </body>
 </html>

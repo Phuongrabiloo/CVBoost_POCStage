@@ -1,64 +1,243 @@
 <!DOCTYPE html>
 <html lang="ja">
-<head>
-<script src="../auth.js"></script>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>キャンペーン · CV Boost ビジネス</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/css/app.css"><link rel="stylesheet" href="assets/css/advertiser.css">
-<script>try{if(localStorage.getItem('cvb-collapsed')==='1')document.documentElement.classList.add('collapsed')}catch(e){}</script>
-</head>
-<body class="app ">
-<div class="shell"><aside class="sidebar">
-  <div class="sb-top">
-    <a class="logo" href="campaigns.html"><span class="logo-mark"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/><path d="M5 3v4"/><path d="M19 17v4"/><path d="M3 5h4"/><path d="M17 19h4"/></svg></span><span class="logo-txt">CV Boost</span></a>
-    <button type="button" class="sb-toggle" data-collapse title="サイドバーを折りたたむ" aria-label="サイドバーの切り替え"><svg class="i i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18"/><path d="m16 15-3-3 3-3"/></svg><svg class="i i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18"/><path d="m14 9 3 3-3 3"/></svg></button>
-    <span class="adv-tag">ビジネス1</span>
-  </div>
-  <nav class="sb-nav"><div class="nav-group"><p class="nav-label">メニュー</p><ul><li><a href="campaigns.html" class="nav-a on" title="キャンペーン" aria-current="page"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg><span>キャンペーン</span></a></li><li><a href="results.html" class="nav-a" title="成果確認"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg><span>成果確認</span></a></li><li><a href="line-messages.html" class="nav-a" title="LINE設定"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span>LINE設定</span></a></li><li><a href="profile.html" class="nav-a" title="アカウント設定"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg><span>アカウント設定</span></a></li></ul></div></nav>
-  <div class="sb-user">
-    <a class="sb-me" href="profile.html" title="プロフィール"><span class="avatar av-blue ">管</span><span class="sb-me-txt"><b>ビジネス管理者</b><small>admin@advertiser1.jp</small></span></a>
-    <button type="button" class="btn btn-soft btn-sm sb-logout" data-open="m-logout"><span>ログアウト</span></button>
-    <button type="button" class="ibtn ibtn-ghost sb-logout-ico" data-open="m-logout" title="ログアウト" aria-label="ログアウト"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></button>
-  </div>
-</aside><div class="main"><header class="topbar"><div class="tb-title"><h1>キャンペーン一覧</h1></div><div class="tb-actions"><a class="btn btn-primary" href="campaign-new.html" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg><span>キャンペーンを作成</span></a></div></header><main class="content"><section class="card" data-cf-table>
-  <div class="toolbar"><div class="input has-ico search"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></span><input type="search" placeholder="キャンペーン名またはコードで検索" data-cf="q" ></div><label class="select"><select data-cf="status"><option value="All">ステータス：すべて</option><option value="Running">ステータス：実施中</option><option value="Scheduled">ステータス：開始前</option><option value="Draft">ステータス：下書き</option><option value="Paused">ステータス：停止中</option><option value="Ended">ステータス：終了</option></select><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label><label class="select"><select data-cf="type"><option value="">計測方式：すべて</option><option value="asp">計測方式：ASP</option><option value="onestop">計測方式：ワンストップ</option></select><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label><div class="cf-period"><span class="cf-lbl"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg>実施期間</span><div class="input"><input type="date" data-cf="from" aria-label="実施期間の開始"></div><span class="cf-sep">〜</span><div class="input"><input type="date" data-cf="to" aria-label="実施期間の終了"></div></div><button type="button" class="btn btn-soft btn-sm" id="cf-clear" hidden><span>条件をクリア</span></button><span class="spacer"></span><span class="cf-count" id="cf-count">5件</span></div>
-  <p class="cf-hint">指定した期間と1日でも重なるキャンペーンを表示します。</p>
-  <div class="table-wrap"><table class="tbl "><thead><tr><thead><tr><th>キャンペーン名</th><th aria-sort="none"><button type="button" class="th-sort" data-col="1" data-kind="date">期間<span class="sort-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 15 5 5 5-5"/><path d="m7 9 5-5 5 5"/></svg></span></button></th><th>ポイント／CV</th><th>媒体数</th><th aria-sort="none"><button type="button" class="th-sort" data-col="4" data-kind="n">参加者数<span class="sort-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 15 5 5 5-5"/><path d="m7 9 5-5 5 5"/></svg></span></button></th><th aria-sort="none"><button type="button" class="th-sort" data-col="5" data-kind="n">クリック<span class="sort-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 15 5 5 5-5"/><path d="m7 9 5-5 5 5"/></svg></span></button></th><th aria-sort="none"><button type="button" class="th-sort" data-col="6" data-kind="n">承認CV<span class="sort-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 15 5 5 5-5"/><path d="m7 9 5-5 5 5"/></svg></span></button></th><th aria-sort="none"><button type="button" class="th-sort" data-col="7" data-kind="n">CVR<span class="tip" tabindex="0" data-tip="承認CV ÷ LP閲覧"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg></span><span class="sort-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 15 5 5 5-5"/><path d="m7 9 5-5 5 5"/></svg></span></button></th><th aria-sort="none"><button type="button" class="th-sort" data-col="8" data-kind="n">参加後CVR<span class="tip" tabindex="0" data-tip="承認CV ÷ 参加"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg></span><span class="sort-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 15 5 5 5-5"/><path d="m7 9 5-5 5 5"/></svg></span></button></th><th>ステータス</th><th class="right">操作</th></tr></thead><tbody><tr data-status="Running" data-type="onestop" data-start="2026-12-01" data-end="2026-12-31">
-<td class="t-name"><a href="campaign-detail.html" style="color:inherit"><b>冬の特別キャンペーン</b></a><small class="cf-meta">C001 · ワンストップ</small></td>
-<td style="min-width:96px">2026/12/01 – 12/31</td><td class="nowrap">500 pt</td><td class="nowrap"><span class="media-n">5</span><span class="media-acts"><button type="button" class="btn btn-white btn-sm media-act" title="媒体の詳細・URLコピー" aria-label="媒体の詳細" data-open="m-media-view" data-name="冬の特別キャンペーン" data-code="C001"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button><button type="button" class="btn btn-white btn-sm media-act" title="媒体を編集・追加" aria-label="媒体を編集" data-open="m-media-edit" data-name="冬の特別キャンペーン" data-code="C001"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></button></span></td><td>1,140</td><td>690</td>
-<td class="num-green">160</td><td class="num-blue">1.6%</td><td>14.0%</td><td><span class="badge b-green">実施中</span></td>
-<td><div class="actions"><a class="ibtn ibtn-white" href="campaign-detail.html" title="表示" aria-label="表示" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></a><a class="ibtn ibtn-white" href="campaign-edit.html" title="編集" aria-label="編集" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg></a></div></td></tr><tr data-status="Running" data-type="asp" data-start="2026-11-15" data-end="2026-12-15">
-<td class="t-name"><a href="campaign-detail.html" style="color:inherit"><b>新規会員登録キャンペーン</b></a><small class="cf-meta">C002 · ASP</small></td>
-<td style="min-width:96px">2026/11/15 – 12/15</td><td class="nowrap">1,000 pt</td><td class="nowrap"><span class="media-n">3</span><span class="media-acts"><button type="button" class="btn btn-white btn-sm media-act" title="媒体の詳細・URLコピー" aria-label="媒体の詳細" data-open="m-media-view" data-name="新規会員登録キャンペーン" data-code="C002"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button><button type="button" class="btn btn-white btn-sm media-act" title="媒体を編集・追加" aria-label="媒体を編集" data-open="m-media-edit" data-name="新規会員登録キャンペーン" data-code="C002"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></button></span></td><td>820</td><td>530</td>
-<td class="num-green">96</td><td class="num-blue">1.3%</td><td>11.7%</td><td><span class="badge b-green">実施中</span></td>
-<td><div class="actions"><a class="ibtn ibtn-white" href="campaign-detail.html" title="表示" aria-label="表示" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></a><a class="ibtn ibtn-white" href="campaign-edit.html" title="編集" aria-label="編集" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg></a></div></td></tr><tr data-status="Scheduled" data-type="onestop" data-start="2026-11-20" data-end="2026-11-30">
-<td class="t-name"><a href="campaign-detail.html" style="color:inherit"><b>ブラックフライデー</b></a><small class="cf-meta">C003 · ワンストップ</small></td>
-<td style="min-width:96px">2026/11/20 – 11/30</td><td class="nowrap">300 pt</td><td class="nowrap"><span class="media-n">8</span><span class="media-acts"><button type="button" class="btn btn-white btn-sm media-act" title="媒体の詳細・URLコピー" aria-label="媒体の詳細" data-open="m-media-view" data-name="ブラックフライデー" data-code="C003"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button><button type="button" class="btn btn-white btn-sm media-act" title="媒体を編集・追加" aria-label="媒体を編集" data-open="m-media-edit" data-name="ブラックフライデー" data-code="C003"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></button></span></td><td>0</td><td>0</td>
-<td class="">0</td><td class="">—</td><td>—</td><td><span class="badge b-blue">開始前</span></td>
-<td><div class="actions"><a class="ibtn ibtn-white" href="campaign-detail.html" title="表示" aria-label="表示" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></a><a class="ibtn ibtn-white" href="campaign-edit.html" title="編集" aria-label="編集" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg></a></div></td></tr><tr data-status="Draft" data-type="asp" data-start="" data-end="">
-<td class="t-name"><a href="campaign-edit-draft.html" style="color:inherit"><b>お客様アンケート</b></a><small class="cf-meta">C004 · ASP</small></td>
-<td style="min-width:96px">未設定</td><td class="nowrap">200 pt</td><td>0</td><td>—</td><td>—</td>
-<td class="">—</td><td class="">—</td><td>—</td><td><span class="badge b-grey">下書き</span><span class="t-sub">ステップ 2 / 4</span></td>
-<td><div class="actions"><a class="ibtn ibtn-white" href="campaign-edit-draft.html" title="編集を続ける" aria-label="編集を続ける" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg></a><button type="button" class="ibtn ibtn-white" title="キャンペーンを削除" aria-label="キャンペーンを削除" data-open="m-delete" data-name="お客様アンケート" data-code="C004"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><path d="M10 11v6"/><path d="M14 11v6"/></svg></button></div></td></tr><tr data-status="Ended" data-type="asp" data-start="2026-09-01" data-end="2026-09-30">
-<td class="t-name"><a href="campaign-detail.html" style="color:inherit"><b>秋コレクション発売</b></a><small class="cf-meta">C005 · ASP</small></td>
-<td style="min-width:96px">2026/09/01 – 09/30</td><td class="nowrap">500 pt</td><td>6</td><td>2,310</td><td>1,420</td>
-<td class="num-green">305</td><td class="num-blue">1.6%</td><td>13.2%</td><td><span class="badge b-grey">終了</span></td>
-<td><div class="actions"><a class="ibtn ibtn-white" href="campaign-detail.html" title="表示" aria-label="表示" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></a><a class="ibtn ibtn-white" href="campaign-edit.html" title="編集" aria-label="編集" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg></a></div></td></tr><tr data-empty-row data-empty hidden><td colspan="11" class="empty">検索条件に一致するキャンペーンはありません。</td></tr></tbody></table></div>
-  <div class="card-list-foot"><nav class="pagination" aria-label="ページ送り"><button type="button" class="pg" aria-label="前へ" disabled><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button><button type="button" class="pg on">1</button><button type="button" class="pg">2</button><button type="button" class="pg">3</button><button type="button" class="pg">4</button><button type="button" class="pg">5</button><button type="button" class="pg" aria-label="次へ"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></nav></div>
-</section></main></div></div><div class="modal" id="m-media-edit" role="dialog" aria-modal="true" aria-labelledby="m-media-edit-t" hidden><div class="m-box" style="max-width:760px"><header class="m-head"><div><h3 id="m-media-edit-t">媒体の編集</h3><p class="m-sub"><b data-fill="name">冬の特別キャンペーン</b>(<span data-fill="code">C001</span>)の媒体と計測URL</p></div><button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></header>
-<div class="m-body stack"><div class="mrow mrow-h"><span>媒体名<span class="req">*</span></span><span>計測URL（媒体名を入力すると自動で発行）</span><span></span></div>
-<div class="mrows" id="mrows"></div>
-<button type="button" class="btn btn-white btn-sm" id="mrow-add" style="align-self:flex-start"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg><span>媒体を追加</span></button>
-<p class="hint" style="margin:0">媒体側でのアカウント登録や応募は不要です。発行したURLをコピーして、各媒体にお送りください。発行済みのURLは変更できません。クリック実績のある媒体は削除できません。</p></div>
-<footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><button type="button" class="btn btn-primary" data-close data-toast="t-media-saved"><span>保存</span></button></footer></div></div>
-<div class="modal" id="m-media-view" role="dialog" aria-modal="true" aria-labelledby="m-media-view-t" hidden><div class="m-box" style="max-width:840px"><header class="m-head"><div><h3 id="m-media-view-t">媒体の詳細</h3><p class="m-sub"><b data-fill="name">冬の特別キャンペーン</b>(<span data-fill="code">C001</span>)の媒体別計測URLと実績</p></div><button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></header>
-<div class="m-body"><div class="table-wrap"><table class="tbl mv-tbl"><thead><tr><th>媒体名</th><th>計測URL</th><th class="num">クリック</th><th class="num">参加者数</th><th class="num">承認CV</th><th></th></tr></thead><tbody id="mv-body"></tbody></table></div></div>
-<footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>閉じる</span></button><button type="button" class="btn btn-primary" id="mv-edit" data-open="m-media-edit"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg><span>編集・追加</span></button></footer></div></div>
-<div class="toast t-green" id="t-media-saved" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><div><b>媒体を保存しました</b><p>追加した媒体の計測URLを発行しました。コピーして各媒体にお送りください。</p></div></div>
-<div class="toast t-green" id="t-url-copied" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><div><b>URLをコピーしました</b><p data-copied></p></div></div>
-<script>(function(){
+  <head>
+    <script src="../auth.js"></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>キャンペーン · CV Boost ビジネス</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../shared/css/app.css">
+    <link rel="stylesheet" href="assets/css/advertiser.css">
+    <script>try{if(localStorage.getItem('cvb-collapsed')==='1')document.documentElement.classList.add('collapsed')}catch(e){}</script>
+  </head>
+  <body class="app ">
+    <div class="shell">
+      <aside class="sidebar">
+        <div class="sb-top">
+          <a class="logo" href="campaigns.html"><span class="logo-mark"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/><path d="M5 3v4"/><path d="M19 17v4"/><path d="M3 5h4"/><path d="M17 19h4"/></svg></span><span class="logo-txt">CV Boost</span></a>
+          <button type="button" class="sb-toggle" data-collapse title="サイドバーを折りたたむ" aria-label="サイドバーの切り替え"><svg class="i i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18"/><path d="m16 15-3-3 3-3"/></svg><svg class="i i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18"/><path d="m14 9 3 3-3 3"/></svg></button>
+          <span class="adv-tag">ビジネス1</span>
+        </div>
+        <nav class="sb-nav">
+          <div class="nav-group">
+            <p class="nav-label">メニュー</p>
+            <ul>
+              <li><a href="campaigns.html" class="nav-a on" title="キャンペーン" aria-current="page"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg><span>キャンペーン</span></a></li>
+              <li><a href="results.html" class="nav-a" title="成果確認"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg><span>成果確認</span></a></li>
+              <li><a href="line-messages.html" class="nav-a" title="LINE設定"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span>LINE設定</span></a></li>
+              <li><a href="profile.html" class="nav-a" title="アカウント設定"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg><span>アカウント設定</span></a></li>
+            </ul>
+          </div>
+        </nav>
+        <div class="sb-user">
+          <a class="sb-me" href="profile.html" title="プロフィール"><span class="avatar av-blue ">管</span><span class="sb-me-txt"><b>ビジネス管理者</b><small>admin@advertiser1.jp</small></span></a>
+          <button type="button" class="btn btn-soft btn-sm sb-logout" data-open="m-logout"><span>ログアウト</span></button>
+          <button type="button" class="ibtn ibtn-ghost sb-logout-ico" data-open="m-logout" title="ログアウト" aria-label="ログアウト"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></button>
+        </div>
+      </aside>
+      <div class="main">
+        <header class="topbar">
+          <div class="tb-title">
+            <h1>キャンペーン一覧</h1>
+          </div>
+          <div class="tb-actions"><a class="btn btn-primary" href="campaign-new.html" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg><span>キャンペーンを作成</span></a></div>
+        </header>
+        <main class="content">
+          <section class="card" data-cf-table>
+            <div class="toolbar">
+              <div class="input has-ico search"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></span><input type="search" placeholder="キャンペーン名またはコードで検索" data-cf="q" ></div>
+              <label class="select">
+              <select data-cf="status">
+                <option value="All">ステータス：すべて</option>
+                <option value="Running">ステータス：実施中</option>
+                <option value="Scheduled">ステータス：開始前</option>
+                <option value="Draft">ステータス：下書き</option>
+                <option value="Paused">ステータス：停止中</option>
+                <option value="Ended">ステータス：終了</option>
+              </select>
+              <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label><label class="select">
+              <select data-cf="type">
+                <option value="">計測方式：すべて</option>
+                <option value="asp">計測方式：ASP</option>
+                <option value="onestop">計測方式：ワンストップ</option>
+              </select>
+              <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label>
+              <div class="cf-period"><span class="cf-lbl"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg>実施期間</span>
+                <div class="input"><input type="date" data-cf="from" aria-label="実施期間の開始"></div>
+                <span class="cf-sep">〜</span>
+                <div class="input"><input type="date" data-cf="to" aria-label="実施期間の終了"></div>
+              </div>
+              <button type="button" class="btn btn-soft btn-sm" id="cf-clear" hidden><span>条件をクリア</span></button><span class="spacer"></span><span class="cf-count" id="cf-count">5件</span>
+            </div>
+            <p class="cf-hint">指定した期間と1日でも重なるキャンペーンを表示します。</p>
+            <div class="table-wrap">
+              <table class="tbl ">
+                <thead>
+                  <tr>
+                    <thead>
+                      <tr>
+                        <th>キャンペーン名</th>
+                        <th aria-sort="none"><button type="button" class="th-sort" data-col="1" data-kind="date">期間<span class="sort-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 15 5 5 5-5"/><path d="m7 9 5-5 5 5"/></svg></span></button></th>
+                        <th>ポイント／CV</th>
+                        <th>媒体数</th>
+                        <th aria-sort="none"><button type="button" class="th-sort" data-col="4" data-kind="n">参加者数<span class="sort-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 15 5 5 5-5"/><path d="m7 9 5-5 5 5"/></svg></span></button></th>
+                        <th aria-sort="none"><button type="button" class="th-sort" data-col="5" data-kind="n">クリック<span class="sort-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 15 5 5 5-5"/><path d="m7 9 5-5 5 5"/></svg></span></button></th>
+                        <th aria-sort="none"><button type="button" class="th-sort" data-col="6" data-kind="n">承認CV<span class="sort-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 15 5 5 5-5"/><path d="m7 9 5-5 5 5"/></svg></span></button></th>
+                        <th aria-sort="none"><button type="button" class="th-sort" data-col="7" data-kind="n">CVR<span class="tip" tabindex="0" data-tip="承認CV ÷ LP閲覧"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg></span><span class="sort-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 15 5 5 5-5"/><path d="m7 9 5-5 5 5"/></svg></span></button></th>
+                        <th aria-sort="none"><button type="button" class="th-sort" data-col="8" data-kind="n">参加後CVR<span class="tip" tabindex="0" data-tip="承認CV ÷ 参加"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg></span><span class="sort-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 15 5 5 5-5"/><path d="m7 9 5-5 5 5"/></svg></span></button></th>
+                        <th>ステータス</th>
+                        <th class="right">操作</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr data-status="Running" data-type="onestop" data-start="2026-12-01" data-end="2026-12-31">
+                        <td class="t-name"><a href="campaign-detail.html" style="color:inherit"><b>冬の特別キャンペーン</b></a><small class="cf-meta">C001 · ワンストップ</small></td>
+                        <td style="min-width:96px">2026/12/01 – 12/31</td>
+                        <td class="nowrap">500 pt</td>
+                        <td class="nowrap"><span class="media-n">5</span><span class="media-acts"><button type="button" class="btn btn-white btn-sm media-act" title="媒体の詳細・URLコピー" aria-label="媒体の詳細" data-open="m-media-view" data-name="冬の特別キャンペーン" data-code="C001"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button><button type="button" class="btn btn-white btn-sm media-act" title="媒体を編集・追加" aria-label="媒体を編集" data-open="m-media-edit" data-name="冬の特別キャンペーン" data-code="C001"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></button></span></td>
+                        <td>1,140</td>
+                        <td>690</td>
+                        <td class="num-green">160</td>
+                        <td class="num-blue">1.6%</td>
+                        <td>14.0%</td>
+                        <td><span class="badge b-green">実施中</span></td>
+                        <td>
+                          <div class="actions"><a class="ibtn ibtn-white" href="campaign-detail.html" title="表示" aria-label="表示" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></a><a class="ibtn ibtn-white" href="campaign-edit.html" title="編集" aria-label="編集" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg></a></div>
+                        </td>
+                      </tr>
+                      <tr data-status="Running" data-type="asp" data-start="2026-11-15" data-end="2026-12-15">
+                        <td class="t-name"><a href="campaign-detail.html" style="color:inherit"><b>新規会員登録キャンペーン</b></a><small class="cf-meta">C002 · ASP</small></td>
+                        <td style="min-width:96px">2026/11/15 – 12/15</td>
+                        <td class="nowrap">1,000 pt</td>
+                        <td class="nowrap"><span class="media-n">3</span><span class="media-acts"><button type="button" class="btn btn-white btn-sm media-act" title="媒体の詳細・URLコピー" aria-label="媒体の詳細" data-open="m-media-view" data-name="新規会員登録キャンペーン" data-code="C002"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button><button type="button" class="btn btn-white btn-sm media-act" title="媒体を編集・追加" aria-label="媒体を編集" data-open="m-media-edit" data-name="新規会員登録キャンペーン" data-code="C002"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></button></span></td>
+                        <td>820</td>
+                        <td>530</td>
+                        <td class="num-green">96</td>
+                        <td class="num-blue">1.3%</td>
+                        <td>11.7%</td>
+                        <td><span class="badge b-green">実施中</span></td>
+                        <td>
+                          <div class="actions"><a class="ibtn ibtn-white" href="campaign-detail.html" title="表示" aria-label="表示" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></a><a class="ibtn ibtn-white" href="campaign-edit.html" title="編集" aria-label="編集" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg></a></div>
+                        </td>
+                      </tr>
+                      <tr data-status="Scheduled" data-type="onestop" data-start="2026-11-20" data-end="2026-11-30">
+                        <td class="t-name"><a href="campaign-detail.html" style="color:inherit"><b>ブラックフライデー</b></a><small class="cf-meta">C003 · ワンストップ</small></td>
+                        <td style="min-width:96px">2026/11/20 – 11/30</td>
+                        <td class="nowrap">300 pt</td>
+                        <td class="nowrap"><span class="media-n">8</span><span class="media-acts"><button type="button" class="btn btn-white btn-sm media-act" title="媒体の詳細・URLコピー" aria-label="媒体の詳細" data-open="m-media-view" data-name="ブラックフライデー" data-code="C003"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button><button type="button" class="btn btn-white btn-sm media-act" title="媒体を編集・追加" aria-label="媒体を編集" data-open="m-media-edit" data-name="ブラックフライデー" data-code="C003"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></button></span></td>
+                        <td>0</td>
+                        <td>0</td>
+                        <td class="">0</td>
+                        <td class="">—</td>
+                        <td>—</td>
+                        <td><span class="badge b-blue">開始前</span></td>
+                        <td>
+                          <div class="actions"><a class="ibtn ibtn-white" href="campaign-detail.html" title="表示" aria-label="表示" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></a><a class="ibtn ibtn-white" href="campaign-edit.html" title="編集" aria-label="編集" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg></a></div>
+                        </td>
+                      </tr>
+                      <tr data-status="Draft" data-type="asp" data-start="" data-end="">
+                        <td class="t-name"><a href="campaign-edit-draft.html" style="color:inherit"><b>お客様アンケート</b></a><small class="cf-meta">C004 · ASP</small></td>
+                        <td style="min-width:96px">未設定</td>
+                        <td class="nowrap">200 pt</td>
+                        <td>0</td>
+                        <td>—</td>
+                        <td>—</td>
+                        <td class="">—</td>
+                        <td class="">—</td>
+                        <td>—</td>
+                        <td><span class="badge b-grey">下書き</span><span class="t-sub">ステップ 2 / 4</span></td>
+                        <td>
+                          <div class="actions"><a class="ibtn ibtn-white" href="campaign-edit-draft.html" title="編集を続ける" aria-label="編集を続ける" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg></a><button type="button" class="ibtn ibtn-white" title="キャンペーンを削除" aria-label="キャンペーンを削除" data-open="m-delete" data-name="お客様アンケート" data-code="C004"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><path d="M10 11v6"/><path d="M14 11v6"/></svg></button></div>
+                        </td>
+                      </tr>
+                      <tr data-status="Ended" data-type="asp" data-start="2026-09-01" data-end="2026-09-30">
+                        <td class="t-name"><a href="campaign-detail.html" style="color:inherit"><b>秋コレクション発売</b></a><small class="cf-meta">C005 · ASP</small></td>
+                        <td style="min-width:96px">2026/09/01 – 09/30</td>
+                        <td class="nowrap">500 pt</td>
+                        <td>6</td>
+                        <td>2,310</td>
+                        <td>1,420</td>
+                        <td class="num-green">305</td>
+                        <td class="num-blue">1.6%</td>
+                        <td>13.2%</td>
+                        <td><span class="badge b-grey">終了</span></td>
+                        <td>
+                          <div class="actions"><a class="ibtn ibtn-white" href="campaign-detail.html" title="表示" aria-label="表示" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></a><a class="ibtn ibtn-white" href="campaign-edit.html" title="編集" aria-label="編集" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg></a></div>
+                        </td>
+                      </tr>
+                      <tr data-empty-row data-empty hidden>
+                        <td colspan="11" class="empty">検索条件に一致するキャンペーンはありません。</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div class="card-list-foot">
+                  <nav class="pagination" aria-label="ページ送り"><button type="button" class="pg" aria-label="前へ" disabled><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button><button type="button" class="pg on">1</button><button type="button" class="pg">2</button><button type="button" class="pg">3</button><button type="button" class="pg">4</button><button type="button" class="pg">5</button><button type="button" class="pg" aria-label="次へ"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></nav>
+                </div>
+              </section>
+            </main>
+          </div>
+        </div>
+        <div class="modal" id="m-media-edit" role="dialog" aria-modal="true" aria-labelledby="m-media-edit-t" hidden>
+          <div class="m-box" style="max-width:760px">
+            <header class="m-head">
+              <div>
+                <h3 id="m-media-edit-t">媒体の編集</h3>
+                <p class="m-sub"><b data-fill="name">冬の特別キャンペーン</b>(<span data-fill="code">C001</span>)の媒体と計測URL</p>
+              </div>
+              <button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+            </header>
+            <div class="m-body stack">
+              <div class="mrow mrow-h"><span>媒体名<span class="req">*</span></span><span>計測URL（媒体名を入力すると自動で発行）</span><span></span></div>
+              <div class="mrows" id="mrows"></div>
+              <button type="button" class="btn btn-white btn-sm" id="mrow-add" style="align-self:flex-start"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg><span>媒体を追加</span></button>
+              <p class="hint" style="margin:0">媒体側でのアカウント登録や応募は不要です。発行したURLをコピーして、各媒体にお送りください。発行済みのURLは変更できません。クリック実績のある媒体は削除できません。</p>
+            </div>
+            <footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><button type="button" class="btn btn-primary" data-close data-toast="t-media-saved"><span>保存</span></button></footer>
+          </div>
+        </div>
+        <div class="modal" id="m-media-view" role="dialog" aria-modal="true" aria-labelledby="m-media-view-t" hidden>
+          <div class="m-box" style="max-width:840px">
+            <header class="m-head">
+              <div>
+                <h3 id="m-media-view-t">媒体の詳細</h3>
+                <p class="m-sub"><b data-fill="name">冬の特別キャンペーン</b>(<span data-fill="code">C001</span>)の媒体別計測URLと実績</p>
+              </div>
+              <button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+            </header>
+            <div class="m-body">
+              <div class="table-wrap">
+                <table class="tbl mv-tbl">
+                  <thead>
+                    <tr>
+                      <th>媒体名</th>
+                      <th>計測URL</th>
+                      <th class="num">クリック</th>
+                      <th class="num">参加者数</th>
+                      <th class="num">承認CV</th>
+                      <th></th>
+                    </tr>
+                  </thead>
+                  <tbody id="mv-body"></tbody>
+                </table>
+              </div>
+            </div>
+            <footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>閉じる</span></button><button type="button" class="btn btn-primary" id="mv-edit" data-open="m-media-edit"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg><span>編集・追加</span></button></footer>
+          </div>
+        </div>
+        <div class="toast t-green" id="t-media-saved" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+          <div><b>媒体を保存しました</b>
+            <p>追加した媒体の計測URLを発行しました。コピーして各媒体にお送りください。</p>
+          </div>
+        </div>
+        <div class="toast t-green" id="t-url-copied" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+          <div><b>URLをコピーしました</b>
+            <p data-copied></p>
+          </div>
+        </div>
+        <script>(function(){
 var D={C001:[['Beauty Lab','7K3QX2PA',420,310,62],['Mama Note','Q8M2LT4C',380,260,48],['Style Diary','N5V7RB2K',150,95,22],['Instagram @aya_beauty','H3TZ9W6D',120,80,18],['LINEオープンチャット','R2PK8F5M',70,45,10]],
 C002:[['Point Life','B6WQ3N8T',260,180,40],['お得情報まとめ','X4JD7K2R',170,120,31],['Mama Note','L9C5PZ3H',100,60,25]],
 C003:[['Beauty Lab','T7N2QK5W',0,0,0],['Mama Note','F3XH8R6P',0,0,0],['Style Diary','K8LM4C2V',0,0,0],['Point Life','W5RB9T3J',0,0,0],['お得情報まとめ','P2ZN6Y8D',0,0,0],['Instagram @aya_beauty','D9QF3M7K',0,0,0],['YouTube ひなchannel','J4TW8B2N',0,0,0],['X @deal_hunter','M6KC2R9X',0,0,0]]};
@@ -89,21 +268,82 @@ document.addEventListener('click',function(e){
  var d=e.target.closest('.mrow-del');if(d&&!d.disabled){var w2=document.getElementById('mrows');d.closest('.mrow').remove();if(!w2.children.length)w2.insertAdjacentHTML('beforeend',row('','',0));}
 });
 })();</script>
-<style>.content .tbl>thead>tr>th,.content .tbl>tbody>tr>td{padding-left:8px;padding-right:8px}.media-n{display:inline-block;min-width:14px}.media-acts{display:inline-flex;gap:4px;margin-left:6px;vertical-align:middle}.media-act{padding:0;width:26px;height:26px;justify-content:center}.media-act svg.i{width:13px;height:13px}
+        <style>.content .tbl>thead>tr>th,.content .tbl>tbody>tr>td{padding-left:8px;padding-right:8px}.media-n{display:inline-block;min-width:14px}.media-acts{display:inline-flex;gap:4px;margin-left:6px;vertical-align:middle}.media-act{padding:0;width:26px;height:26px;justify-content:center}.media-act svg.i{width:13px;height:13px}
 .mrows{display:flex;flex-direction:column;gap:8px}.mrow{display:grid;grid-template-columns:200px 1fr 34px;gap:8px;align-items:center}.mrow-h{font-size:12px;font-weight:600;color:#6b7280}.mrow-h .req{color:#e11d48;margin-left:2px}
 .urlbox{display:flex;align-items:center;gap:8px;min-height:40px;padding:4px 6px 4px 12px;border-radius:8px;background:#f3f4f8;min-width:0}.urlbox code{flex:1;font-size:12.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.urlbox.empty code{color:#9ca3af;font-family:inherit;font-size:13px}
 .cp{white-space:nowrap}.cp svg.i{width:13px;height:13px}.mrow-del{padding:0;width:34px;height:34px;justify-content:center}.mrow-del[disabled]{opacity:.35;cursor:not-allowed}
 .mv-tbl code.mv-url{font-size:12px;white-space:nowrap}.mv-tbl td{vertical-align:middle}</style>
-<div class="modal sm" id="m-delete" role="dialog" aria-modal="true" aria-labelledby="m-delete-t" hidden><div class="m-box"><header class="m-head"><div class="m-ico m-ico-red"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><path d="M10 11v6"/><path d="M14 11v6"/></svg></div><div><h3 id="m-delete-t">キャンペーンを削除</h3></div><button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></header><div class="m-body"><p>キャンペーン <b data-fill="name">「お客様アンケート」</b>(<span data-fill="code">C004</span>)を削除しますか？</p>
-<p class="muted">削除できるのは参加者のいないキャンペーンのみです。参加者がいるキャンペーンは終了のみ可能で、参加・CV・ポイントの履歴は保持されます。</p></div><footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><button type="button" class="btn btn-danger" data-close data-toast="t-deleted" data-del><span>キャンペーンを削除</span></button></footer></div></div><div class="toast t-green" id="t-created-onestop" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><div><b>キャンペーンを作成しました</b><p>「冬の特別キャンペーン」(C006)をワンストップで作成しました。次に、一覧の「媒体数」列の編集ボタンから媒体を追加して計測URLを発行してください。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-green" id="t-created-asp" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><div><b>キャンペーンを作成しました</b><p>「冬の特別キャンペーン」(C006)を ASP · Sample ASP A で作成しました。次に、一覧の「媒体数」列の編集ボタンから媒体を追加して計測URLを発行してください。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-blue" id="t-draft" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg><div><b>下書きを保存しました</b><p>「お客様アンケート」(C004)をステップ 2 / 4 の下書きとして保存しました。一覧から開いて続きを入力できます。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-green" id="t-saved" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><div><b>変更を保存しました</b><p>「冬の特別キャンペーン」を更新しました。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-green" id="t-deleted" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><path d="M10 11v6"/><path d="M14 11v6"/></svg><div><b>キャンペーンを削除しました</b><p>「お客様アンケート」(C004)を削除しました。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><script>
+        <div class="modal sm" id="m-delete" role="dialog" aria-modal="true" aria-labelledby="m-delete-t" hidden>
+          <div class="m-box">
+            <header class="m-head">
+              <div class="m-ico m-ico-red"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><path d="M10 11v6"/><path d="M14 11v6"/></svg></div>
+              <div>
+                <h3 id="m-delete-t">キャンペーンを削除</h3>
+              </div>
+              <button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+            </header>
+            <div class="m-body">
+              <p>キャンペーン <b data-fill="name">「お客様アンケート」</b>(<span data-fill="code">C004</span>)を削除しますか？</p>
+              <p class="muted">削除できるのは参加者のいないキャンペーンのみです。参加者がいるキャンペーンは終了のみ可能で、参加・CV・ポイントの履歴は保持されます。</p>
+            </div>
+            <footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><button type="button" class="btn btn-danger" data-close data-toast="t-deleted" data-del><span>キャンペーンを削除</span></button></footer>
+          </div>
+        </div>
+        <div class="toast t-green" id="t-created-onestop" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+          <div><b>キャンペーンを作成しました</b>
+            <p>「冬の特別キャンペーン」(C006)をワンストップで作成しました。次に、一覧の「媒体数」列の編集ボタンから媒体を追加して計測URLを発行してください。</p>
+          </div>
+          <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+        </div>
+        <div class="toast t-green" id="t-created-asp" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+          <div><b>キャンペーンを作成しました</b>
+            <p>「冬の特別キャンペーン」(C006)を ASP · Sample ASP A で作成しました。次に、一覧の「媒体数」列の編集ボタンから媒体を追加して計測URLを発行してください。</p>
+          </div>
+          <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+        </div>
+        <div class="toast t-blue" id="t-draft" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>
+          <div><b>下書きを保存しました</b>
+            <p>「お客様アンケート」(C004)をステップ 2 / 4 の下書きとして保存しました。一覧から開いて続きを入力できます。</p>
+          </div>
+          <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+        </div>
+        <div class="toast t-green" id="t-saved" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+          <div><b>変更を保存しました</b>
+            <p>「冬の特別キャンペーン」を更新しました。</p>
+          </div>
+          <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+        </div>
+        <div class="toast t-green" id="t-deleted" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><path d="M10 11v6"/><path d="M14 11v6"/></svg>
+          <div><b>キャンペーンを削除しました</b>
+            <p>「お客様アンケート」(C004)を削除しました。</p>
+          </div>
+          <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+        </div>
+        <script>
 document.addEventListener('modal:open', function (e) {
   var t = e.detail.trigger; if (!t || e.target.id !== 'm-delete') return;
   e.target.querySelector('[data-fill=name]').textContent = '「' + t.dataset.name + '」';
   e.target.querySelector('[data-fill=code]').textContent = t.dataset.code;
   e.target.querySelector('[data-del]').onclick = function () { var r = t.closest('tr'); if (r) r.remove(); };
 });
-</script><div class="modal sm" id="m-logout" role="dialog" aria-modal="true" aria-labelledby="m-logout-t" hidden><div class="m-box"><header class="m-head"><div class="m-ico m-ico-blue"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></div><div><h3 id="m-logout-t">ログアウト</h3></div><button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></header><div class="m-body"><p>ログアウトしますか？</p></div><footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><a class="btn btn-primary" href="login.html" ><span>ログアウト</span></a></footer></div></div><script src="../shared/js/app.js"></script>
-<script>
+        </script>
+        <div class="modal sm" id="m-logout" role="dialog" aria-modal="true" aria-labelledby="m-logout-t" hidden>
+          <div class="m-box">
+            <header class="m-head">
+              <div class="m-ico m-ico-blue"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></div>
+              <div>
+                <h3 id="m-logout-t">ログアウト</h3>
+              </div>
+              <button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+            </header>
+            <div class="m-body">
+              <p>ログアウトしますか？</p>
+            </div>
+            <footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><a class="btn btn-primary" href="login.html" ><span>ログアウト</span></a></footer>
+          </div>
+        </div>
+        <script src="../shared/js/app.js"></script>
+        <script>
 /* 運営モード:運営管理画面からビジネス画面を開いたときに表示(モック) */
 (function(){var p=new URLSearchParams(location.search),k='cvb_ops';try{if(p.get('ops')==='1')sessionStorage.setItem(k,p.get('biz')||'ADV-001');if(p.get('ops')==='0')sessionStorage.removeItem(k);var on=sessionStorage.getItem(k);}catch(e){var on=p.get('ops')==='1'?'ADV-001':null;}
 if(!on)return;var names={'ADV-001':'ビジネス1','ADV-002':'Brand B','ADV-003':'Brand C'};
@@ -111,8 +351,8 @@ var d=document.createElement('div');d.className='opsbar';d.setAttribute('role','
 d.innerHTML='<span class="ops-tag">運営モード</span><span>CVBoost運用者として「'+(names[on]||on)+'」の画面を表示しています。変更は運営の操作として変更履歴に記録されます。</span><a href="../cvboost-admin/campaigns.html" id="ops-exit">運営画面に戻る</a>';
 document.body.insertBefore(d,document.body.firstChild);document.body.classList.add('ops-mode');
 document.getElementById('ops-exit').addEventListener('click',function(){try{sessionStorage.removeItem(k)}catch(e){}});})();
-</script>
-<script>(function(){
+        </script>
+        <script>(function(){
 var wrap=document.querySelector('[data-cf-table]');if(!wrap)return;
 var tb=wrap.querySelector('tbody'),rows=[].slice.call(tb.querySelectorAll('tr[data-status]')),empty=tb.querySelector('[data-empty-row]');
 var orig=rows.slice(),q=function(k){return wrap.querySelector('[data-cf='+k+']')};
@@ -133,11 +373,11 @@ wrap.querySelectorAll('.th-sort').forEach(function(b){b.addEventListener('click'
   list=rows.slice().sort(function(x,y){var a=val(x,col,b.dataset.kind),c=val(y,col,b.dataset.kind);if(a===null&&c===null)return 0;if(a===null)return 1;if(c===null)return -1;return (a<c?-1:a>c?1:0)*cur.dir;});}
  list.forEach(function(r){tb.insertBefore(r,empty)});rows=list;});});
 })();</script>
-<style>.toolbar{gap:10px}.toolbar .search{width:260px}.toolbar .select{min-width:0;width:auto}.cf-period{display:flex;align-items:center;gap:6px}.cf-lbl{display:inline-flex;align-items:center;gap:5px;font-size:13px;color:#6b7280;margin-right:2px;white-space:nowrap}.cf-lbl svg.i{width:15px;height:15px}.cf-period .input{width:150px}.cf-sep{color:#9ca3af}.cf-count{font-size:13px;color:#6b7280;white-space:nowrap}
+        <style>.toolbar{gap:10px}.toolbar .search{width:260px}.toolbar .select{min-width:0;width:auto}.cf-period{display:flex;align-items:center;gap:6px}.cf-lbl{display:inline-flex;align-items:center;gap:5px;font-size:13px;color:#6b7280;margin-right:2px;white-space:nowrap}.cf-lbl svg.i{width:15px;height:15px}.cf-period .input{width:150px}.cf-sep{color:#9ca3af}.cf-count{font-size:13px;color:#6b7280;white-space:nowrap}
 .cf-hint{margin:-10px 30px 12px;font-size:12px;color:#9ca3af}
 .th-sort{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:2px;font:inherit;color:inherit;white-space:nowrap}.th-sort:focus-visible{outline:2px solid #2563eb;outline-offset:2px;border-radius:3px}
 .sort-ico svg.i{width:11px;height:11px;opacity:.35}th[aria-sort=ascending] .sort-ico svg.i,th[aria-sort=descending] .sort-ico svg.i{opacity:1;color:#2563eb}
 th[aria-sort=ascending] .sort-ico svg.i path:first-child,th[aria-sort=descending] .sort-ico svg.i path:last-child{opacity:.2}
 .t-name small{white-space:normal;line-height:1.5}</style>
-</body>
-</html>
+      </body>
+    </html>

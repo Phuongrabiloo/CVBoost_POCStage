@@ -1,78 +1,392 @@
 <!DOCTYPE html>
 <html lang="ja">
-<head>
-<script src="../auth.js"></script>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>プロフィール · CV Boost メディア</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/css/app.css">
-<link rel="stylesheet" href="assets/css/theme.css">
-</head>
-<body>
-<div class="mshell">
-<header class="mhead">
-  <a class="mlogo" href="dashboard.html">CV Boost.</a>
-  <div class="rel"><button type="button" class="acct" data-menu="m-acct"><span class="avatar">S</span><span>Sakura Beauty Blog</span><span class="badge">メディア</span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
-    <div class="menu" id="m-acct" hidden><p class="mhd">sakura@beautyblog.jp でログイン中</p><a href="profile.html"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M20 21a8 8 0 0 0-16 0"/></svg>プロフィール</a><a href="my-campaigns.html"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/><path d="m9 13 2 2 4-4"/></svg>マイキャンペーン</a><hr><button type="button" data-open="m-logout"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg>ログアウト</button></div></div>
-  <a class="newchip" href="campaigns.html"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/><path d="M5 3v4"/><path d="M19 17v4"/><path d="M3 5h4"/><path d="M17 19h4"/></svg><span>新着キャンペーン 3件</span></a>
-  <span class="spacer"></span>
-  <div class="rel"><button type="button" class="prof-pill" data-menu="m-prof"><span class="ring" style="--p:60"><b>60%</b></span><span>プロフィールを完成させましょう</span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
-    <div class="menu" id="m-prof" hidden style="min-width:280px"><p class="mhd">100%まであと</p><a href="profile.html#channels"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>チャネル</a><a href="profile.html#audience"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>広告ルール</a><hr><a href="profile.html"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>プロフィールを開く</a></div></div>
-  <div class="rel"><button type="button" class="me-btn" data-menu="m-me" aria-label="アカウントメニュー">SB</button>
-    <div class="menu" id="m-me" hidden><a href="profile.html"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M20 21a8 8 0 0 0-16 0"/></svg>プロフィール</a><button type="button" data-open="m-logout"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg>ログアウト</button></div></div>
-</header>
-<div class="mbody">
-<aside class="mside"><nav><ul>
-<li><a class="mnav" href="dashboard.html" title="ダッシュボード"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg><span>ダッシュボード</span></a></li>
-<li><a class="mnav" href="campaigns.html" title="キャンペーン"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg><span>キャンペーン</span><svg class="i chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a></li>
-<li><a class="mnav" href="my-campaigns.html" title="マイキャンペーン"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/><path d="m9 13 2 2 4-4"/></svg><span>マイキャンペーン</span><svg class="i chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a></li>
-<li><a class="mnav on" href="profile.html" aria-current="page" title="プロフィール"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M20 21a8 8 0 0 0-16 0"/></svg><span>プロフィール</span></a></li>
-</ul></nav>
-<div class="newbox"><h4><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/><path d="M5 3v4"/><path d="M19 17v4"/><path d="M3 5h4"/><path d="M17 19h4"/></svg>新着キャンペーン</h4><a href="campaign-pet-food.html">ペットフードサンプル<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m12 16 4-4-4-4"/><path d="M8 12h8"/></svg></a><a href="campaign-granola.html">朝のグラノーラお試し<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m12 16 4-4-4-4"/><path d="M8 12h8"/></svg></a><a href="campaign-hair-oil.html">ヘアオイル新発売<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m12 16 4-4-4-4"/><path d="M8 12h8"/></svg></a></div>
-<button type="button" class="mlogout" data-open="m-logout"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg><span>ログアウト</span></button>
-</aside>
-<main class="mmain grey"><div class="ph"><h1>プロフィール</h1><button type="button" class="btn btn-primary" data-toast="t-saved"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15.2 3a2 2 0 0 1 1.4.6l3.8 3.8a2 2 0 0 1 .6 1.4V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path d="M17 21v-7a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v7"/><path d="M7 3v4a1 1 0 0 0 1 1h7"/></svg><span>変更を保存</span></button></div>
-<div class="pf-grid"><div class="stack">
-<section class="pcard"><h2>基本情報 <span class="tag-req">必須</span></h2><p class="sub">あなたについての情報です。広告主が応募を審査するときに表示されます。</p>
-<div class="row" style="gap:16px;margin-bottom:22px"><span class="avatar av-violet lg">S</span><div><button type="button" class="btn btn-white btn-sm" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></svg><span>写真を変更</span></button><p class="hint mt-8">JPGまたはPNG、2MBまで。</p></div></div>
-<div class="grid-2"><div class="field "><div class="label-row"><label>表示名<span class="req">*</span></label></div><div class="input"><input type="text" value="Sakura Beauty Blog" placeholder="" ></div></div><div class="field "><div class="label-row"><label>メディア種別<span class="req">*</span></label></div><label class="select block"><select><option selected>インフルエンサー</option><option>ブログ</option><option>ウェブサイト</option></select><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label><p class="hint">インフルエンサー / ブログ / ウェブサイト</p></div>
-<div class="field "><div class="label-row"><label>運営形態<span class="req">*</span></label></div><label class="select block"><select><option selected>個人</option><option>法人</option></select><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label></div><div class="field "><div class="label-row"><label>会社名</label></div><div class="input"><input type="text" value="" placeholder="個人の場合は任意" ></div></div>
-<div class="field "><div class="label-row"><label>ログインメール</label></div><div class="input ro has-ico"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/><path d="M12 15v2"/></svg></span><input value="sakura@beautyblog.jp" disabled></div><p class="hint">変更は CV Boost にお問い合わせください。</p></div><div class="field "><div class="label-row"><label>電話番号</label></div><div class="input has-ico"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></span><input type="text" value="090-1234-5678" placeholder="" ></div><p class="hint">CV Boost のみ閲覧できます。</p></div></div></section>
-<section class="pcard" id="channels"><div class="row-between"><div><h2>チャネル <span class="tag-req">必須</span></h2><p class="muted small" style="margin-top:2px">紹介リンクを共有する場所です。広告主はリーチや内容を確認するために開きます。</p></div><button type="button" class="btn btn-white" data-open="m-channel"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg><span>チャネルを追加</span></button></div>
-<div class="mt-16"><div class="chanrow"><span class="cico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg></span><div><b>Instagram</b> <span class='badge b-grey badge-sm'>メイン</span><a href="#" onclick="return false" style="display:block">instagram.com/sakura_beauty</a></div>
-<div><small>フォロワー</small><b>48,200</b></div><div><small>平均エンゲージメント</small><b>3.8%</b></div><div class="row"><button type="button" class="ibtn ibtn-ghost" title="チャネルを編集" aria-label="チャネルを編集" data-open="m-channel"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg></button><button type="button" class="ibtn ibtn-ghost" title="チャネルを削除" aria-label="チャネルを削除" data-toast="t-removed"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><path d="M10 11v6"/><path d="M14 11v6"/></svg></button></div></div><div class="chanrow"><span class="cico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span><div><b>TikTok</b><a href="#" onclick="return false" style="display:block">tiktok.com/@sakura_beauty</a></div>
-<div><small>フォロワー</small><b>21,500</b></div><div><small>平均再生数</small><b>12,000</b></div><div class="row"><button type="button" class="ibtn ibtn-ghost" title="チャネルを編集" aria-label="チャネルを編集" data-open="m-channel"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg></button><button type="button" class="ibtn ibtn-ghost" title="チャネルを削除" aria-label="チャネルを削除" data-toast="t-removed"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><path d="M10 11v6"/><path d="M14 11v6"/></svg></button></div></div><div class="chanrow"><span class="cico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></span><div><b>ブログ</b><a href="#" onclick="return false" style="display:block">sakura-beauty.jp</a></div>
-<div><small>月間PV</small><b>120,000</b></div><div><small>主なテーマ</small><b>スキンケアレビュー</b></div><div class="row"><button type="button" class="ibtn ibtn-ghost" title="チャネルを編集" aria-label="チャネルを編集" data-open="m-channel"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg></button><button type="button" class="ibtn ibtn-ghost" title="チャネルを削除" aria-label="チャネルを削除" data-toast="t-removed"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><path d="M10 11v6"/><path d="M14 11v6"/></svg></button></div></div></div>
-<p class="hint">数値は自己申告です。最新の状態に保ってください。広告主は承認前に実際のチャネルと照合することがあります。</p></section>
-<section class="pcard" id="audience"><h2>オーディエンスとコンテンツ <span class="tag-req">必須</span></h2><p class="sub">フォロワーが商品に合うかを広告主が判断するのに役立ちます。</p><div class="stack">
-<div class="field "><div class="label-row"><label>カテゴリ<span class="req">*</span></label></div><div class="pick"><label><input type="checkbox" name="cat" checked><span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>美容</span></label><label><input type="checkbox" name="cat" checked><span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>スキンケア</span></label><label><input type="checkbox" name="cat" checked><span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>健康</span></label><label><input type="checkbox" name="cat"><span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>食品</span></label><label><input type="checkbox" name="cat"><span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>ファッション</span></label><label><input type="checkbox" name="cat"><span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>ライフスタイル</span></label><label><input type="checkbox" name="cat"><span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>子育て</span></label><label><input type="checkbox" name="cat"><span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>旅行</span></label><label><input type="checkbox" name="cat"><span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>テクノロジー</span></label></div><p class="hint">5つまで選択できます。</p></div>
-<div class="grid-3"><div class="field "><div class="label-row"><label>主なオーディエンス<span class="req">*</span></label></div><label class="select block"><select><option selected>女性 · 80%</option><option>男性 · 60%</option><option>混合</option></select><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label></div><div class="field "><div class="label-row"><label>主な年齢層<span class="req">*</span></label></div><label class="select block"><select><option>18–24</option><option selected>25–34</option><option>35–44</option><option>45+</option></select><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label></div><div class="field "><div class="label-row"><label>主な地域</label></div><label class="select block"><select><option selected>日本 · 関東</option><option>日本 · 関西</option><option>日本 · その他</option></select><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label></div></div>
-<div class="field "><div class="label-row"><label>紹介方法<span class="req">*</span></label></div><div class="pick"><label><input type="checkbox" name="how" checked><span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>フィード投稿</span></label><label><input type="checkbox" name="how" checked><span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>ストーリーズ / リール</span></label><label><input type="checkbox" name="how"><span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>ライブ配信</span></label><label><input type="checkbox" name="how" checked><span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>ブログ記事</span></label><label><input type="checkbox" name="how"><span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>LINE配信</span></label><label><input type="checkbox" name="how"><span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>メールマガジン</span></label></div></div>
-<div class="field"><div class="label-row"><label>自己紹介<span class="req">*</span></label><span class="counter" id="cnt-intro">182 / 500</span></div><div class="input ta"><textarea rows="4" placeholder="" maxlength="500" data-count="cnt-intro">東京在住のスキンケアブロガー兼Instagramクリエイターです。商品を2〜4週間試してから、正直なビフォーアフターレビューを投稿しています。フォロワーの多くは敏感肌ケアに関心のある25〜34歳の働く女性です。</textarea></div></div></div></section>
-<section class="pcard"><h2>実績 <span class="tag-rec">推奨</span></h2><p class="sub">サンプル投稿や過去のPR案件へのリンク。3件まで。</p><div class="stack" data-samples>
-<div class="field "><div class="label-row"><label>サンプル 1</label></div><div class="input has-ico"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></span><input type="text" value="instagram.com/p/Cx82Ka — 敏感肌向け美容液レビュー(PR)" placeholder="" ></div></div><div class="field "><div class="label-row"><label>サンプル 2</label></div><div class="input has-ico"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></span><input type="text" value="sakura-beauty.jp/review/uv-cream-2026 — UVクリーム比較" placeholder="" ></div></div></div>
-<button type="button" class="btn btn-link mt-16" data-add-sample><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg><span>サンプルリンクを追加</span></button></section></div>
-<div class="stack">
-<section class="pcard"><h2>プロフィール完成度</h2><p style="margin:10px 0 10px"><b class="num-blue" style="font-size:28px">90%</b> <span class="muted small">完了</span></p><div class="prog" style="background:#eef0f4;height:6px"><i style="width:90%"></i></div>
-<ul class="checks"><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>基本情報</li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>チャネル1件以上</li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>オーディエンスとカテゴリ</li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>自己紹介(50文字以上)</li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>広告ルールに同意済み</li><li class="no"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>実績 · サンプルあと1件(任意)</li></ul>
-<div class="okbox"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>必須項目はすべて完了しています。キャンペーンに応募できます。</div></section>
-<section class="pcard"><h2>広告主に表示される内容</h2><p class="sub" style="margin-bottom:14px">応募時に表示されます。</p><div class="preview-card"><div class="person"><span class="avatar av-violet ">S</span><div><b>Sakura Beauty Blog</b><small><span class="badge b-violet badge-sm">インフルエンサー</span> <span class="badge b-grey badge-sm">個人</span></small></div></div>
-<div class="pstats"><div><b>69.7K</b><small>フォロワー</small></div><div><b>3</b><small>チャネル</small></div><div><b>4</b><small>承認数</small></div></div>
-<p class="small muted">美容 · スキンケア · 健康 | 女性 80% · 25〜34歳 · 関東</p><p class="small mt-8">東京在住のスキンケアブロガー兼Instagramクリエイターです。商品を2〜4週間試してから投稿…</p></div>
-<p class="side-note" style="padding:0"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/><path d="M12 15v2"/></svg>広告主には非表示:ログインメール、電話番号、パスワード。</p><button type="button" class="btn btn-white" data-open="m-preview" style="width:100%;margin-top:12px"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg><span>プロフィール全体をプレビュー</span></button></section>
-<form class="pcard" data-pw-form onsubmit="event.preventDefault();window.CVB.toast('t-pw')"><h2>パスワード変更</h2><p class="sub">英字と数字を含む8文字以上にしてください。</p><div class="stack">
-<div class="field "><div class="label-row"><label>現在のパスワード</label></div><div class="input has-ico"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/><path d="M12 15v2"/></svg></span><input type="password" value="oldpass1" placeholder="" ><span class="inp-suf"><button type="button" class="pw-eye" aria-label="パスワードを表示"><span class="i-show"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></span><span class="i-hide" style="display:none"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/><path d="m2 2 20 20"/></svg></span></button></span></div></div><div class="field "><div class="label-row"><label>新しいパスワード</label></div><div class="input has-ico"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/><path d="M12 15v2"/></svg></span><input type="password" value="" placeholder="" data-pw><span class="inp-suf"><button type="button" class="pw-eye" aria-label="パスワードを表示"><span class="i-show"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></span><span class="i-hide" style="display:none"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/><path d="m2 2 20 20"/></svg></span></button></span></div></div><div class="field "><div class="label-row"><label>新しいパスワード(確認)</label></div><div class="input has-ico"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/><path d="M12 15v2"/></svg></span><input type="password" value="" placeholder="" data-pw2><span class="inp-suf"><button type="button" class="pw-eye" aria-label="パスワードを表示"><span class="i-show"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></span><span class="i-hide" style="display:none"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/><path d="m2 2 20 20"/></svg></span></button></span></div></div>
-<ul class="pw-rules"><li data-rule="len"><svg class="i i-c" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><svg class="i i-o" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>8文字以上</li><li data-rule="mix"><svg class="i i-c" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><svg class="i i-o" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>英字と数字</li><li data-rule="match"><svg class="i i-c" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><svg class="i i-o" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>パスワードが一致</li></ul></div>
-<div class="row mt-16" style="justify-content:flex-end"><button type="submit" class="btn btn-primary">パスワードを更新</button></div></form></div></div></main>
-</div></div>
-<div class="modal sm" id="m-logout" role="dialog" aria-modal="true" aria-labelledby="m-logout-t" hidden><div class="m-box"><header class="m-head"><div class="m-ico m-ico-red"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></div><div><h3 id="m-logout-t">ログアウトしますか?</h3></div><button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></header><div class="m-body"><p>再度ログインするにはメールアドレスとパスワードが必要です。</p></div><footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><a class="btn btn-danger" href="login.html" ><span>ログアウト</span></a></footer></div></div>
-<div class="toast t-blue" id="t-copied" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="14" height="14" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><div><b>リンクをコピーしました</b><p>紹介リンクをクリップボードにコピーしました。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div>
-<div class="modal " id="m-channel" role="dialog" aria-modal="true" aria-labelledby="m-channel-t" hidden><div class="m-box"><header class="m-head"><div class="m-ico m-ico-blue"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></div><div><h3 id="m-channel-t">チャネル</h3></div><button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></header><div class="m-body"><div class="field "><div class="label-row"><label>プラットフォーム<span class="req">*</span></label></div><label class="select block"><select><option selected>Instagram</option><option>TikTok</option><option>YouTube</option><option>X</option><option>ブログ</option><option>ウェブサイト</option></select><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label></div><div class="field "><div class="label-row"><label>URL<span class="req">*</span></label></div><div class="input has-ico"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></span><input type="text" value="instagram.com/sakura_beauty" placeholder="" ></div></div>
-<div class="grid-2"><div class="field "><div class="label-row"><label>フォロワー / 月間PV<span class="req">*</span></label></div><div class="input"><input type="text" value="48,200" placeholder="" ></div></div><div class="field "><div class="label-row"><label>平均エンゲージメント / 再生数</label></div><div class="input"><input type="text" value="3.8%" placeholder="" ></div></div></div><label class="check"><input type="checkbox" checked>メインチャネル</label></div><footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><button type="button" class="btn btn-primary" data-close data-toast="t-chan"><span>チャネルを保存</span></button></footer></div></div><div class="modal lg" id="m-preview" role="dialog" aria-modal="true" aria-labelledby="m-preview-t" hidden><div class="m-box"><header class="m-head"><div><h3 id="m-preview-t">広告主から見たあなたのプロフィール</h3></div><button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></header><div class="m-body"><div class="person"><span class="avatar av-violet lg">S</span><div><b style="font-size:18px">Sakura Beauty Blog</b><small>インフルエンサー · 個人</small></div></div>
-<dl class="kv"><dt>チャネル</dt><dd>instagram.com/sakura_beauty(48,200 · メイン)<br>tiktok.com/@sakura_beauty(21,500)<br>sakura-beauty.jp(月間 120,000 PV)</dd><dt>カテゴリ</dt><dd>美容 · スキンケア · 健康</dd>
-<dt>オーディエンス</dt><dd>女性 80% · 25〜34歳 · 関東</dd><dt>紹介方法</dt><dd>フィード投稿 · ストーリーズ/リール · ブログ記事</dd><dt>自己紹介</dt><dd style="font-weight:400">東京在住のスキンケアブロガー兼Instagramクリエイターです。商品を2〜4週間試してから、正直なビフォーアフターレビューを投稿しています。</dd>
-<dt>実績</dt><dd style="font-weight:400">敏感肌向け美容液レビュー(PR) · UVクリーム比較</dd></dl></div><footer class="m-foot"><button type="button" class="btn btn-primary" data-close><span>閉じる</span></button></footer></div></div><div class="toast t-green" id="t-saved" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><div><b>プロフィールを保存しました</b><p>次回の応募から、広告主に更新後のプロフィールが表示されます。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-green" id="t-pw" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><div><b>パスワードを更新しました</b><p>次回ログイン時から新しいパスワードを使用してください。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-green" id="t-chan" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><div><b>チャネルを保存しました</b><p>チャネル情報を更新しました。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-blue" id="t-removed" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><path d="M10 11v6"/><path d="M14 11v6"/></svg><div><b>チャネルを削除しました</b><p>デモのため、実際には削除されていません。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div>
-<script src="assets/js/media.js"></script>
-<script src="../shared/js/app.js"></script></body>
+  <head>
+    <script src="../auth.js"></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>プロフィール · CV Boost メディア</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../shared/css/app.css">
+    <link rel="stylesheet" href="assets/css/theme.css">
+  </head>
+  <body>
+    <div class="mshell">
+      <header class="mhead">
+        <a class="mlogo" href="dashboard.html">CV Boost.</a>
+        <div class="rel"><button type="button" class="acct" data-menu="m-acct"><span class="avatar">S</span><span>Sakura Beauty Blog</span><span class="badge">メディア</span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <div class="menu" id="m-acct" hidden>
+            <p class="mhd">sakura@beautyblog.jp でログイン中</p>
+            <a href="profile.html"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M20 21a8 8 0 0 0-16 0"/></svg>プロフィール</a><a href="my-campaigns.html"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/><path d="m9 13 2 2 4-4"/></svg>マイキャンペーン</a>
+            <hr>
+            <button type="button" data-open="m-logout"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg>ログアウト</button>
+          </div>
+        </div>
+        <a class="newchip" href="campaigns.html"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/><path d="M5 3v4"/><path d="M19 17v4"/><path d="M3 5h4"/><path d="M17 19h4"/></svg><span>新着キャンペーン 3件</span></a>
+        <span class="spacer"></span>
+        <div class="rel"><button type="button" class="prof-pill" data-menu="m-prof"><span class="ring" style="--p:60"><b>60%</b></span><span>プロフィールを完成させましょう</span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+          <div class="menu" id="m-prof" hidden style="min-width:280px">
+            <p class="mhd">100%まであと</p>
+            <a href="profile.html#channels"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>チャネル</a><a href="profile.html#audience"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>広告ルール</a>
+            <hr>
+            <a href="profile.html"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>プロフィールを開く</a>
+          </div>
+        </div>
+        <div class="rel"><button type="button" class="me-btn" data-menu="m-me" aria-label="アカウントメニュー">SB</button>
+          <div class="menu" id="m-me" hidden><a href="profile.html"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M20 21a8 8 0 0 0-16 0"/></svg>プロフィール</a><button type="button" data-open="m-logout"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg>ログアウト</button></div>
+        </div>
+      </header>
+      <div class="mbody">
+        <aside class="mside">
+          <nav>
+            <ul>
+              <li><a class="mnav" href="dashboard.html" title="ダッシュボード"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg><span>ダッシュボード</span></a></li>
+              <li><a class="mnav" href="campaigns.html" title="キャンペーン"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg><span>キャンペーン</span><svg class="i chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a></li>
+              <li><a class="mnav" href="my-campaigns.html" title="マイキャンペーン"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/><path d="m9 13 2 2 4-4"/></svg><span>マイキャンペーン</span><svg class="i chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a></li>
+              <li><a class="mnav on" href="profile.html" aria-current="page" title="プロフィール"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M20 21a8 8 0 0 0-16 0"/></svg><span>プロフィール</span></a></li>
+            </ul>
+          </nav>
+          <div class="newbox">
+            <h4><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/><path d="M5 3v4"/><path d="M19 17v4"/><path d="M3 5h4"/><path d="M17 19h4"/></svg>新着キャンペーン</h4>
+            <a href="campaign-pet-food.html">ペットフードサンプル<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m12 16 4-4-4-4"/><path d="M8 12h8"/></svg></a><a href="campaign-granola.html">朝のグラノーラお試し<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m12 16 4-4-4-4"/><path d="M8 12h8"/></svg></a><a href="campaign-hair-oil.html">ヘアオイル新発売<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m12 16 4-4-4-4"/><path d="M8 12h8"/></svg></a>
+          </div>
+          <button type="button" class="mlogout" data-open="m-logout"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg><span>ログアウト</span></button>
+        </aside>
+        <main class="mmain grey">
+          <div class="ph">
+            <h1>プロフィール</h1>
+            <button type="button" class="btn btn-primary" data-toast="t-saved"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15.2 3a2 2 0 0 1 1.4.6l3.8 3.8a2 2 0 0 1 .6 1.4V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path d="M17 21v-7a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v7"/><path d="M7 3v4a1 1 0 0 0 1 1h7"/></svg><span>変更を保存</span></button>
+          </div>
+          <div class="pf-grid">
+            <div class="stack">
+              <section class="pcard">
+                <h2>基本情報 <span class="tag-req">必須</span></h2>
+                <p class="sub">あなたについての情報です。広告主が応募を審査するときに表示されます。</p>
+                <div class="row" style="gap:16px;margin-bottom:22px"><span class="avatar av-violet lg">S</span>
+                  <div><button type="button" class="btn btn-white btn-sm" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></svg><span>写真を変更</span></button>
+                    <p class="hint mt-8">JPGまたはPNG、2MBまで。</p>
+                  </div>
+                </div>
+                <div class="grid-2">
+                  <div class="field ">
+                    <div class="label-row"><label>表示名<span class="req">*</span></label></div>
+                    <div class="input"><input type="text" value="Sakura Beauty Blog" placeholder="" ></div>
+                  </div>
+                  <div class="field ">
+                    <div class="label-row"><label>メディア種別<span class="req">*</span></label></div>
+                    <label class="select block">
+                    <select>
+                      <option selected>インフルエンサー</option>
+                      <option>ブログ</option>
+                      <option>ウェブサイト</option>
+                    </select>
+                    <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label>
+                    <p class="hint">インフルエンサー / ブログ / ウェブサイト</p>
+                  </div>
+                  <div class="field ">
+                    <div class="label-row"><label>運営形態<span class="req">*</span></label></div>
+                    <label class="select block">
+                    <select>
+                      <option selected>個人</option>
+                      <option>法人</option>
+                    </select>
+                    <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label>
+                  </div>
+                  <div class="field ">
+                    <div class="label-row"><label>会社名</label></div>
+                    <div class="input"><input type="text" value="" placeholder="個人の場合は任意" ></div>
+                  </div>
+                  <div class="field ">
+                    <div class="label-row"><label>ログインメール</label></div>
+                    <div class="input ro has-ico"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/><path d="M12 15v2"/></svg></span><input value="sakura@beautyblog.jp" disabled></div>
+                    <p class="hint">変更は CV Boost にお問い合わせください。</p>
+                  </div>
+                  <div class="field ">
+                    <div class="label-row"><label>電話番号</label></div>
+                    <div class="input has-ico"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></span><input type="text" value="090-1234-5678" placeholder="" ></div>
+                    <p class="hint">CV Boost のみ閲覧できます。</p>
+                  </div>
+                </div>
+              </section>
+              <section class="pcard" id="channels">
+                <div class="row-between">
+                  <div>
+                    <h2>チャネル <span class="tag-req">必須</span></h2>
+                    <p class="muted small" style="margin-top:2px">紹介リンクを共有する場所です。広告主はリーチや内容を確認するために開きます。</p>
+                  </div>
+                  <button type="button" class="btn btn-white" data-open="m-channel"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg><span>チャネルを追加</span></button>
+                </div>
+                <div class="mt-16">
+                  <div class="chanrow"><span class="cico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg></span>
+                    <div><b>Instagram</b> <span class='badge b-grey badge-sm'>メイン</span><a href="#" onclick="return false" style="display:block">instagram.com/sakura_beauty</a></div>
+                    <div><small>フォロワー</small><b>48,200</b></div>
+                    <div><small>平均エンゲージメント</small><b>3.8%</b></div>
+                    <div class="row"><button type="button" class="ibtn ibtn-ghost" title="チャネルを編集" aria-label="チャネルを編集" data-open="m-channel"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg></button><button type="button" class="ibtn ibtn-ghost" title="チャネルを削除" aria-label="チャネルを削除" data-toast="t-removed"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><path d="M10 11v6"/><path d="M14 11v6"/></svg></button></div>
+                  </div>
+                  <div class="chanrow"><span class="cico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span>
+                    <div><b>TikTok</b><a href="#" onclick="return false" style="display:block">tiktok.com/@sakura_beauty</a></div>
+                    <div><small>フォロワー</small><b>21,500</b></div>
+                    <div><small>平均再生数</small><b>12,000</b></div>
+                    <div class="row"><button type="button" class="ibtn ibtn-ghost" title="チャネルを編集" aria-label="チャネルを編集" data-open="m-channel"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg></button><button type="button" class="ibtn ibtn-ghost" title="チャネルを削除" aria-label="チャネルを削除" data-toast="t-removed"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><path d="M10 11v6"/><path d="M14 11v6"/></svg></button></div>
+                  </div>
+                  <div class="chanrow"><span class="cico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></span>
+                    <div><b>ブログ</b><a href="#" onclick="return false" style="display:block">sakura-beauty.jp</a></div>
+                    <div><small>月間PV</small><b>120,000</b></div>
+                    <div><small>主なテーマ</small><b>スキンケアレビュー</b></div>
+                    <div class="row"><button type="button" class="ibtn ibtn-ghost" title="チャネルを編集" aria-label="チャネルを編集" data-open="m-channel"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg></button><button type="button" class="ibtn ibtn-ghost" title="チャネルを削除" aria-label="チャネルを削除" data-toast="t-removed"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><path d="M10 11v6"/><path d="M14 11v6"/></svg></button></div>
+                  </div>
+                </div>
+                <p class="hint">数値は自己申告です。最新の状態に保ってください。広告主は承認前に実際のチャネルと照合することがあります。</p>
+              </section>
+              <section class="pcard" id="audience">
+                <h2>オーディエンスとコンテンツ <span class="tag-req">必須</span></h2>
+                <p class="sub">フォロワーが商品に合うかを広告主が判断するのに役立ちます。</p>
+                <div class="stack">
+                  <div class="field ">
+                    <div class="label-row"><label>カテゴリ<span class="req">*</span></label></div>
+                    <div class="pick"><label><input type="checkbox" name="cat" checked><span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>美容</span></label><label><input type="checkbox" name="cat" checked><span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>スキンケア</span></label><label><input type="checkbox" name="cat" checked><span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>健康</span></label><label><input type="checkbox" name="cat"><span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>食品</span></label><label><input type="checkbox" name="cat"><span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>ファッション</span></label><label><input type="checkbox" name="cat"><span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>ライフスタイル</span></label><label><input type="checkbox" name="cat"><span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>子育て</span></label><label><input type="checkbox" name="cat"><span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>旅行</span></label><label><input type="checkbox" name="cat"><span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>テクノロジー</span></label></div>
+                    <p class="hint">5つまで選択できます。</p>
+                  </div>
+                  <div class="grid-3">
+                    <div class="field ">
+                      <div class="label-row"><label>主なオーディエンス<span class="req">*</span></label></div>
+                      <label class="select block">
+                      <select>
+                        <option selected>女性 · 80%</option>
+                        <option>男性 · 60%</option>
+                        <option>混合</option>
+                      </select>
+                      <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label>
+                    </div>
+                    <div class="field ">
+                      <div class="label-row"><label>主な年齢層<span class="req">*</span></label></div>
+                      <label class="select block">
+                      <select>
+                        <option>18–24</option>
+                        <option selected>25–34</option>
+                        <option>35–44</option>
+                        <option>45+</option>
+                      </select>
+                      <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label>
+                    </div>
+                    <div class="field ">
+                      <div class="label-row"><label>主な地域</label></div>
+                      <label class="select block">
+                      <select>
+                        <option selected>日本 · 関東</option>
+                        <option>日本 · 関西</option>
+                        <option>日本 · その他</option>
+                      </select>
+                      <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label>
+                    </div>
+                  </div>
+                  <div class="field ">
+                    <div class="label-row"><label>紹介方法<span class="req">*</span></label></div>
+                    <div class="pick"><label><input type="checkbox" name="how" checked><span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>フィード投稿</span></label><label><input type="checkbox" name="how" checked><span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>ストーリーズ / リール</span></label><label><input type="checkbox" name="how"><span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>ライブ配信</span></label><label><input type="checkbox" name="how" checked><span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>ブログ記事</span></label><label><input type="checkbox" name="how"><span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>LINE配信</span></label><label><input type="checkbox" name="how"><span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>メールマガジン</span></label></div>
+                  </div>
+                  <div class="field">
+                    <div class="label-row"><label>自己紹介<span class="req">*</span></label><span class="counter" id="cnt-intro">182 / 500</span></div>
+                    <div class="input ta"><textarea rows="4" placeholder="" maxlength="500" data-count="cnt-intro">東京在住のスキンケアブロガー兼Instagramクリエイターです。商品を2〜4週間試してから、正直なビフォーアフターレビューを投稿しています。フォロワーの多くは敏感肌ケアに関心のある25〜34歳の働く女性です。</textarea></div>
+                  </div>
+                </div>
+              </section>
+              <section class="pcard">
+                <h2>実績 <span class="tag-rec">推奨</span></h2>
+                <p class="sub">サンプル投稿や過去のPR案件へのリンク。3件まで。</p>
+                <div class="stack" data-samples>
+                  <div class="field ">
+                    <div class="label-row"><label>サンプル 1</label></div>
+                    <div class="input has-ico"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></span><input type="text" value="instagram.com/p/Cx82Ka — 敏感肌向け美容液レビュー(PR)" placeholder="" ></div>
+                  </div>
+                  <div class="field ">
+                    <div class="label-row"><label>サンプル 2</label></div>
+                    <div class="input has-ico"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></span><input type="text" value="sakura-beauty.jp/review/uv-cream-2026 — UVクリーム比較" placeholder="" ></div>
+                  </div>
+                </div>
+                <button type="button" class="btn btn-link mt-16" data-add-sample><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg><span>サンプルリンクを追加</span></button>
+              </section>
+            </div>
+            <div class="stack">
+              <section class="pcard">
+                <h2>プロフィール完成度</h2>
+                <p style="margin:10px 0 10px"><b class="num-blue" style="font-size:28px">90%</b> <span class="muted small">完了</span></p>
+                <div class="prog" style="background:#eef0f4;height:6px"><i style="width:90%"></i></div>
+                <ul class="checks">
+                  <li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>基本情報</li>
+                  <li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>チャネル1件以上</li>
+                  <li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>オーディエンスとカテゴリ</li>
+                  <li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>自己紹介(50文字以上)</li>
+                  <li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>広告ルールに同意済み</li>
+                  <li class="no"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>実績 · サンプルあと1件(任意)</li>
+                </ul>
+                <div class="okbox"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>必須項目はすべて完了しています。キャンペーンに応募できます。</div>
+              </section>
+              <section class="pcard">
+                <h2>広告主に表示される内容</h2>
+                <p class="sub" style="margin-bottom:14px">応募時に表示されます。</p>
+                <div class="preview-card">
+                  <div class="person"><span class="avatar av-violet ">S</span>
+                    <div><b>Sakura Beauty Blog</b><small><span class="badge b-violet badge-sm">インフルエンサー</span> <span class="badge b-grey badge-sm">個人</span></small></div>
+                  </div>
+                  <div class="pstats">
+                    <div><b>69.7K</b><small>フォロワー</small></div>
+                    <div><b>3</b><small>チャネル</small></div>
+                    <div><b>4</b><small>承認数</small></div>
+                  </div>
+                  <p class="small muted">美容 · スキンケア · 健康 | 女性 80% · 25〜34歳 · 関東</p>
+                  <p class="small mt-8">東京在住のスキンケアブロガー兼Instagramクリエイターです。商品を2〜4週間試してから投稿…</p>
+                </div>
+                <p class="side-note" style="padding:0"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/><path d="M12 15v2"/></svg>広告主には非表示:ログインメール、電話番号、パスワード。</p>
+                <button type="button" class="btn btn-white" data-open="m-preview" style="width:100%;margin-top:12px"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg><span>プロフィール全体をプレビュー</span></button>
+              </section>
+              <form class="pcard" data-pw-form onsubmit="event.preventDefault();window.CVB.toast('t-pw')">
+                <h2>パスワード変更</h2>
+                <p class="sub">英字と数字を含む8文字以上にしてください。</p>
+                <div class="stack">
+                  <div class="field ">
+                    <div class="label-row"><label>現在のパスワード</label></div>
+                    <div class="input has-ico"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/><path d="M12 15v2"/></svg></span><input type="password" value="oldpass1" placeholder="" ><span class="inp-suf"><button type="button" class="pw-eye" aria-label="パスワードを表示"><span class="i-show"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></span><span class="i-hide" style="display:none"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/><path d="m2 2 20 20"/></svg></span></button></span></div>
+                  </div>
+                  <div class="field ">
+                    <div class="label-row"><label>新しいパスワード</label></div>
+                    <div class="input has-ico"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/><path d="M12 15v2"/></svg></span><input type="password" value="" placeholder="" data-pw><span class="inp-suf"><button type="button" class="pw-eye" aria-label="パスワードを表示"><span class="i-show"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></span><span class="i-hide" style="display:none"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/><path d="m2 2 20 20"/></svg></span></button></span></div>
+                  </div>
+                  <div class="field ">
+                    <div class="label-row"><label>新しいパスワード(確認)</label></div>
+                    <div class="input has-ico"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/><path d="M12 15v2"/></svg></span><input type="password" value="" placeholder="" data-pw2><span class="inp-suf"><button type="button" class="pw-eye" aria-label="パスワードを表示"><span class="i-show"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></span><span class="i-hide" style="display:none"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/><path d="m2 2 20 20"/></svg></span></button></span></div>
+                  </div>
+                  <ul class="pw-rules">
+                    <li data-rule="len"><svg class="i i-c" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><svg class="i i-o" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>8文字以上</li>
+                    <li data-rule="mix"><svg class="i i-c" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><svg class="i i-o" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>英字と数字</li>
+                    <li data-rule="match"><svg class="i i-c" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><svg class="i i-o" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/></svg>パスワードが一致</li>
+                  </ul>
+                </div>
+                <div class="row mt-16" style="justify-content:flex-end"><button type="submit" class="btn btn-primary">パスワードを更新</button></div>
+              </form>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+    <div class="modal sm" id="m-logout" role="dialog" aria-modal="true" aria-labelledby="m-logout-t" hidden>
+      <div class="m-box">
+        <header class="m-head">
+          <div class="m-ico m-ico-red"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></div>
+          <div>
+            <h3 id="m-logout-t">ログアウトしますか?</h3>
+          </div>
+          <button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+        </header>
+        <div class="m-body">
+          <p>再度ログインするにはメールアドレスとパスワードが必要です。</p>
+        </div>
+        <footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><a class="btn btn-danger" href="login.html" ><span>ログアウト</span></a></footer>
+      </div>
+    </div>
+    <div class="toast t-blue" id="t-copied" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="14" height="14" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+      <div><b>リンクをコピーしました</b>
+        <p>紹介リンクをクリップボードにコピーしました。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="modal " id="m-channel" role="dialog" aria-modal="true" aria-labelledby="m-channel-t" hidden>
+      <div class="m-box">
+        <header class="m-head">
+          <div class="m-ico m-ico-blue"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></div>
+          <div>
+            <h3 id="m-channel-t">チャネル</h3>
+          </div>
+          <button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+        </header>
+        <div class="m-body">
+          <div class="field ">
+            <div class="label-row"><label>プラットフォーム<span class="req">*</span></label></div>
+            <label class="select block">
+            <select>
+              <option selected>Instagram</option>
+              <option>TikTok</option>
+              <option>YouTube</option>
+              <option>X</option>
+              <option>ブログ</option>
+              <option>ウェブサイト</option>
+            </select>
+            <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label>
+          </div>
+          <div class="field ">
+            <div class="label-row"><label>URL<span class="req">*</span></label></div>
+            <div class="input has-ico"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></span><input type="text" value="instagram.com/sakura_beauty" placeholder="" ></div>
+          </div>
+          <div class="grid-2">
+            <div class="field ">
+              <div class="label-row"><label>フォロワー / 月間PV<span class="req">*</span></label></div>
+              <div class="input"><input type="text" value="48,200" placeholder="" ></div>
+            </div>
+            <div class="field ">
+              <div class="label-row"><label>平均エンゲージメント / 再生数</label></div>
+              <div class="input"><input type="text" value="3.8%" placeholder="" ></div>
+            </div>
+          </div>
+          <label class="check"><input type="checkbox" checked>メインチャネル</label>
+        </div>
+        <footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><button type="button" class="btn btn-primary" data-close data-toast="t-chan"><span>チャネルを保存</span></button></footer>
+      </div>
+    </div>
+    <div class="modal lg" id="m-preview" role="dialog" aria-modal="true" aria-labelledby="m-preview-t" hidden>
+      <div class="m-box">
+        <header class="m-head">
+          <div>
+            <h3 id="m-preview-t">広告主から見たあなたのプロフィール</h3>
+          </div>
+          <button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+        </header>
+        <div class="m-body">
+          <div class="person"><span class="avatar av-violet lg">S</span>
+            <div><b style="font-size:18px">Sakura Beauty Blog</b><small>インフルエンサー · 個人</small></div>
+          </div>
+          <dl class="kv">
+            <dt>チャネル</dt>
+            <dd>instagram.com/sakura_beauty(48,200 · メイン)<br>tiktok.com/@sakura_beauty(21,500)<br>sakura-beauty.jp(月間 120,000 PV)</dd>
+            <dt>カテゴリ</dt>
+            <dd>美容 · スキンケア · 健康</dd>
+            <dt>オーディエンス</dt>
+            <dd>女性 80% · 25〜34歳 · 関東</dd>
+            <dt>紹介方法</dt>
+            <dd>フィード投稿 · ストーリーズ/リール · ブログ記事</dd>
+            <dt>自己紹介</dt>
+            <dd style="font-weight:400">東京在住のスキンケアブロガー兼Instagramクリエイターです。商品を2〜4週間試してから、正直なビフォーアフターレビューを投稿しています。</dd>
+            <dt>実績</dt>
+            <dd style="font-weight:400">敏感肌向け美容液レビュー(PR) · UVクリーム比較</dd>
+          </dl>
+        </div>
+        <footer class="m-foot"><button type="button" class="btn btn-primary" data-close><span>閉じる</span></button></footer>
+      </div>
+    </div>
+    <div class="toast t-green" id="t-saved" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+      <div><b>プロフィールを保存しました</b>
+        <p>次回の応募から、広告主に更新後のプロフィールが表示されます。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="toast t-green" id="t-pw" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+      <div><b>パスワードを更新しました</b>
+        <p>次回ログイン時から新しいパスワードを使用してください。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="toast t-green" id="t-chan" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+      <div><b>チャネルを保存しました</b>
+        <p>チャネル情報を更新しました。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="toast t-blue" id="t-removed" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><path d="M10 11v6"/><path d="M14 11v6"/></svg>
+      <div><b>チャネルを削除しました</b>
+        <p>デモのため、実際には削除されていません。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <script src="assets/js/media.js"></script>
+    <script src="../shared/js/app.js"></script>
+  </body>
 </html>

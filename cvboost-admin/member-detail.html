@@ -1,37 +1,178 @@
 <!DOCTYPE html>
 <html lang="ja">
-<head>
-<script src="../auth.js"></script>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ngọc Lan · CV Boost 管理画面</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/css/app.css">
-<link rel="stylesheet" href="assets/css/theme.css">
-</head>
-<body>
-<div class="ashell">
-<aside class="aside"><a class="abrand" href="dashboard.html"><span class="lm"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/><path d="M5 3v4"/><path d="M19 17v4"/><path d="M3 5h4"/><path d="M17 19h4"/></svg></span><span>CV Boost</span><span class="pill">管理</span></a><nav class="anav"><ul><li><a href="advertisers.html" class="" title="ビジネスアカウント"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg><span>ビジネスアカウント</span></a></li><li><a href="dashboard.html" class="on" aria-current=page title="キャンペーン状況"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg><span>キャンペーン状況</span></a></li><li><a href="redemptions.html" class="" title="ギフト"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg><span>ギフト</span></a></li><li><a href="gift-cost.html" class="" title="請求・支払"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V12"/><path d="m6 3 6 9 6-9"/><path d="M7 13h10"/><path d="M7 17h10"/></svg><span>請求・支払</span></a></li><li><a href="line-messages.html" class="" title="LINE"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span>LINE</span></a></li><li><a href="settings.html" class="" title="共通設定"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg><span>共通設定</span></a></li></ul></nav>
-<div class="auser"><span class="avatar av-blue ">運</span><a href="my-account.html"><b>CVBoost運用者</b><small>admin@cvboost.com</small></a><button type="button" data-open="m-logout" title="ログアウト" aria-label="ログアウト"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></button></div></aside>
-<div class="amain"><header class="atop"><h1><a class="back" href="members.html" aria-label="戻る"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg></a>Ngọc Lan <span class="mono">P-00412</span></h1><div class="row"></div></header><main class="acontent"><div style="display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:24px">
-<section class="acard2 acard2-b" style="padding:28px 32px"><div class="person" style="padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:20px"><span class="avatar lg" style="background:var(--primary);color:#fff;width:64px;height:64px;font-size:22px">NL</span><div><b style="font-size:24px;font-weight:600">Ngọc Lan</b><small style="font-size:14px">P-00412 · 2026/11/03から参加</small></div></div>
-<dl class="mgrid" style="margin:0"><div><dt>参加者ID</dt><dd>P-00412</dd></div><div><dt>LINEユーザーID(CV Boost)</dt><dd>U8c1…7d0</dd></div><div><dt>参加したビジネス</dt><dd>2</dd></div>
-<div><dt>参加キャンペーン</dt><dd>3</dd></div><div><dt>承認CV</dt><dd>3</dd></div><div><dt>最終交換</dt><dd>2026/12/20 14:05</dd></div></dl></section>
-<section class="wallet"><p class="row" style="color:#fff"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></svg>ウォレット残高</p><p class="big mt-16" style="color:#fff">100<small>ポイント</small></p><p class="mt-12">参加者がギフトと交換できるポイント</p>
-<div class="three"><div><small>獲得</small><b>+1,100</b></div><div><small>交換</small><b>−1,000</b></div><div><small>ギフト交換</small><b>2</b></div></div></section></div>
-<section class="acard2 mt-24"><div class="tabs" data-tabs="mtab" style="padding:0 24px;margin:0"><button type="button" class="tab on" data-tab="adv">ビジネス別 <span class="count count-grey">2</span></button><button type="button" class="tab" data-tab="red">交換履歴 <span class="count count-blue">2</span></button></div>
-<div id="mtab"><div data-panel="adv"><p class="muted small" style="padding:16px 24px 0">ビジネスごとの参加状況と獲得ポイントです。ウォレット残高はビジネスに関係なく1つにまとめて管理します。</p>
-<div class="table-wrap mt-12"><table class="tbl"><thead><tr><th>ビジネス</th><th>OA友だち</th><th class="right">キャンペーン</th><th class="right">承認CV</th><th class="right">獲得</th></tr></thead><tbody>
-<tr><td><b style="font-weight:500">Brand B</b></td><td><span class="dot-st ">友だち</span></td><td class="right">2</td><td class="right">2</td><td class="right num-green">+800</td></tr>
-<tr><td><b style="font-weight:500">Brand D</b></td><td><span class="dot-st ">友だち</span></td><td class="right">1</td><td class="right">1</td><td class="right num-green">+300</td></tr></tbody></table></div>
-<div style="padding:16px 24px"><div class="alert a-blue"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><div><p>ギフト交換にはウォレット残高を使用します。有効期限（180日）を管理するため、獲得日の古いポイントから順に充当します。ビジネスへの請求はポイント付与時に行うため、交換時にビジネス別の配分は行いません。デジコへの支払額は交換ポイントの合計です。残高を合算できるのは、CV Boost公式と同じLINEプロバイダーのキャンペーンのみです。</p></div></div></div></div><div data-panel="red" hidden><p class="muted small" style="padding:16px 24px 0">交換ごとにRDコード（RD-…）を付与し、Digico APIの重複防止キーとして使用します。ギフトの発行に失敗した場合は、差し引いたポイントをそのまま返還します。</p>
-<div class="table-wrap mt-12"><table class="tbl"><thead><tr><th>交換ID</th><th>ポイント</th><th>Digicoギフト</th><th>ステータス</th></tr></thead><tbody>
-<tr><td><b style="font-weight:500">RD-0012</b><span class="t-sub mono">2026/12/20 14:05</span></td><td class="num-red">−1,000</td><td><b>1,000円</b><span class="t-sub">LINEでリンクを送信</span></td><td><span class="badge b-green">リンク発行済み</span></td></tr>
-<tr><td><b style="font-weight:500">RD-0007</b><span class="t-sub mono">2026/12/18 21:40</span></td><td>−500</td><td><b>500円</b><span class="t-sub">Digicoエラー</span></td><td><span class="badge b-amber">エラー · 返還済み</span></td></tr></tbody></table></div></div></div></section></main></div></div>
-<div class="modal sm" id="m-logout" role="dialog" aria-modal="true" aria-labelledby="m-logout-t" hidden><div class="m-box"><header class="m-head"><div class="m-ico m-ico-blue"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></div><div><h3 id="m-logout-t">ログアウト</h3></div><button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></header><div class="m-body"><p>ログアウトしますか？</p></div><footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><a class="btn btn-primary" href="login.html" ><span>ログアウト</span></a></footer></div></div>
-<div class="toast t-blue" id="t-copied" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="14" height="14" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><div><b>コピーしました</b><p>クリップボードにコピーしました。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div>
-
-<script src="assets/js/admin.js"></script>
-<script src="../shared/js/app.js"></script>
-</body>
+  <head>
+    <script src="../auth.js"></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ngọc Lan · CV Boost 管理画面</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../shared/css/app.css">
+    <link rel="stylesheet" href="assets/css/theme.css">
+  </head>
+  <body>
+    <div class="ashell">
+      <aside class="aside"><a class="abrand" href="dashboard.html"><span class="lm"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/><path d="M5 3v4"/><path d="M19 17v4"/><path d="M3 5h4"/><path d="M17 19h4"/></svg></span><span>CV Boost</span><span class="pill">管理</span></a>
+        <nav class="anav">
+          <ul>
+            <li><a href="advertisers.html" class="" title="ビジネスアカウント"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg><span>ビジネスアカウント</span></a></li>
+            <li><a href="dashboard.html" class="on" aria-current=page title="キャンペーン状況"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg><span>キャンペーン状況</span></a></li>
+            <li><a href="redemptions.html" class="" title="ギフト"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg><span>ギフト</span></a></li>
+            <li><a href="gift-cost.html" class="" title="請求・支払"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V12"/><path d="m6 3 6 9 6-9"/><path d="M7 13h10"/><path d="M7 17h10"/></svg><span>請求・支払</span></a></li>
+            <li><a href="line-messages.html" class="" title="LINE"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span>LINE</span></a></li>
+            <li><a href="settings.html" class="" title="共通設定"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg><span>共通設定</span></a></li>
+          </ul>
+        </nav>
+        <div class="auser"><span class="avatar av-blue ">運</span><a href="my-account.html"><b>CVBoost運用者</b><small>admin@cvboost.com</small></a><button type="button" data-open="m-logout" title="ログアウト" aria-label="ログアウト"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></button></div>
+      </aside>
+      <div class="amain">
+        <header class="atop">
+          <h1><a class="back" href="members.html" aria-label="戻る"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg></a>Ngọc Lan <span class="mono">P-00412</span></h1>
+          <div class="row"></div>
+        </header>
+        <main class="acontent">
+          <div style="display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:24px">
+            <section class="acard2 acard2-b" style="padding:28px 32px">
+              <div class="person" style="padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:20px"><span class="avatar lg" style="background:var(--primary);color:#fff;width:64px;height:64px;font-size:22px">NL</span>
+                <div><b style="font-size:24px;font-weight:600">Ngọc Lan</b><small style="font-size:14px">P-00412 · 2026/11/03から参加</small></div>
+              </div>
+              <dl class="mgrid" style="margin:0">
+                <div>
+                  <dt>参加者ID</dt>
+                  <dd>P-00412</dd>
+                </div>
+                <div>
+                  <dt>LINEユーザーID(CV Boost)</dt>
+                  <dd>U8c1…7d0</dd>
+                </div>
+                <div>
+                  <dt>参加したビジネス</dt>
+                  <dd>2</dd>
+                </div>
+                <div>
+                  <dt>参加キャンペーン</dt>
+                  <dd>3</dd>
+                </div>
+                <div>
+                  <dt>承認CV</dt>
+                  <dd>3</dd>
+                </div>
+                <div>
+                  <dt>最終交換</dt>
+                  <dd>2026/12/20 14:05</dd>
+                </div>
+              </dl>
+            </section>
+            <section class="wallet">
+              <p class="row" style="color:#fff"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></svg>ウォレット残高</p>
+              <p class="big mt-16" style="color:#fff">100<small>ポイント</small></p>
+              <p class="mt-12">参加者がギフトと交換できるポイント</p>
+              <div class="three">
+                <div><small>獲得</small><b>+1,100</b></div>
+                <div><small>交換</small><b>−1,000</b></div>
+                <div><small>ギフト交換</small><b>2</b></div>
+              </div>
+            </section>
+          </div>
+          <section class="acard2 mt-24">
+            <div class="tabs" data-tabs="mtab" style="padding:0 24px;margin:0"><button type="button" class="tab on" data-tab="adv">ビジネス別 <span class="count count-grey">2</span></button><button type="button" class="tab" data-tab="red">交換履歴 <span class="count count-blue">2</span></button></div>
+            <div id="mtab">
+              <div data-panel="adv">
+                <p class="muted small" style="padding:16px 24px 0">ビジネスごとの参加状況と獲得ポイントです。ウォレット残高はビジネスに関係なく1つにまとめて管理します。</p>
+                <div class="table-wrap mt-12">
+                  <table class="tbl">
+                    <thead>
+                      <tr>
+                        <th>ビジネス</th>
+                        <th>OA友だち</th>
+                        <th class="right">キャンペーン</th>
+                        <th class="right">承認CV</th>
+                        <th class="right">獲得</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td><b style="font-weight:500">Brand B</b></td>
+                        <td><span class="dot-st ">友だち</span></td>
+                        <td class="right">2</td>
+                        <td class="right">2</td>
+                        <td class="right num-green">+800</td>
+                      </tr>
+                      <tr>
+                        <td><b style="font-weight:500">Brand D</b></td>
+                        <td><span class="dot-st ">友だち</span></td>
+                        <td class="right">1</td>
+                        <td class="right">1</td>
+                        <td class="right num-green">+300</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div style="padding:16px 24px">
+                  <div class="alert a-blue"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+                    <div>
+                      <p>ギフト交換にはウォレット残高を使用します。有効期限（180日）を管理するため、獲得日の古いポイントから順に充当します。ビジネスへの請求はポイント付与時に行うため、交換時にビジネス別の配分は行いません。デジコへの支払額は交換ポイントの合計です。残高を合算できるのは、CV Boost公式と同じLINEプロバイダーのキャンペーンのみです。</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div data-panel="red" hidden>
+                <p class="muted small" style="padding:16px 24px 0">交換ごとにRDコード（RD-…）を付与し、Digico APIの重複防止キーとして使用します。ギフトの発行に失敗した場合は、差し引いたポイントをそのまま返還します。</p>
+                <div class="table-wrap mt-12">
+                  <table class="tbl">
+                    <thead>
+                      <tr>
+                        <th>交換ID</th>
+                        <th>ポイント</th>
+                        <th>Digicoギフト</th>
+                        <th>ステータス</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td><b style="font-weight:500">RD-0012</b><span class="t-sub mono">2026/12/20 14:05</span></td>
+                        <td class="num-red">−1,000</td>
+                        <td><b>1,000円</b><span class="t-sub">LINEでリンクを送信</span></td>
+                        <td><span class="badge b-green">リンク発行済み</span></td>
+                      </tr>
+                      <tr>
+                        <td><b style="font-weight:500">RD-0007</b><span class="t-sub mono">2026/12/18 21:40</span></td>
+                        <td>−500</td>
+                        <td><b>500円</b><span class="t-sub">Digicoエラー</span></td>
+                        <td><span class="badge b-amber">エラー · 返還済み</span></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </section>
+        </main>
+      </div>
+    </div>
+    <div class="modal sm" id="m-logout" role="dialog" aria-modal="true" aria-labelledby="m-logout-t" hidden>
+      <div class="m-box">
+        <header class="m-head">
+          <div class="m-ico m-ico-blue"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></div>
+          <div>
+            <h3 id="m-logout-t">ログアウト</h3>
+          </div>
+          <button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+        </header>
+        <div class="m-body">
+          <p>ログアウトしますか？</p>
+        </div>
+        <footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><a class="btn btn-primary" href="login.html" ><span>ログアウト</span></a></footer>
+      </div>
+    </div>
+    <div class="toast t-blue" id="t-copied" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="14" height="14" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+      <div><b>コピーしました</b>
+        <p>クリップボードにコピーしました。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <script src="assets/js/admin.js"></script>
+    <script src="../shared/js/app.js"></script>
+  </body>
 </html>

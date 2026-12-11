@@ -1,107 +1,1287 @@
 <!DOCTYPE html>
 <html lang="ja">
-<head>
-<script src="../auth.js"></script>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>成果確認 · CV Boost ビジネス</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/css/app.css"><link rel="stylesheet" href="assets/css/advertiser.css">
-<script>try{if(localStorage.getItem('cvb-collapsed')==='1')document.documentElement.classList.add('collapsed')}catch(e){}</script>
-</head>
-<body class="app detail">
-<div class="shell"><aside class="sidebar">
-  <div class="sb-top">
-    <a class="logo" href="campaigns.html"><span class="logo-mark"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/><path d="M5 3v4"/><path d="M19 17v4"/><path d="M3 5h4"/><path d="M17 19h4"/></svg></span><span class="logo-txt">CV Boost</span></a>
-    <button type="button" class="sb-toggle" data-collapse title="サイドバーを折りたたむ" aria-label="サイドバーの切り替え"><svg class="i i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18"/><path d="m16 15-3-3 3-3"/></svg><svg class="i i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18"/><path d="m14 9 3 3-3 3"/></svg></button>
-    <span class="adv-tag">ビジネス1</span>
-  </div>
-  <nav class="sb-nav"><div class="nav-group"><p class="nav-label">メニュー</p><ul><li><a href="campaigns.html" class="nav-a" title="キャンペーン"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg><span>キャンペーン</span></a></li><li><a href="results.html" class="nav-a on" title="成果確認" aria-current="page"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg><span>成果確認</span></a></li><li><a href="line-messages.html" class="nav-a" title="LINE設定"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span>LINE設定</span></a></li><li><a href="profile.html" class="nav-a" title="アカウント設定"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg><span>アカウント設定</span></a></li></ul></div></nav>
-  <div class="sb-user">
-    <a class="sb-me" href="profile.html" title="プロフィール"><span class="avatar av-blue ">管</span><span class="sb-me-txt"><b>ビジネス管理者</b><small>admin@advertiser1.jp</small></span></a>
-    <button type="button" class="btn btn-soft btn-sm sb-logout" data-open="m-logout"><span>ログアウト</span></button>
-    <button type="button" class="ibtn ibtn-ghost sb-logout-ico" data-open="m-logout" title="ログアウト" aria-label="ログアウト"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></button>
-  </div>
-</aside><div class="main"><header class="topbar"><div class="tb-title"><h1>成果確認</h1></div><div class="tb-actions"><button type="button" class="btn btn-outline" data-toast="t-export"><span>CSV出力</span></button></div></header><nav class="pgtabs" aria-label="サブメニュー"><a href="results.html" class="on" aria-current="page">参加者別の成果</a><a href="billing.html">ご利用金額</a></nav><main class="content"><dl class="kpis" style="grid-template-columns:repeat(4,1fr);margin-bottom:20px">
-<div class="kpi"><dt>参加者</dt><dd>1,140</dd><p class="delta">購入あり 168人 · 購入なし 972人</p></div>
-<div class="kpi"><dt>承認待ちのある参加者</dt><dd style="color:var(--amber)">31人</dd><p class="delta">未確定CV 38件 · 19,000 pt 保留</p></div>
-<div class="kpi"><dt>ポイントを受け取った参加者</dt><dd>152人</dd><p class="delta">承認CV 160件</p></div>
-<div class="kpi"><dt>付与ポイント</dt><dd>80,000</dd><p class="delta">= 160 CV × 500 pt</p></div></dl>
-<section class="card" data-table data-bulk="bulk-none"><div class="card-head" style="align-items:center"><div><h2>参加者別の成果</h2><p class="card-sub">参加者ごとに、購入（CV）の状況と受け取ったポイントを表示します。行を開くと成果の明細を確認・承認できます。</p></div>
-<div class="card-actions"><button type="button" class="btn btn-outline" data-open="m-import-cv"><span>CSV取り込み</span></button><button type="button" class="btn btn-primary" data-open="m-approve" data-bulk-approve><span>CV承認</span></button></div></div>
-<div class="toolbar"><div class="input has-ico search"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></span><input type="search" placeholder="LINE名・参加者ID・成果IDで検索" data-search></div>
-<label class="select"><select><option>キャンペーン：すべて</option><option>冬の特別キャンペーン（C001）</option><option>ブラックフライデー（C003）</option></select><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label>
-<label class="select"><select><option>媒体：すべて</option><option>Hana Beauty</option><option>Mommy Review</option><option>Tokyo Deals</option><option>Instagram @abc</option><option>12月のメールマガジン</option></select><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label>
-<label class="select"><select data-filter><option value="All">状況：すべて</option><option value="Pending">承認待ちあり</option><option value="Done">承認・却下済み</option><option value="NoCV">購入なし</option></select><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label></div>
-<div class="table-wrap"><table class="tbl p-tbl"><thead><tr><th><input type="checkbox" data-check-all aria-label="すべて選択"></th><th></th><th>媒体</th><th>参加者ID</th><th>LINE名</th><th>キャンペーン</th><th>参加日</th><th>OA友だち</th><th>成果</th><th class="right">ポイント</th><th>最終購入日</th><th class="right">操作</th></tr></thead><tbody>
-<tr class="p-row" data-status="Pending" data-p="0"><td style="width:40px"><input type="checkbox" aria-label="佐藤 健太を選択" checked></td><td><button type="button" class="p-tg" aria-expanded="false" aria-label="成果を表示" data-tg="0"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></td><td>Hana Beauty</td><td class="mono nowrap"><a href="member-detail.html" style="color:inherit">P-01137</a></td><td><a class="person" href="member-detail.html" style="color:inherit"><span class="avatar av-blue">佐</span><b>佐藤 健太</b></a></td><td>冬の特別キャンペーン</td><td class="nowrap">2026/12/01</td><td><span class="row" style="gap:6px"><i style="width:7px;height:7px;border-radius:50%;background:var(--green)"></i>友だち</span></td><td><span class="badge b-amber">未確定 2</span> <span class="badge b-green">承認 1</span></td><td class="right"><b class="num-blue">500</b><span class="t-sub">保留 1,000</span></td><td class="nowrap">2026/12/12</td><td><div class="actions" style="justify-content:flex-end"><button type="button" class="btn btn-white btn-sm" style="color:var(--green);border-color:var(--green-line)" data-open="m-approve" data-ids="ORD-889,ORD-880"><span>一括承認（2）</span></button></div></td></tr>
-<tr class="p-sub" data-sub="0" hidden><td></td><td colspan="11"><div class="p-cvs"><table class="tbl"><thead><tr><th>成果ID</th><th>CV日</th><th>キャンペーン</th><th>CV金額</th><th>ステータス</th><th>ポイント</th><th class="right">操作</th></tr></thead><tbody><tr><td><b class="mono">ORD-889</b></td><td>2026/12/12 20:41</td><td>冬の特別キャンペーン</td><td><b>3,980円</b></td><td><span class="badge b-amber">未確定</span><span class="t-sub">確定期限 2027/01/26</span></td><td><span class="muted">500 · 保留</span></td><td><div class="actions"><button type="button" class="btn btn-white btn-sm" style="color:var(--green);border-color:var(--green-line)" data-open="m-approve" data-ids="ORD-889"><span>承認</span></button><button type="button" class="btn btn-white btn-sm" style="color:var(--red);border-color:var(--red-line)" data-open="m-reject-cv"><span>却下</span></button></div></td></tr><tr><td><b class="mono">ORD-880</b></td><td>2026/12/11 09:12</td><td>冬の特別キャンペーン</td><td><b>8,100円</b></td><td><span class="badge b-amber">未確定</span><span class="t-sub">確定期限 2027/01/25</span></td><td><span class="muted">500 · 保留</span></td><td><div class="actions"><button type="button" class="btn btn-white btn-sm" style="color:var(--green);border-color:var(--green-line)" data-open="m-approve" data-ids="ORD-880"><span>承認</span></button><button type="button" class="btn btn-white btn-sm" style="color:var(--red);border-color:var(--red-line)" data-open="m-reject-cv"><span>却下</span></button></div></td></tr><tr><td><b class="mono">ORD-871</b></td><td>2026/12/11 22:15</td><td>冬の特別キャンペーン</td><td><b>9,900円</b></td><td><span class="badge b-green">承認</span><span class="t-sub">付与済み</span></td><td><span class="num-green">+500</span></td><td></td></tr></tbody></table></div></td></tr>
-<tr class="p-row" data-status="Pending" data-p="1"><td style="width:40px"><input type="checkbox" aria-label="Thu Hàを選択" checked></td><td><button type="button" class="p-tg" aria-expanded="false" aria-label="成果を表示" data-tg="1"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></td><td>Hana Beauty</td><td class="mono nowrap"><a href="member-detail.html" style="color:inherit">P-01138</a></td><td><a class="person" href="member-detail.html" style="color:inherit"><span class="avatar av-pink">T</span><b>Thu Hà</b></a></td><td>冬の特別キャンペーン</td><td class="nowrap">2026/12/05</td><td><span class="row" style="gap:6px"><i style="width:7px;height:7px;border-radius:50%;background:var(--green)"></i>友だち</span></td><td><span class="badge b-amber">未確定 1</span> <span class="badge b-green">承認 1</span></td><td class="right"><b class="num-blue">500</b><span class="t-sub">保留 500</span></td><td class="nowrap">2026/12/12</td><td><div class="actions" style="justify-content:flex-end"><button type="button" class="btn btn-white btn-sm" style="color:var(--green);border-color:var(--green-line)" data-open="m-approve" data-ids="ORD-886"><span>一括承認（1）</span></button></div></td></tr>
-<tr class="p-sub" data-sub="1" hidden><td></td><td colspan="11"><div class="p-cvs"><table class="tbl"><thead><tr><th>成果ID</th><th>CV日</th><th>キャンペーン</th><th>CV金額</th><th>ステータス</th><th>ポイント</th><th class="right">操作</th></tr></thead><tbody><tr><td><b class="mono">ORD-886</b></td><td>2026/12/12 20:40</td><td>冬の特別キャンペーン</td><td><b>12,800円</b></td><td><span class="badge b-amber">未確定</span><span class="t-sub">確定期限 2027/01/26</span></td><td><span class="muted">500 · 保留</span></td><td><div class="actions"><button type="button" class="btn btn-white btn-sm" style="color:var(--green);border-color:var(--green-line)" data-open="m-approve" data-ids="ORD-886"><span>承認</span></button><button type="button" class="btn btn-white btn-sm" style="color:var(--red);border-color:var(--red-line)" data-open="m-reject-cv"><span>却下</span></button></div></td></tr><tr><td><b class="mono">ORD-862</b></td><td>2026/12/10 11:30</td><td>冬の特別キャンペーン</td><td><b>6,900円</b></td><td><span class="badge b-green">承認</span><span class="t-sub">付与済み</span></td><td><span class="num-green">+500</span></td><td></td></tr></tbody></table></div></td></tr>
-<tr class="p-row" data-status="Pending" data-p="2"><td style="width:40px"><input type="checkbox" aria-label="Lanを選択"></td><td><button type="button" class="p-tg" aria-expanded="false" aria-label="成果を表示" data-tg="2"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></td><td>Mommy Review</td><td class="mono nowrap"><a href="member-detail.html" style="color:inherit">P-01120</a></td><td><a class="person" href="member-detail.html" style="color:inherit"><span class="avatar av-green">LA</span><b>Lan</b></a></td><td>冬の特別キャンペーン</td><td class="nowrap">2026/12/03</td><td><span class="row" style="gap:6px"><i style="width:7px;height:7px;border-radius:50%;background:var(--green)"></i>友だち</span></td><td><span class="badge b-amber">未確定 1</span></td><td class="right"><b class="num-blue">0</b><span class="t-sub">保留 500</span></td><td class="nowrap">2026/12/12</td><td><div class="actions" style="justify-content:flex-end"><button type="button" class="btn btn-white btn-sm" style="color:var(--green);border-color:var(--green-line)" data-open="m-approve" data-ids="ORD-887"><span>一括承認（1）</span></button></div></td></tr>
-<tr class="p-sub" data-sub="2" hidden><td></td><td colspan="11"><div class="p-cvs"><table class="tbl"><thead><tr><th>成果ID</th><th>CV日</th><th>キャンペーン</th><th>CV金額</th><th>ステータス</th><th>ポイント</th><th class="right">操作</th></tr></thead><tbody><tr><td><b class="mono">ORD-887</b></td><td>2026/12/12 18:02</td><td>冬の特別キャンペーン</td><td><b>5,400円</b></td><td><span class="badge b-amber">未確定</span><span class="t-sub">確定期限 2027/01/26</span></td><td><span class="muted">500 · 保留</span></td><td><div class="actions"><button type="button" class="btn btn-white btn-sm" style="color:var(--green);border-color:var(--green-line)" data-open="m-approve" data-ids="ORD-887"><span>承認</span></button><button type="button" class="btn btn-white btn-sm" style="color:var(--red);border-color:var(--red-line)" data-open="m-reject-cv"><span>却下</span></button></div></td></tr></tbody></table></div></td></tr>
-<tr class="p-row" data-status="Pending" data-p="3"><td style="width:40px"><input type="checkbox" aria-label="Kentaを選択"></td><td><button type="button" class="p-tg" aria-expanded="false" aria-label="成果を表示" data-tg="3"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></td><td>Instagram @abc</td><td class="mono nowrap"><a href="member-detail.html" style="color:inherit">P-01102</a></td><td><a class="person" href="member-detail.html" style="color:inherit"><span class="avatar av-amber">KE</span><b>Kenta</b></a></td><td>ブラックフライデー</td><td class="nowrap">2026/11/22</td><td><span class="row" style="gap:6px"><i style="width:7px;height:7px;border-radius:50%;background:var(--muted)"></i>友だち未登録</span></td><td><span class="badge b-amber">未確定 1</span></td><td class="right"><b class="num-blue">0</b><span class="t-sub">保留 500</span></td><td class="nowrap">2026/11/28</td><td><div class="actions" style="justify-content:flex-end"><button type="button" class="btn btn-white btn-sm" style="color:var(--green);border-color:var(--green-line)" data-open="m-approve" data-ids="ORD-878"><span>一括承認（1）</span></button></div></td></tr>
-<tr class="p-sub" data-sub="3" hidden><td></td><td colspan="11"><div class="p-cvs"><table class="tbl"><thead><tr><th>成果ID</th><th>CV日</th><th>キャンペーン</th><th>CV金額</th><th>ステータス</th><th>ポイント</th><th class="right">操作</th></tr></thead><tbody><tr><td><b class="mono">ORD-878</b></td><td>2026/11/28 09:12</td><td>ブラックフライデー</td><td><b>8,100円</b></td><td><span class="badge b-amber">未確定</span><span class="t-sub">確定期限 2027/01/25</span></td><td><span class="muted">500 · 保留</span></td><td><div class="actions"><button type="button" class="btn btn-white btn-sm" style="color:var(--green);border-color:var(--green-line)" data-open="m-approve" data-ids="ORD-878"><span>承認</span></button><button type="button" class="btn btn-white btn-sm" style="color:var(--red);border-color:var(--red-line)" data-open="m-reject-cv"><span>却下</span></button></div></td></tr></tbody></table></div></td></tr>
-<tr class="p-row" data-status="Done" data-p="4"><td style="width:40px"></td><td><button type="button" class="p-tg" aria-expanded="false" aria-label="成果を表示" data-tg="4"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></td><td>Mommy Review</td><td class="mono nowrap"><a href="member-detail.html" style="color:inherit">P-00231</a></td><td><a class="person" href="member-detail.html" style="color:inherit"><span class="avatar av-violet">MA</span><b>Mai Anh</b></a></td><td>冬の特別キャンペーン ほか1件</td><td class="nowrap">2026/11/20</td><td><span class="row" style="gap:6px"><i style="width:7px;height:7px;border-radius:50%;background:var(--green)"></i>友だち</span></td><td><span class="badge b-green">承認 1</span> <span class="badge b-red">却下 1</span></td><td class="right"><b class="num-blue">500</b><span class="t-sub">&nbsp;</span></td><td class="nowrap">2026/12/08</td><td><div class="actions" style="justify-content:flex-end"></div></td></tr>
-<tr class="p-sub" data-sub="4" hidden><td></td><td colspan="11"><div class="p-cvs"><table class="tbl"><thead><tr><th>成果ID</th><th>CV日</th><th>キャンペーン</th><th>CV金額</th><th>ステータス</th><th>ポイント</th><th class="right">操作</th></tr></thead><tbody><tr><td><b class="mono">ORD-850</b></td><td>2026/12/08 14:22</td><td>冬の特別キャンペーン</td><td><b>4,400円</b></td><td><span class="badge b-red">却下</span><span class="t-sub">理由：注文キャンセル</span></td><td><span class="muted">—</span></td><td></td></tr><tr><td><b class="mono">ORD-848</b></td><td>2026/11/27 21:04</td><td>ブラックフライデー</td><td><b>16,900円</b></td><td><span class="badge b-green">承認</span><span class="t-sub">付与済み</span></td><td><span class="num-green">+500</span></td><td></td></tr></tbody></table></div></td></tr>
-<tr class="p-row" data-status="Done" data-p="5"><td style="width:40px"></td><td><button type="button" class="p-tg" aria-expanded="false" aria-label="成果を表示" data-tg="5"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></td><td>Tokyo Deals</td><td class="mono nowrap"><a href="member-detail.html" style="color:inherit">P-01136</a></td><td><a class="person" href="member-detail.html" style="color:inherit"><span class="avatar av-blue">YU</span><b>Yuki</b></a></td><td>ブラックフライデー</td><td class="nowrap">2026/11/21</td><td><span class="row" style="gap:6px"><i style="width:7px;height:7px;border-radius:50%;background:var(--green)"></i>友だち</span></td><td><span class="badge b-green">承認 1</span></td><td class="right"><b class="num-blue">500</b><span class="t-sub">&nbsp;</span></td><td class="nowrap">2026/11/29</td><td><div class="actions" style="justify-content:flex-end"></div></td></tr>
-<tr class="p-sub" data-sub="5" hidden><td></td><td colspan="11"><div class="p-cvs"><table class="tbl"><thead><tr><th>成果ID</th><th>CV日</th><th>キャンペーン</th><th>CV金額</th><th>ステータス</th><th>ポイント</th><th class="right">操作</th></tr></thead><tbody><tr><td><b class="mono">ORD-865</b></td><td>2026/11/29 20:03</td><td>ブラックフライデー</td><td><b>7,200円</b></td><td><span class="badge b-green">承認</span><span class="t-sub">付与済み</span></td><td><span class="num-green">+500</span></td><td></td></tr></tbody></table></div></td></tr>
-<tr class="p-row" data-status="Done" data-p="6"><td style="width:40px"></td><td><button type="button" class="p-tg" aria-expanded="false" aria-label="成果を表示" data-tg="6"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></td><td>12月のメールマガジン</td><td class="mono nowrap"><a href="member-detail.html" style="color:inherit">P-01090</a></td><td><a class="person" href="member-detail.html" style="color:inherit"><span class="avatar av-green">RY</span><b>Ryo</b></a></td><td>冬の特別キャンペーン</td><td class="nowrap">2026/12/02</td><td><span class="row" style="gap:6px"><i style="width:7px;height:7px;border-radius:50%;background:var(--red)"></i>OAブロック</span></td><td><span class="badge b-green">承認 1</span></td><td class="right"><b class="num-blue">500</b><span class="t-sub">&nbsp;</span></td><td class="nowrap">2026/12/04</td><td><div class="actions" style="justify-content:flex-end"></div></td></tr>
-<tr class="p-sub" data-sub="6" hidden><td></td><td colspan="11"><div class="p-cvs"><table class="tbl"><thead><tr><th>成果ID</th><th>CV日</th><th>キャンペーン</th><th>CV金額</th><th>ステータス</th><th>ポイント</th><th class="right">操作</th></tr></thead><tbody><tr><td><b class="mono">ORD-841</b></td><td>2026/12/04 10:10</td><td>冬の特別キャンペーン</td><td><b>11,000円</b></td><td><span class="badge b-green">承認</span><span class="t-sub"><span class="num-red">LINE通知失敗</span></span></td><td><span class="num-green">+500</span></td><td></td></tr></tbody></table></div></td></tr>
-<tr class="p-row" data-status="NoCV" data-p="7"><td style="width:40px"></td><td><button type="button" class="p-tg" aria-expanded="false" aria-label="成果を表示" data-tg="7" disabled><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></td><td>Hana Beauty</td><td class="mono nowrap"><a href="member-detail.html" style="color:inherit">P-01088</a></td><td><a class="person" href="member-detail.html" style="color:inherit"><span class="avatar av-pink">HI</span><b>Hiro</b></a></td><td>冬の特別キャンペーン</td><td class="nowrap">2026/12/09</td><td><span class="row" style="gap:6px"><i style="width:7px;height:7px;border-radius:50%;background:var(--green)"></i>友だち</span></td><td><span class="muted">購入なし</span></td><td class="right"><b class="num-blue">0</b><span class="t-sub">&nbsp;</span></td><td class="nowrap">—</td><td><div class="actions" style="justify-content:flex-end"></div></td></tr>
-</tbody></table></div></section>
-<p class="hint mt-16">1,140人中 8人を表示（モック）。購入がない参加者も表示します。参加者名をクリックすると、参加者詳細（LINE通知・ウォレット）を開けます。</p>
-<script>document.querySelectorAll('.p-tg').forEach(function(b){b.addEventListener('click',function(){var r=document.querySelector('[data-sub="'+b.getAttribute('data-tg')+'"]');if(!r)return;var o=r.hidden;r.hidden=!o;b.setAttribute('aria-expanded',o?'true':'false');b.closest('tr').classList.toggle('open',o);});});
+  <head>
+    <script src="../auth.js"></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>成果確認 · CV Boost ビジネス</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../shared/css/app.css">
+    <link rel="stylesheet" href="assets/css/advertiser.css">
+    <script>try{if(localStorage.getItem('cvb-collapsed')==='1')document.documentElement.classList.add('collapsed')}catch(e){}</script>
+  </head>
+  <body class="app detail">
+    <div class="shell">
+      <aside class="sidebar">
+        <div class="sb-top">
+          <a class="logo" href="campaigns.html"><span class="logo-mark"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/><path d="M5 3v4"/><path d="M19 17v4"/><path d="M3 5h4"/><path d="M17 19h4"/></svg></span><span class="logo-txt">CV Boost</span></a>
+          <button type="button" class="sb-toggle" data-collapse title="サイドバーを折りたたむ" aria-label="サイドバーの切り替え"><svg class="i i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18"/><path d="m16 15-3-3 3-3"/></svg><svg class="i i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18"/><path d="m14 9 3 3-3 3"/></svg></button>
+          <span class="adv-tag">ビジネス1</span>
+        </div>
+        <nav class="sb-nav">
+          <div class="nav-group">
+            <p class="nav-label">メニュー</p>
+            <ul>
+              <li><a href="campaigns.html" class="nav-a" title="キャンペーン"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg><span>キャンペーン</span></a></li>
+              <li><a href="results.html" class="nav-a on" title="成果確認" aria-current="page"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg><span>成果確認</span></a></li>
+              <li><a href="line-messages.html" class="nav-a" title="LINE設定"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span>LINE設定</span></a></li>
+              <li><a href="profile.html" class="nav-a" title="アカウント設定"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg><span>アカウント設定</span></a></li>
+            </ul>
+          </div>
+        </nav>
+        <div class="sb-user">
+          <a class="sb-me" href="profile.html" title="プロフィール"><span class="avatar av-blue ">管</span><span class="sb-me-txt"><b>ビジネス管理者</b><small>admin@advertiser1.jp</small></span></a>
+          <button type="button" class="btn btn-soft btn-sm sb-logout" data-open="m-logout"><span>ログアウト</span></button>
+          <button type="button" class="ibtn ibtn-ghost sb-logout-ico" data-open="m-logout" title="ログアウト" aria-label="ログアウト"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></button>
+        </div>
+      </aside>
+      <div class="main">
+        <header class="topbar">
+          <div class="tb-title">
+            <h1>成果確認</h1>
+          </div>
+          <div class="tb-actions"><button type="button" class="btn btn-outline" data-toast="t-export"><span>CSV出力</span></button></div>
+        </header>
+        <nav class="pgtabs" aria-label="サブメニュー"><a href="results.html" class="on" aria-current="page">参加者別の成果</a><a href="billing.html">ご利用金額</a></nav>
+        <main class="content">
+          <dl class="kpis" style="grid-template-columns:repeat(4,1fr);margin-bottom:20px">
+            <div class="kpi">
+              <dt>参加者</dt>
+              <dd>1,140</dd>
+              <p class="delta">購入あり 168人 · 購入なし 972人</p>
+            </div>
+            <div class="kpi">
+              <dt>承認待ちのある参加者</dt>
+              <dd style="color:var(--amber)">31人</dd>
+              <p class="delta">未確定CV 38件 · 19,000 pt 保留</p>
+            </div>
+            <div class="kpi">
+              <dt>ポイントを受け取った参加者</dt>
+              <dd>152人</dd>
+              <p class="delta">承認CV 160件</p>
+            </div>
+            <div class="kpi">
+              <dt>付与ポイント</dt>
+              <dd>80,000</dd>
+              <p class="delta">= 160 CV × 500 pt</p>
+            </div>
+          </dl>
+          <section class="card" data-table data-bulk="bulk-none">
+            <div class="card-head" style="align-items:center">
+              <div>
+                <h2>参加者別の成果</h2>
+                <p class="card-sub">参加者ごとに、購入（CV）の状況と受け取ったポイントを表示します。行を開くと成果の明細を確認・承認できます。</p>
+              </div>
+              <div class="card-actions"><button type="button" class="btn btn-outline" data-open="m-import-cv"><span>CSV取り込み</span></button><button type="button" class="btn btn-primary" data-open="m-approve" data-bulk-approve><span>CV承認</span></button></div>
+            </div>
+            <div class="toolbar">
+              <div class="input has-ico search"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></span><input type="search" placeholder="LINE名・参加者ID・成果IDで検索" data-search></div>
+              <label class="select">
+              <select>
+                <option>キャンペーン：すべて</option>
+                <option>冬の特別キャンペーン（C001）</option>
+                <option>ブラックフライデー（C003）</option>
+              </select>
+              <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label>
+              <label class="select">
+              <select>
+                <option>媒体：すべて</option>
+                <option>Hana Beauty</option>
+                <option>Mommy Review</option>
+                <option>Tokyo Deals</option>
+                <option>Instagram @abc</option>
+                <option>12月のメールマガジン</option>
+              </select>
+              <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label>
+              <label class="select">
+              <select data-filter>
+                <option value="All">状況：すべて</option>
+                <option value="Pending">承認待ちあり</option>
+                <option value="Done">承認・却下済み</option>
+                <option value="NoCV">購入なし</option>
+              </select>
+              <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label>
+            </div>
+            <div class="table-wrap">
+              <table class="tbl p-tbl">
+                <thead>
+                  <tr>
+                    <th><input type="checkbox" data-check-all aria-label="すべて選択"></th>
+                    <th></th>
+                    <th>媒体</th>
+                    <th>参加者ID</th>
+                    <th>LINE名</th>
+                    <th>キャンペーン</th>
+                    <th>参加日</th>
+                    <th>OA友だち</th>
+                    <th>成果</th>
+                    <th class="right">ポイント</th>
+                    <th>最終購入日</th>
+                    <th class="right">操作</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr class="p-row" data-status="Pending" data-p="0">
+                    <td style="width:40px"><input type="checkbox" aria-label="佐藤 健太を選択" checked></td>
+                    <td><button type="button" class="p-tg" aria-expanded="false" aria-label="成果を表示" data-tg="0"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></td>
+                    <td>Hana Beauty</td>
+                    <td class="mono nowrap"><a href="member-detail.html" style="color:inherit">P-01137</a></td>
+                    <td><a class="person" href="member-detail.html" style="color:inherit"><span class="avatar av-blue">佐</span><b>佐藤 健太</b></a></td>
+                    <td>冬の特別キャンペーン</td>
+                    <td class="nowrap">2026/12/01</td>
+                    <td><span class="row" style="gap:6px"><i style="width:7px;height:7px;border-radius:50%;background:var(--green)"></i>友だち</span></td>
+                    <td><span class="badge b-amber">未確定 2</span> <span class="badge b-green">承認 1</span></td>
+                    <td class="right"><b class="num-blue">500</b><span class="t-sub">保留 1,000</span></td>
+                    <td class="nowrap">2026/12/12</td>
+                    <td>
+                      <div class="actions" style="justify-content:flex-end"><button type="button" class="btn btn-white btn-sm" style="color:var(--green);border-color:var(--green-line)" data-open="m-approve" data-ids="ORD-889,ORD-880"><span>一括承認（2）</span></button></div>
+                    </td>
+                  </tr>
+                  <tr class="p-sub" data-sub="0" hidden>
+                    <td></td>
+                    <td colspan="11">
+                      <div class="p-cvs">
+                        <table class="tbl">
+                          <thead>
+                            <tr>
+                              <th>成果ID</th>
+                              <th>CV日</th>
+                              <th>キャンペーン</th>
+                              <th>CV金額</th>
+                              <th>ステータス</th>
+                              <th>ポイント</th>
+                              <th class="right">操作</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td><b class="mono">ORD-889</b></td>
+                              <td>2026/12/12 20:41</td>
+                              <td>冬の特別キャンペーン</td>
+                              <td><b>3,980円</b></td>
+                              <td><span class="badge b-amber">未確定</span><span class="t-sub">確定期限 2027/01/26</span></td>
+                              <td><span class="muted">500 · 保留</span></td>
+                              <td>
+                                <div class="actions"><button type="button" class="btn btn-white btn-sm" style="color:var(--green);border-color:var(--green-line)" data-open="m-approve" data-ids="ORD-889"><span>承認</span></button><button type="button" class="btn btn-white btn-sm" style="color:var(--red);border-color:var(--red-line)" data-open="m-reject-cv"><span>却下</span></button></div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td><b class="mono">ORD-880</b></td>
+                              <td>2026/12/11 09:12</td>
+                              <td>冬の特別キャンペーン</td>
+                              <td><b>8,100円</b></td>
+                              <td><span class="badge b-amber">未確定</span><span class="t-sub">確定期限 2027/01/25</span></td>
+                              <td><span class="muted">500 · 保留</span></td>
+                              <td>
+                                <div class="actions"><button type="button" class="btn btn-white btn-sm" style="color:var(--green);border-color:var(--green-line)" data-open="m-approve" data-ids="ORD-880"><span>承認</span></button><button type="button" class="btn btn-white btn-sm" style="color:var(--red);border-color:var(--red-line)" data-open="m-reject-cv"><span>却下</span></button></div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td><b class="mono">ORD-871</b></td>
+                              <td>2026/12/11 22:15</td>
+                              <td>冬の特別キャンペーン</td>
+                              <td><b>9,900円</b></td>
+                              <td><span class="badge b-green">承認</span><span class="t-sub">付与済み</span></td>
+                              <td><span class="num-green">+500</span></td>
+                              <td></td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr class="p-row" data-status="Pending" data-p="1">
+                    <td style="width:40px"><input type="checkbox" aria-label="Thu Hàを選択" checked></td>
+                    <td><button type="button" class="p-tg" aria-expanded="false" aria-label="成果を表示" data-tg="1"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></td>
+                    <td>Hana Beauty</td>
+                    <td class="mono nowrap"><a href="member-detail.html" style="color:inherit">P-01138</a></td>
+                    <td><a class="person" href="member-detail.html" style="color:inherit"><span class="avatar av-pink">T</span><b>Thu Hà</b></a></td>
+                    <td>冬の特別キャンペーン</td>
+                    <td class="nowrap">2026/12/05</td>
+                    <td><span class="row" style="gap:6px"><i style="width:7px;height:7px;border-radius:50%;background:var(--green)"></i>友だち</span></td>
+                    <td><span class="badge b-amber">未確定 1</span> <span class="badge b-green">承認 1</span></td>
+                    <td class="right"><b class="num-blue">500</b><span class="t-sub">保留 500</span></td>
+                    <td class="nowrap">2026/12/12</td>
+                    <td>
+                      <div class="actions" style="justify-content:flex-end"><button type="button" class="btn btn-white btn-sm" style="color:var(--green);border-color:var(--green-line)" data-open="m-approve" data-ids="ORD-886"><span>一括承認（1）</span></button></div>
+                    </td>
+                  </tr>
+                  <tr class="p-sub" data-sub="1" hidden>
+                    <td></td>
+                    <td colspan="11">
+                      <div class="p-cvs">
+                        <table class="tbl">
+                          <thead>
+                            <tr>
+                              <th>成果ID</th>
+                              <th>CV日</th>
+                              <th>キャンペーン</th>
+                              <th>CV金額</th>
+                              <th>ステータス</th>
+                              <th>ポイント</th>
+                              <th class="right">操作</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td><b class="mono">ORD-886</b></td>
+                              <td>2026/12/12 20:40</td>
+                              <td>冬の特別キャンペーン</td>
+                              <td><b>12,800円</b></td>
+                              <td><span class="badge b-amber">未確定</span><span class="t-sub">確定期限 2027/01/26</span></td>
+                              <td><span class="muted">500 · 保留</span></td>
+                              <td>
+                                <div class="actions"><button type="button" class="btn btn-white btn-sm" style="color:var(--green);border-color:var(--green-line)" data-open="m-approve" data-ids="ORD-886"><span>承認</span></button><button type="button" class="btn btn-white btn-sm" style="color:var(--red);border-color:var(--red-line)" data-open="m-reject-cv"><span>却下</span></button></div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td><b class="mono">ORD-862</b></td>
+                              <td>2026/12/10 11:30</td>
+                              <td>冬の特別キャンペーン</td>
+                              <td><b>6,900円</b></td>
+                              <td><span class="badge b-green">承認</span><span class="t-sub">付与済み</span></td>
+                              <td><span class="num-green">+500</span></td>
+                              <td></td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr class="p-row" data-status="Pending" data-p="2">
+                    <td style="width:40px"><input type="checkbox" aria-label="Lanを選択"></td>
+                    <td><button type="button" class="p-tg" aria-expanded="false" aria-label="成果を表示" data-tg="2"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></td>
+                    <td>Mommy Review</td>
+                    <td class="mono nowrap"><a href="member-detail.html" style="color:inherit">P-01120</a></td>
+                    <td><a class="person" href="member-detail.html" style="color:inherit"><span class="avatar av-green">LA</span><b>Lan</b></a></td>
+                    <td>冬の特別キャンペーン</td>
+                    <td class="nowrap">2026/12/03</td>
+                    <td><span class="row" style="gap:6px"><i style="width:7px;height:7px;border-radius:50%;background:var(--green)"></i>友だち</span></td>
+                    <td><span class="badge b-amber">未確定 1</span></td>
+                    <td class="right"><b class="num-blue">0</b><span class="t-sub">保留 500</span></td>
+                    <td class="nowrap">2026/12/12</td>
+                    <td>
+                      <div class="actions" style="justify-content:flex-end"><button type="button" class="btn btn-white btn-sm" style="color:var(--green);border-color:var(--green-line)" data-open="m-approve" data-ids="ORD-887"><span>一括承認（1）</span></button></div>
+                    </td>
+                  </tr>
+                  <tr class="p-sub" data-sub="2" hidden>
+                    <td></td>
+                    <td colspan="11">
+                      <div class="p-cvs">
+                        <table class="tbl">
+                          <thead>
+                            <tr>
+                              <th>成果ID</th>
+                              <th>CV日</th>
+                              <th>キャンペーン</th>
+                              <th>CV金額</th>
+                              <th>ステータス</th>
+                              <th>ポイント</th>
+                              <th class="right">操作</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td><b class="mono">ORD-887</b></td>
+                              <td>2026/12/12 18:02</td>
+                              <td>冬の特別キャンペーン</td>
+                              <td><b>5,400円</b></td>
+                              <td><span class="badge b-amber">未確定</span><span class="t-sub">確定期限 2027/01/26</span></td>
+                              <td><span class="muted">500 · 保留</span></td>
+                              <td>
+                                <div class="actions"><button type="button" class="btn btn-white btn-sm" style="color:var(--green);border-color:var(--green-line)" data-open="m-approve" data-ids="ORD-887"><span>承認</span></button><button type="button" class="btn btn-white btn-sm" style="color:var(--red);border-color:var(--red-line)" data-open="m-reject-cv"><span>却下</span></button></div>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr class="p-row" data-status="Pending" data-p="3">
+                    <td style="width:40px"><input type="checkbox" aria-label="Kentaを選択"></td>
+                    <td><button type="button" class="p-tg" aria-expanded="false" aria-label="成果を表示" data-tg="3"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></td>
+                    <td>Instagram @abc</td>
+                    <td class="mono nowrap"><a href="member-detail.html" style="color:inherit">P-01102</a></td>
+                    <td><a class="person" href="member-detail.html" style="color:inherit"><span class="avatar av-amber">KE</span><b>Kenta</b></a></td>
+                    <td>ブラックフライデー</td>
+                    <td class="nowrap">2026/11/22</td>
+                    <td><span class="row" style="gap:6px"><i style="width:7px;height:7px;border-radius:50%;background:var(--muted)"></i>友だち未登録</span></td>
+                    <td><span class="badge b-amber">未確定 1</span></td>
+                    <td class="right"><b class="num-blue">0</b><span class="t-sub">保留 500</span></td>
+                    <td class="nowrap">2026/11/28</td>
+                    <td>
+                      <div class="actions" style="justify-content:flex-end"><button type="button" class="btn btn-white btn-sm" style="color:var(--green);border-color:var(--green-line)" data-open="m-approve" data-ids="ORD-878"><span>一括承認（1）</span></button></div>
+                    </td>
+                  </tr>
+                  <tr class="p-sub" data-sub="3" hidden>
+                    <td></td>
+                    <td colspan="11">
+                      <div class="p-cvs">
+                        <table class="tbl">
+                          <thead>
+                            <tr>
+                              <th>成果ID</th>
+                              <th>CV日</th>
+                              <th>キャンペーン</th>
+                              <th>CV金額</th>
+                              <th>ステータス</th>
+                              <th>ポイント</th>
+                              <th class="right">操作</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td><b class="mono">ORD-878</b></td>
+                              <td>2026/11/28 09:12</td>
+                              <td>ブラックフライデー</td>
+                              <td><b>8,100円</b></td>
+                              <td><span class="badge b-amber">未確定</span><span class="t-sub">確定期限 2027/01/25</span></td>
+                              <td><span class="muted">500 · 保留</span></td>
+                              <td>
+                                <div class="actions"><button type="button" class="btn btn-white btn-sm" style="color:var(--green);border-color:var(--green-line)" data-open="m-approve" data-ids="ORD-878"><span>承認</span></button><button type="button" class="btn btn-white btn-sm" style="color:var(--red);border-color:var(--red-line)" data-open="m-reject-cv"><span>却下</span></button></div>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr class="p-row" data-status="Done" data-p="4">
+                    <td style="width:40px"></td>
+                    <td><button type="button" class="p-tg" aria-expanded="false" aria-label="成果を表示" data-tg="4"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></td>
+                    <td>Mommy Review</td>
+                    <td class="mono nowrap"><a href="member-detail.html" style="color:inherit">P-00231</a></td>
+                    <td><a class="person" href="member-detail.html" style="color:inherit"><span class="avatar av-violet">MA</span><b>Mai Anh</b></a></td>
+                    <td>冬の特別キャンペーン ほか1件</td>
+                    <td class="nowrap">2026/11/20</td>
+                    <td><span class="row" style="gap:6px"><i style="width:7px;height:7px;border-radius:50%;background:var(--green)"></i>友だち</span></td>
+                    <td><span class="badge b-green">承認 1</span> <span class="badge b-red">却下 1</span></td>
+                    <td class="right"><b class="num-blue">500</b><span class="t-sub">&nbsp;</span></td>
+                    <td class="nowrap">2026/12/08</td>
+                    <td>
+                      <div class="actions" style="justify-content:flex-end"></div>
+                    </td>
+                  </tr>
+                  <tr class="p-sub" data-sub="4" hidden>
+                    <td></td>
+                    <td colspan="11">
+                      <div class="p-cvs">
+                        <table class="tbl">
+                          <thead>
+                            <tr>
+                              <th>成果ID</th>
+                              <th>CV日</th>
+                              <th>キャンペーン</th>
+                              <th>CV金額</th>
+                              <th>ステータス</th>
+                              <th>ポイント</th>
+                              <th class="right">操作</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td><b class="mono">ORD-850</b></td>
+                              <td>2026/12/08 14:22</td>
+                              <td>冬の特別キャンペーン</td>
+                              <td><b>4,400円</b></td>
+                              <td><span class="badge b-red">却下</span><span class="t-sub">理由：注文キャンセル</span></td>
+                              <td><span class="muted">—</span></td>
+                              <td></td>
+                            </tr>
+                            <tr>
+                              <td><b class="mono">ORD-848</b></td>
+                              <td>2026/11/27 21:04</td>
+                              <td>ブラックフライデー</td>
+                              <td><b>16,900円</b></td>
+                              <td><span class="badge b-green">承認</span><span class="t-sub">付与済み</span></td>
+                              <td><span class="num-green">+500</span></td>
+                              <td></td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr class="p-row" data-status="Done" data-p="5">
+                    <td style="width:40px"></td>
+                    <td><button type="button" class="p-tg" aria-expanded="false" aria-label="成果を表示" data-tg="5"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></td>
+                    <td>Tokyo Deals</td>
+                    <td class="mono nowrap"><a href="member-detail.html" style="color:inherit">P-01136</a></td>
+                    <td><a class="person" href="member-detail.html" style="color:inherit"><span class="avatar av-blue">YU</span><b>Yuki</b></a></td>
+                    <td>ブラックフライデー</td>
+                    <td class="nowrap">2026/11/21</td>
+                    <td><span class="row" style="gap:6px"><i style="width:7px;height:7px;border-radius:50%;background:var(--green)"></i>友だち</span></td>
+                    <td><span class="badge b-green">承認 1</span></td>
+                    <td class="right"><b class="num-blue">500</b><span class="t-sub">&nbsp;</span></td>
+                    <td class="nowrap">2026/11/29</td>
+                    <td>
+                      <div class="actions" style="justify-content:flex-end"></div>
+                    </td>
+                  </tr>
+                  <tr class="p-sub" data-sub="5" hidden>
+                    <td></td>
+                    <td colspan="11">
+                      <div class="p-cvs">
+                        <table class="tbl">
+                          <thead>
+                            <tr>
+                              <th>成果ID</th>
+                              <th>CV日</th>
+                              <th>キャンペーン</th>
+                              <th>CV金額</th>
+                              <th>ステータス</th>
+                              <th>ポイント</th>
+                              <th class="right">操作</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td><b class="mono">ORD-865</b></td>
+                              <td>2026/11/29 20:03</td>
+                              <td>ブラックフライデー</td>
+                              <td><b>7,200円</b></td>
+                              <td><span class="badge b-green">承認</span><span class="t-sub">付与済み</span></td>
+                              <td><span class="num-green">+500</span></td>
+                              <td></td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr class="p-row" data-status="Done" data-p="6">
+                    <td style="width:40px"></td>
+                    <td><button type="button" class="p-tg" aria-expanded="false" aria-label="成果を表示" data-tg="6"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></td>
+                    <td>12月のメールマガジン</td>
+                    <td class="mono nowrap"><a href="member-detail.html" style="color:inherit">P-01090</a></td>
+                    <td><a class="person" href="member-detail.html" style="color:inherit"><span class="avatar av-green">RY</span><b>Ryo</b></a></td>
+                    <td>冬の特別キャンペーン</td>
+                    <td class="nowrap">2026/12/02</td>
+                    <td><span class="row" style="gap:6px"><i style="width:7px;height:7px;border-radius:50%;background:var(--red)"></i>OAブロック</span></td>
+                    <td><span class="badge b-green">承認 1</span></td>
+                    <td class="right"><b class="num-blue">500</b><span class="t-sub">&nbsp;</span></td>
+                    <td class="nowrap">2026/12/04</td>
+                    <td>
+                      <div class="actions" style="justify-content:flex-end"></div>
+                    </td>
+                  </tr>
+                  <tr class="p-sub" data-sub="6" hidden>
+                    <td></td>
+                    <td colspan="11">
+                      <div class="p-cvs">
+                        <table class="tbl">
+                          <thead>
+                            <tr>
+                              <th>成果ID</th>
+                              <th>CV日</th>
+                              <th>キャンペーン</th>
+                              <th>CV金額</th>
+                              <th>ステータス</th>
+                              <th>ポイント</th>
+                              <th class="right">操作</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td><b class="mono">ORD-841</b></td>
+                              <td>2026/12/04 10:10</td>
+                              <td>冬の特別キャンペーン</td>
+                              <td><b>11,000円</b></td>
+                              <td><span class="badge b-green">承認</span><span class="t-sub"><span class="num-red">LINE通知失敗</span></span></td>
+                              <td><span class="num-green">+500</span></td>
+                              <td></td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr class="p-row" data-status="NoCV" data-p="7">
+                    <td style="width:40px"></td>
+                    <td><button type="button" class="p-tg" aria-expanded="false" aria-label="成果を表示" data-tg="7" disabled><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button></td>
+                    <td>Hana Beauty</td>
+                    <td class="mono nowrap"><a href="member-detail.html" style="color:inherit">P-01088</a></td>
+                    <td><a class="person" href="member-detail.html" style="color:inherit"><span class="avatar av-pink">HI</span><b>Hiro</b></a></td>
+                    <td>冬の特別キャンペーン</td>
+                    <td class="nowrap">2026/12/09</td>
+                    <td><span class="row" style="gap:6px"><i style="width:7px;height:7px;border-radius:50%;background:var(--green)"></i>友だち</span></td>
+                    <td><span class="muted">購入なし</span></td>
+                    <td class="right"><b class="num-blue">0</b><span class="t-sub">&nbsp;</span></td>
+                    <td class="nowrap">—</td>
+                    <td>
+                      <div class="actions" style="justify-content:flex-end"></div>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+          <p class="hint mt-16">1,140人中 8人を表示（モック）。購入がない参加者も表示します。参加者名をクリックすると、参加者詳細（LINE通知・ウォレット）を開けます。</p>
+          <script>document.querySelectorAll('.p-tg').forEach(function(b){b.addEventListener('click',function(){var r=document.querySelector('[data-sub="'+b.getAttribute('data-tg')+'"]');if(!r)return;var o=r.hidden;r.hidden=!o;b.setAttribute('aria-expanded',o?'true':'false');b.closest('tr').classList.toggle('open',o);});});
 var f=document.querySelector('[data-tg="0"]');if(f)f.click();</script>
-</main></div></div><div class="modal sm" id="m-pause" role="dialog" aria-modal="true" aria-labelledby="m-pause-t" hidden><div class="m-box"><header class="m-head"><div class="m-ico m-ico-amber"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg></div><div><h3 id="m-pause-t">キャンペーン「冬の特別キャンペーン」を停止しますか？</h3></div><button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></header><div class="m-body"><p><b>ステータス：</b> <span class="badge b-green">実施中</span> → <span class="badge b-amber">停止中</span></p>
-<ul class="dots-list"><li>LPでの新規参加の受付を停止します（メディアリンク・外部リンクとも）。</li><li>参加済みの参加者のCVは、引き続き受信・確定・付与されます。</li><li>未確定CVのポイントは保留のままとなります。</li><li>終了日まではいつでも再開できます。</li></ul></div><footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><button type="button" class="btn btn-primary" data-close data-toast="t-paused" data-pause-ok><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg><span>停止</span></button></footer></div></div><div class="modal sm" id="m-budget" role="dialog" aria-modal="true" aria-labelledby="m-budget-t" hidden><div class="m-box"><header class="m-head"><div class="m-ico m-ico-blue"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M18.09 10.37A6 6 0 1 1 10.34 18"/><path d="M7 6h1v4"/><path d="m16.71 13.88.7.71-2.82 2.82"/></svg></div><div><h3 id="m-budget-t">ポイント予算を増額</h3></div><button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></header><div class="m-body"><div class="field "><div class="label-row"><label>新しい予算総額<span class="req">*</span></label></div><div class="input"><input type="text" value="600,000" placeholder="" ><span class="inp-suf">pt</span></div><p class="hint">現在 500,000 pt · 付与済み 80,000 · 保留 19,000。付与済みと保留の合計を下回る金額には設定できません。</p></div></div><footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><button type="button" class="btn btn-primary" data-close data-toast="t-budget"><span>予算を保存</span></button></footer></div></div><div class="modal " id="m-new-link" role="dialog" aria-modal="true" aria-labelledby="m-new-link-t" hidden><div class="m-box"><header class="m-head"><div><h3 id="m-new-link-t">外部リンクを作成</h3></div><button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></header><div class="m-body"><p class="muted" style="margin-top:-8px">CV Boost外のメディア・チャネル向けのリンクです。リンクは各自の連絡手段でお送りください。</p>
-<div class="field"><div class="label-row"><label>ラベル<span class="req">*</span></label><span class="counter" id="cnt-lbl">14 / 50</span></div><div class="input"><input type="text" value="Instagram @xyz" placeholder="" maxlength="50" data-count="cnt-lbl"></div><p class="hint">必須 · 50文字まで · キャンペーン内で一意</p></div>
-<div class="field"><div class="label-row"><label>メモ</label><span class="counter" id="cnt-note">34 / 200</span></div><div class="input ta"><textarea rows="2" placeholder="" maxlength="200" data-count="cnt-note">2026/12/15にストーリーを1回投稿</textarea></div><p class="hint">任意 · 200文字まで</p></div>
-<div class="alert a-grey"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><div><p>URLは作成時に自動生成されます：boost.example.com/c/C001?ref=&lt;ランダムな10文字&gt;。URLは変更されず、作成後に編集できるのはラベルとメモのみです。</p></div></div></div><footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><button type="button" class="btn btn-primary" data-close data-toast="t-link"><span>リンクを作成</span></button></footer></div></div><div class="modal sm" id="m-edit-link" role="dialog" aria-modal="true" aria-labelledby="m-edit-link-t" hidden><div class="m-box"><header class="m-head"><div><h3 id="m-edit-link-t">外部リンクを編集</h3></div><button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></header><div class="m-body"><div class="field "><div class="label-row"><label>ラベル<span class="req">*</span></label></div><div class="input"><input type="text" value="Instagram @abc" placeholder="" data-edit-label maxlength="50"></div></div><div class="field "><div class="label-row"><label>メモ</label></div><div class="input ta"><textarea rows="2" placeholder="" ></textarea></div></div>
-<p class="hint">URLは変更されません。編集できるのはラベルとメモのみです。</p></div><footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><button type="button" class="btn btn-primary" data-close data-toast="t-saved-link"><span>保存</span></button></footer></div></div><div class="modal lg" id="m-import-links" role="dialog" aria-modal="true" aria-labelledby="m-import-links-t" hidden><div class="m-box"><header class="m-head"><div class="m-ico m-ico-blue"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></svg></div><div><h3 id="m-import-links-t">CSVから外部リンクを取り込む</h3><p class="m-sub">ステップ 2 / 2 · プレビュー。有効な行のみ作成されます。</p></div><button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></header><div class="m-body"><div class="box-line row-between"><span class="row"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg><b>links_december.csv</b><span class="muted small">21行 · 列：label, note · 1回の取り込みは最大500行</span></span><button type="button" class="btn btn-link" ><span>別のファイルを選ぶ</span></button></div>
-<dl class="kpis" style="grid-template-columns:repeat(3,1fr)"><div class="kpi"><dt>有効な行</dt><dd class="num-green">17</dd></div><div class="kpi"><dt>エラー行</dt><dd class="num-red">4</dd></div><div class="kpi hl"><dt>作成予定</dt><dd class="num-blue">17リンク</dd></div></dl>
-<div class="row-between"><label class="check"><input type="checkbox" data-err-only>エラーのみ表示</label><span class="muted small">21行中 8行を表示</span></div>
-<div class="box-line" style="padding:0;overflow:hidden"><table class="tbl sm" data-imp><thead><tr><th>#</th><th>ラベル</th><th>メモ</th><th>結果</th></tr></thead><tbody><tr data-status="ok"><td>1</td><td class="">Instagram @mina</td><td>ストーリー 12/15</td><td><span class="badge b-green">有効</span></td></tr><tr data-status="ok"><td>2</td><td class="">YouTube Tanaka ch.</td><td>レビュー動画</td><td><span class="badge b-green">有効</span></td></tr><tr data-status="err"><td>3</td><td class="muted">（空欄）</td><td>ブログ記事</td><td><span class=num-red>ラベル未入力</span></td></tr><tr data-status="ok"><td>4</td><td class="">LINE VOOM @beauty</td><td>—</td><td><span class="badge b-green">有効</span></td></tr><tr data-status="err"><td>5</td><td class="">Instagram @abc</td><td>再投稿</td><td><span class=num-red>キャンペーン内でラベルが重複</span></td></tr><tr data-status="ok"><td>6</td><td class="">TikTok @hana_cosme</td><td>—</td><td><span class="badge b-green">有効</span></td></tr><tr data-status="err"><td>7</td><td class="">TikTok @hana_cosme</td><td>2回目</td><td><span class=num-red>ファイル内でラベルが重複</span></td></tr><tr data-status="err"><td>8</td><td class="">2026年冬 コスメお得情報まとめ — サイト特集ページ</td><td>—</td><td><span class=num-red>50文字超</span></td></tr></tbody></table></div></div><footer class="m-foot"><span class="left"><button type="button" class="btn btn-link" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg><span>CSVテンプレートをダウンロード</span></button></span><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><button type="button" class="btn btn-primary" data-open="m-import-done"><span>有効な17件を作成</span></button></footer></div></div><div class="modal " id="m-import-done" role="dialog" aria-modal="true" aria-labelledby="m-import-done-t" hidden><div class="m-box"><header class="m-head"><div class="m-ico m-ico-green"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg></div><div><h3 id="m-import-done-t">外部リンクを17件作成しました</h3><p class="m-sub">エラーのある4行は作成されませんでした。ファイルを修正して再度取り込んでください。</p></div><button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></header><div class="m-body"><div class="alert a-green"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><div><b>17件のリンクが「リンク」タブに追加されました</b><p>結果CSV（ラベル・メモ・URL）をダウンロードし、各メディアにお送りください。</p></div></div>
-<div><b class="small">作成されなかった行</b><ul class="err-list mt-8"><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>3行目 · ラベル未入力</li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>5行目 · キャンペーン内でラベル重複（「Instagram @abc」）</li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>7行目 · ファイル内でラベル重複（「TikTok @hana_cosme」）</li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>8行目 · ラベルが50文字超</li></ul></div></div><footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>閉じる</span></button><button type="button" class="btn btn-primary" data-close data-toast="t-export"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg><span>結果CSVをダウンロード</span></button></footer></div></div><div class="modal " id="m-reject-app" role="dialog" aria-modal="true" aria-labelledby="m-reject-app-t" hidden><div class="m-box"><header class="m-head"><div class="m-ico m-ico-red"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></div><div><h3 id="m-reject-app-t">応募を却下</h3><p class="m-sub"><span data-fill-media>Kenji Fit</span> · 冬の特別キャンペーン</p></div><button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></header><div class="m-body"><div class="field "><div class="label-row"><label>却下理由<span class="req">*</span></label></div><div class="input ta"><textarea rows="3" placeholder="" >現時点ではオーディエンスが女性向けスキンケア商品に合っていません。</textarea></div><p class="hint">この理由はメディアに表示されます。</p></div>
-<label class="check" style="align-items:flex-start"><input type="checkbox" style="margin-top:3px"><span><b>却下して再応募をブロック</b><br><span class="muted small">ブロックを解除するまで、メディアはこのキャンペーンに再応募できません。</span></span></label></div><footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><button type="button" class="btn btn-danger" data-close data-toast="t-rejected-app"><span>却下</span></button></footer></div></div><div class="modal sm" id="m-stop" role="dialog" aria-modal="true" aria-labelledby="m-stop-t" hidden><div class="m-box"><header class="m-head"><div class="m-ico m-ico-red"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/></svg></div><div><h3 id="m-stop-t"><span data-fill-media>Hana Beauty</span> との提携を停止しますか？</h3><p class="m-sub">キャンペーン：冬の特別キャンペーン</p></div><button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></header><div class="m-body"><ul class="dots-list"><li>メディアの紹介リンクは新規参加者を受け付けなくなり、LPには「このリンクは無効です」と表示されます。</li>
-<li>リンク経由で参加済みの参加者は、通常どおりクリック・購入・承認・ポイント受取ができます。</li><li>統計は保持されます。メディアは引き続きログインでき、キャンペーンは「停止」と表示されます。</li>
-<li>提携はいつでも再開でき、再承認なしで以前のリンクを再び利用できます。</li></ul></div><footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><button type="button" class="btn btn-danger" data-close data-toast="t-stopped"><span>提携を停止</span></button></footer></div></div><div class="modal sm" id="m-reason-app" role="dialog" aria-modal="true" aria-labelledby="m-reason-app-t" hidden><div class="m-box"><header class="m-head"><div><h3 id="m-reason-app-t">却下理由</h3></div><button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></header><div class="m-body"><div class="person"><span class="avatar av-red solid">DS</span><div><b>Deal Spam 24</b><small><span class="badge b-red">却下 · ブロック</span></small></div></div>
-<dl class="kv"><dt>応募日時</dt><dd>2026/12/05 02:14</dd><dt>却下日時</dt><dd>2026/12/05 09:30</dd><dt>却下者</dt><dd>ビジネス管理者</dd></dl>
-<div class="box"><p class="small muted">理由（メディアに表示）</p><p>クーポンコードを大量に転載するだけで商品レビューのないスパムチャネル。</p></div>
-<div class="alert a-amber"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/></svg><div><p>ブロック中：このメディアはこのキャンペーンに再応募できません。再応募を許可するにはブロックを解除してください。</p></div></div></div><footer class="m-foot"><button type="button" class="btn btn-white" data-close data-toast="t-unblocked"><span>ブロック解除</span></button><button type="button" class="btn btn-primary" data-close><span>閉じる</span></button></footer></div></div><div class="modal xl" id="m-participation" role="dialog" aria-modal="true" aria-labelledby="m-part-t" hidden><div class="m-box">
-<header class="m-head" style="align-items:center;padding-bottom:18px;border-bottom:1px solid var(--line)"><div><h3 id="m-part-t" style="font-size:22px">参加 P-01137</h3></div><a class="btn btn-outline" href="member-detail.html" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M20 21a8 8 0 0 0-16 0"/></svg><span>参加者を表示</span></a><button type="button" class="m-x" data-close aria-label="閉じる" style="margin-left:12px"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></header>
-<div class="m-body" style="background:#f7f8fb;padding:24px"><div class="part-grid">
-<section class="card card-pad"><div class="person" style="padding-bottom:18px;border-bottom:1px solid var(--line);margin-bottom:16px"><span class="avatar av-blue lg">佐</span><div><b style="font-size:18px">佐藤 健太</b><small style="font-size:13.5px">購入者 B-000218</small></div></div>
-<dl class="stack-sm small" style="margin:0"><div><dt class="muted">キャンペーン</dt><dd style="margin:0">冬の特別キャンペーン（C001）</dd></div><div><dt class="muted">参加日時</dt><dd style="margin:0">2026/12/11 21:30</dd></div>
-<div><dt class="muted">初回流入元</dt><dd style="margin:0">Mommy Review</dd></div><div><dt class="muted">規約同意</dt><dd style="margin:0">2026/12/11 21:30</dd></div>
-<div><dt class="muted">OA友だち</dt><dd style="margin:0" class="row"><i style="width:7px;height:7px;border-radius:50%;background:var(--green)"></i>友だち</dd></div><div><dt class="muted">LINE通知先</dt><dd style="margin:0" class="mono">U4f2…9ab</dd></div></dl></section>
-<div class="stack">
-<dl class="kpis" style="grid-template-columns:repeat(4,1fr)"><div class="kpi" style="border:0;background:none"><dt>購入クリック</dt><dd>3</dd><p class="delta">click_id 3件</p></div><div class="kpi" style="border:0;background:none"><dt>注文</dt><dd>2</dd><p class="delta">14,100円</p></div>
-<div class="kpi" style="border:0;background:none"><dt>承認</dt><dd class="num-green">1</dd><p class="delta">1件 審査中</p></div><div class="kpi hl"><dt class="num-blue" style="font-weight:600">付与ポイント</dt><dd class="num-blue">+500</dd><p class="delta">承認注文1件につき 500 pt</p></div></dl>
-<section class="card"><div class="card-head" style="padding-bottom:12px"><div><h2>クリックと注文</h2><p class="card-sub">購入ボタンが押されるたびにclick_idを発行します。ビジネスまたはASPから報告された注文はclick_idに紐づき、承認・ポイント付与は注文単位で行います。</p></div></div>
-<table class="tbl sm"><thead><tr><th>click_id</th><th>メディア</th><th>注文</th><th>承認</th><th>ポイント</th></tr></thead><tbody>
-<tr><td><b class="mono">c_4c03aa</b><span class="t-sub">2026/12/11 21:32</span></td><td>Mommy Review</td><td><b>ORD-871</b><span class="t-sub">9,900円 · CSV</span></td><td><span class="badge b-green">承認</span></td><td class="num-green">+500 pt</td></tr>
-<tr><td><b class="mono">c_5d11f0</b><span class="t-sub">2026/12/12 19:58</span></td><td>Mommy Review</td><td><b>ORD-895</b><span class="t-sub">4,200円 · API</span></td><td><span class="badge b-amber">審査中</span></td><td class="muted">未付与</td></tr>
-<tr><td><b class="mono">c_a3e9b7</b><span class="t-sub">2026/12/13 21:40</span></td><td>Hana Beauty</td><td class="muted">注文なし</td><td>—</td><td>—</td></tr></tbody></table></section>
-<div class="alert a-blue"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><div><p>参加者は1つのキャンペーンに1回だけ参加します。メディアの成果はクリック単位で計上されます。注文 ORD-871 は Mommy Review の成果で、Hana Beauty 経由のクリックにはまだ注文がありません。</p></div></div>
-</div></div></div></div></div><div class="modal " id="m-approve" role="dialog" aria-modal="true" aria-labelledby="m-approve-t" hidden><div class="m-box"><header class="m-head"><div class="m-ico m-ico-green"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg></div><div><h3 id="m-approve-t">選択した <span data-n-global>2</span> 件のCVを承認しますか？</h3></div><button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></header><div class="m-body"><p class="muted" style="margin-top:-6px" data-approve-ids>ORD-889, ORD-887</p>
-<dl class="kpis" style="grid-template-columns:repeat(3,1fr)"><div class="kpi"><dt>参加者への付与</dt><dd style="font-size:18px">1,000 pt</dd></div><div class="kpi"><dt>予算から差し引き</dt><dd style="font-size:18px">1,000 pt</dd></div><div class="kpi"><dt>承認後の残高</dt><dd style="font-size:18px">401,000 pt</dd></div></dl>
-<ul class="dots-list"><li>対象の注文は、14日間の返品・キャンセル期間を過ぎています。</li><li>参加者には、付与ポイントとウォレット残高を記載した「承認」LINEメッセージが届きます。</li>
-<li>予算が不足している場合、CVは「予算待ち」となり、予算を増額すると自動で付与されます。</li></ul>
-<div class="alert a-amber"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg><div><p>承認後は取り消すことができません。</p></div></div></div><footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><button type="button" class="btn btn-green" data-close data-toast="t-approved-cv" data-approve-btn><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>承認</span></button></footer></div></div><div class="modal " id="m-reject-cv" role="dialog" aria-modal="true" aria-labelledby="m-reject-cv-t" hidden><div class="m-box"><header class="m-head"><div class="m-ico m-ico-red"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></div><div><h3 id="m-reject-cv-t">CV ORD-889 を却下</h3><p class="m-sub">P-01138 · Thu Hà · 12,800円 · CV日 2026/12/12</p></div><button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></header><div class="m-body"><div class="box"><p class="small muted">LPに掲載している承認条件</p><p><b>Winter Care 保湿クリーム 50mlの初回購入</b> · 支払い済み、14日以内のキャンセル・返品なし</p></div>
-<div class="field"><label>理由<span class="req">*</span></label><div class="chips"><label class="chip"><input type="radio" name="rr" value="Order cancelled" checked><span class="rdot"></span>注文キャンセル</label><label class="chip"><input type="radio" name="rr" value="Returned"><span class="rdot"></span>返品</label><label class="chip"><input type="radio" name="rr" value="Not paid"><span class="rdot"></span>未払い</label><label class="chip"><input type="radio" name="rr" value="Not a first purchase"><span class="rdot"></span>初回購入ではない</label><label class="chip"><input type="radio" name="rr" value="Other"><span class="rdot"></span>その他</label></div><div class="input ta"><textarea rows="2" placeholder="" >お客様が2026/12/14に注文をキャンセルしました。</textarea></div><p class="hint">参加者には「マイキャンペーン」と「却下」のLINEメッセージでこの理由が表示されます。</p></div>
-<div class="alert a-amber"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg><div><p>却下後は変更できません。保留中のポイント（500）は予算に戻ります。</p></div></div></div><footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><button type="button" class="btn btn-danger" data-close data-toast="t-rejected-cv"><span>CVを却下</span></button></footer></div></div><div class="modal xl" id="m-import-cv" role="dialog" aria-modal="true" aria-labelledby="m-import-cv-t" hidden><div class="m-box"><header class="m-head"><div class="m-ico m-ico-blue"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></svg></div><div><h3 id="m-import-cv-t">CSVからCVを取り込む</h3><p class="m-sub">ステップ 2 / 2 · プレビュー · 冬の特別キャンペーン（ワンストップ）</p></div><button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></header><div class="m-body"><div class="box-line row-between"><span class="row"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg><b>cv_20261213.csv</b><span class="muted small">24行 · 列：conversion_id, click_id, CV日, value, status（1/2/3、空欄 = 1）, reason</span></span><button type="button" class="btn btn-link" ><span>別のファイルを選ぶ</span></button></div>
-<dl class="kpis" style="grid-template-columns:repeat(4,1fr)"><div class="kpi"><dt>新規</dt><dd class="num-blue">12</dd></div><div class="kpi"><dt>ステータス更新</dt><dd class="num-green">5</dd></div><div class="kpi"><dt>スキップ／変更なし</dt><dd>3</dd></div><div class="kpi"><dt>エラー · 取り込み対象外</dt><dd class="num-red">4</dd></div></dl>
-<div class="box-line" style="padding:0;overflow:auto"><table class="tbl sm"><thead><tr><th>#</th><th>conversion_id</th><th>click_id</th><th>CV日</th><th>値</th><th>status</th><th>結果</th></tr></thead><tbody><tr><td>1</td><td class="mono">ORD-901</td><td class="mono">c_aa12f0</td><td>2026/12/13</td><td>4,200円</td><td>1</td><td><span style="color:var(--primary)">新規 · 未確定</span></td></tr><tr><td>2</td><td class="mono">ORD-889</td><td class="mono">c_8f2a1d</td><td>2026/12/12</td><td>12,800円</td><td>2</td><td><span style="color:var(--green)">ステータス更新 · 承認</span></td></tr><tr><td>3</td><td class="mono">ORD-871</td><td class="mono">c_4c03aa</td><td>2026/12/11</td><td>9,900円</td><td>2</td><td><span style="color:var(--muted)">スキップ · 承認済み</span></td></tr><tr><td>4</td><td class="mono">ORD-850</td><td class="mono">c_2d7c4b</td><td>2026/12/10</td><td>3,300円</td><td>2</td><td><span style="color:var(--muted)">変更なし · CVは却下済みのため記録のみ（運営に報告）</span></td></tr><tr><td>5</td><td class="mono">ORD-902</td><td class="mono">（空欄）</td><td>2026/12/13</td><td>5,500円</td><td>1</td><td><span style="color:var(--red)">エラー · click_id が無効</span></td></tr><tr><td>6</td><td class="mono">ORD-903</td><td class="mono">c_x91b2e</td><td>2026/12/13</td><td>2,900円</td><td>1</td><td><span style="color:var(--red)">エラー · 別キャンペーンのclick_id</span></td></tr><tr><td>7</td><td class="mono">ORD-760</td><td class="mono">c_0f0f31</td><td>2026/10/20</td><td>6,100円</td><td>1</td><td><span style="color:var(--red)">エラー · CVが計測期間外</span></td></tr><tr><td>8</td><td class="mono">ORD-880</td><td class="mono">c_5a0c9e</td><td>2026/12/11</td><td>8,100円</td><td>3 · （空欄）</td><td><span style="color:var(--red)">エラー · status = 3 の場合は理由が必須</span></td></tr></tbody></table></div>
-<p class="hint">エラー行のCVは作成されません。修正して再度取り込むと、通常どおりCVが作成されます。既存のconversion_idの場合は新しいCVを作成せず、ステータスのみ反映します。承認・却下済みのCVは変更できません。</p></div><footer class="m-foot"><span class="left"><button type="button" class="btn btn-link" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg><span>エラー一覧をダウンロード</span></button></span><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><button type="button" class="btn btn-primary" data-close data-toast="t-imported-cv"><span>17行を処理</span></button></footer></div></div><div class="modal sm" id="m-cv-reason" role="dialog" aria-modal="true" aria-labelledby="m-cv-reason-t" hidden><div class="m-box"><header class="m-head"><div><h3 id="m-cv-reason-t">CVの却下理由</h3></div><button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></header><div class="m-body"><div class="row"><b>ORD-850</b><span class="badge b-red">却下</span></div>
-<dl class="kv"><dt>参加者</dt><dd>P-01135 · Minh</dd><dt>CV日</dt><dd>2026/12/10 13:47</dd><dt>却下日時</dt><dd>2026/12/14 10:05</dd><dt>却下者</dt><dd>ビジネス管理者（成果確認画面）</dd></dl>
-<div class="box"><p class="small muted">理由</p><p>14日以内に注文がキャンセルされました。</p></div></div><footer class="m-foot"><button type="button" class="btn btn-primary" data-close><span>閉じる</span></button></footer></div></div><div class="sp-backdrop" id="sp-bd" hidden></div>
-<aside class="side-panel" id="sp-media" role="dialog" aria-modal="true" aria-labelledby="sp-media-t" hidden>
-<header class="sp-head"><span class="avatar av-violet solid">KF</span><div class="grow"><h3 id="sp-media-t" data-sp-name>Kenji Fit</h3><p class="muted small">インフルエンサー · 2回目の応募 · 2026/12/12</p></div><button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></header>
-<div class="sp-body"><div><p class="small" style="font-weight:600;color:var(--muted);margin-bottom:8px">プロフィール（メディアが随時更新）</p>
-<dl class="kv"><dt>チャネル</dt><dd><a href="#" onclick="return false">instagram.com/kenjifit</a></dd><dt>フォロワー</dt><dd>38,200</dd><dt>テーマ</dt><dd>フィットネス、メンズスキンケア</dd><dt>自己紹介</dt><dd style="font-weight:400">体を鍛える男性向けにスキンケア商品をレビュー、週3回投稿。</dd></dl></div>
-<div><p class="small" style="font-weight:600;color:var(--muted);margin-bottom:12px">応募履歴（メディアと同じタイムライン）</p><ul class="timeline"><li class="amber"><b>再応募（2回目）</b><time>2026/12/12 09:05</time><p class=muted>チャネルに保湿クリームのレビューを2件追加しました。</p></li><li class="r"><b>却下</b><time>2026/12/06 15:30</time><p class=muted>理由：チャネルにまだコスメ・スキンケアのレビューがありません。</p></li><li class="m"><b>応募（1回目）</b><time>2026/12/05 20:10</time></li></ul></div></div>
-<footer class="sp-foot"><button type="button" class="btn btn-white" data-open="m-reject-app"><span>却下</span></button><button type="button" class="btn btn-primary" data-close data-toast="t-approved-app"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>承認して紹介リンクを作成</span></button></footer></aside><div class="toast t-blue" id="t-paused" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg><div><b>キャンペーンを停止しました</b><p>「冬の特別キャンペーン」の新規参加の受付を停止しました。2026/12/31まではいつでも再開できます。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-green" id="t-resumed" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 14 9-14 9V3z"/></svg><div><b>キャンペーンを再開しました</b><p>「冬の特別キャンペーン」の新規参加の受付を再開しました。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-green" id="t-budget" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><div><b>予算を増額しました</b><p>ポイント予算総額が 600,000 pt になりました。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-green" id="t-link" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg><div><b>外部リンクを作成しました</b><p>Instagram @xyz · boost.example.com/c/C001?ref=Vw3kP9qLs2</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-green" id="t-saved-link" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><div><b>リンクを更新しました</b><p>ラベルとメモを保存しました。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-blue" id="t-export" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg><div><b>CSVをダウンロードしました</b><p>links_C001.csv（デモのため、実際のファイルは作成されません）。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-blue" id="t-copied" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="14" height="14" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><div><b>リンクをコピーしました</b><p>URL全体をクリップボードにコピーしました。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-green" id="t-approved-app" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><div><b>応募を承認しました</b><p>メディア用の紹介リンクを作成し、メディアに送信しました。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-red" id="t-rejected-app" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg><div><b>応募を却下しました</b><p>メディアは理由を確認できます。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-blue" id="t-stopped" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/></svg><div><b>提携停止</b><p>メディアの紹介リンクからの新規参加の受付を停止しました。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-green" id="t-unblocked" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><div><b>メディアのブロックを解除しました</b><p>Deal Spam 24 はこのキャンペーンに再応募できるようになりました。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-green" id="t-approved-cv" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><div><b>CVを承認しました</b><p>ポイントを付与し、参加者にLINEで通知しました。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-red" id="t-rejected-cv" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg><div><b>CVを却下しました</b><p>ORD-889 · 保留中の500ポイントは予算に戻りました。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-green" id="t-imported-cv" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><div><b>CSVを処理しました</b><p>新規CV 12件 · ステータス更新 5件 · エラー行4件は取り込まれていません。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-blue" id="t-intake" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><div><b>CV受信履歴</b><p>Sample ASP A からの最終ポストバック：2026/12/12 20:41（デモ）。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><div class="toast t-green" id="t-saved" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><div><b>変更を保存しました</b><p>「冬の特別キャンペーン」を更新しました。</p></div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><script>
+        </main>
+      </div>
+    </div>
+    <div class="modal sm" id="m-pause" role="dialog" aria-modal="true" aria-labelledby="m-pause-t" hidden>
+      <div class="m-box">
+        <header class="m-head">
+          <div class="m-ico m-ico-amber"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg></div>
+          <div>
+            <h3 id="m-pause-t">キャンペーン「冬の特別キャンペーン」を停止しますか？</h3>
+          </div>
+          <button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+        </header>
+        <div class="m-body">
+          <p><b>ステータス：</b> <span class="badge b-green">実施中</span> → <span class="badge b-amber">停止中</span></p>
+          <ul class="dots-list">
+            <li>LPでの新規参加の受付を停止します（メディアリンク・外部リンクとも）。</li>
+            <li>参加済みの参加者のCVは、引き続き受信・確定・付与されます。</li>
+            <li>未確定CVのポイントは保留のままとなります。</li>
+            <li>終了日まではいつでも再開できます。</li>
+          </ul>
+        </div>
+        <footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><button type="button" class="btn btn-primary" data-close data-toast="t-paused" data-pause-ok><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg><span>停止</span></button></footer>
+      </div>
+    </div>
+    <div class="modal sm" id="m-budget" role="dialog" aria-modal="true" aria-labelledby="m-budget-t" hidden>
+      <div class="m-box">
+        <header class="m-head">
+          <div class="m-ico m-ico-blue"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M18.09 10.37A6 6 0 1 1 10.34 18"/><path d="M7 6h1v4"/><path d="m16.71 13.88.7.71-2.82 2.82"/></svg></div>
+          <div>
+            <h3 id="m-budget-t">ポイント予算を増額</h3>
+          </div>
+          <button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+        </header>
+        <div class="m-body">
+          <div class="field ">
+            <div class="label-row"><label>新しい予算総額<span class="req">*</span></label></div>
+            <div class="input"><input type="text" value="600,000" placeholder="" ><span class="inp-suf">pt</span></div>
+            <p class="hint">現在 500,000 pt · 付与済み 80,000 · 保留 19,000。付与済みと保留の合計を下回る金額には設定できません。</p>
+          </div>
+        </div>
+        <footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><button type="button" class="btn btn-primary" data-close data-toast="t-budget"><span>予算を保存</span></button></footer>
+      </div>
+    </div>
+    <div class="modal " id="m-new-link" role="dialog" aria-modal="true" aria-labelledby="m-new-link-t" hidden>
+      <div class="m-box">
+        <header class="m-head">
+          <div>
+            <h3 id="m-new-link-t">外部リンクを作成</h3>
+          </div>
+          <button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+        </header>
+        <div class="m-body">
+          <p class="muted" style="margin-top:-8px">CV Boost外のメディア・チャネル向けのリンクです。リンクは各自の連絡手段でお送りください。</p>
+          <div class="field">
+            <div class="label-row"><label>ラベル<span class="req">*</span></label><span class="counter" id="cnt-lbl">14 / 50</span></div>
+            <div class="input"><input type="text" value="Instagram @xyz" placeholder="" maxlength="50" data-count="cnt-lbl"></div>
+            <p class="hint">必須 · 50文字まで · キャンペーン内で一意</p>
+          </div>
+          <div class="field">
+            <div class="label-row"><label>メモ</label><span class="counter" id="cnt-note">34 / 200</span></div>
+            <div class="input ta"><textarea rows="2" placeholder="" maxlength="200" data-count="cnt-note">2026/12/15にストーリーを1回投稿</textarea></div>
+            <p class="hint">任意 · 200文字まで</p>
+          </div>
+          <div class="alert a-grey"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+            <div>
+              <p>URLは作成時に自動生成されます：boost.example.com/c/C001?ref=&lt;ランダムな10文字&gt;。URLは変更されず、作成後に編集できるのはラベルとメモのみです。</p>
+            </div>
+          </div>
+        </div>
+        <footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><button type="button" class="btn btn-primary" data-close data-toast="t-link"><span>リンクを作成</span></button></footer>
+      </div>
+    </div>
+    <div class="modal sm" id="m-edit-link" role="dialog" aria-modal="true" aria-labelledby="m-edit-link-t" hidden>
+      <div class="m-box">
+        <header class="m-head">
+          <div>
+            <h3 id="m-edit-link-t">外部リンクを編集</h3>
+          </div>
+          <button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+        </header>
+        <div class="m-body">
+          <div class="field ">
+            <div class="label-row"><label>ラベル<span class="req">*</span></label></div>
+            <div class="input"><input type="text" value="Instagram @abc" placeholder="" data-edit-label maxlength="50"></div>
+          </div>
+          <div class="field ">
+            <div class="label-row"><label>メモ</label></div>
+            <div class="input ta"><textarea rows="2" placeholder="" ></textarea></div>
+          </div>
+          <p class="hint">URLは変更されません。編集できるのはラベルとメモのみです。</p>
+        </div>
+        <footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><button type="button" class="btn btn-primary" data-close data-toast="t-saved-link"><span>保存</span></button></footer>
+      </div>
+    </div>
+    <div class="modal lg" id="m-import-links" role="dialog" aria-modal="true" aria-labelledby="m-import-links-t" hidden>
+      <div class="m-box">
+        <header class="m-head">
+          <div class="m-ico m-ico-blue"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></svg></div>
+          <div>
+            <h3 id="m-import-links-t">CSVから外部リンクを取り込む</h3>
+            <p class="m-sub">ステップ 2 / 2 · プレビュー。有効な行のみ作成されます。</p>
+          </div>
+          <button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+        </header>
+        <div class="m-body">
+          <div class="box-line row-between"><span class="row"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg><b>links_december.csv</b><span class="muted small">21行 · 列：label, note · 1回の取り込みは最大500行</span></span><button type="button" class="btn btn-link" ><span>別のファイルを選ぶ</span></button></div>
+          <dl class="kpis" style="grid-template-columns:repeat(3,1fr)">
+            <div class="kpi">
+              <dt>有効な行</dt>
+              <dd class="num-green">17</dd>
+            </div>
+            <div class="kpi">
+              <dt>エラー行</dt>
+              <dd class="num-red">4</dd>
+            </div>
+            <div class="kpi hl">
+              <dt>作成予定</dt>
+              <dd class="num-blue">17リンク</dd>
+            </div>
+          </dl>
+          <div class="row-between"><label class="check"><input type="checkbox" data-err-only>エラーのみ表示</label><span class="muted small">21行中 8行を表示</span></div>
+          <div class="box-line" style="padding:0;overflow:hidden">
+            <table class="tbl sm" data-imp>
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>ラベル</th>
+                  <th>メモ</th>
+                  <th>結果</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr data-status="ok">
+                  <td>1</td>
+                  <td class="">Instagram @mina</td>
+                  <td>ストーリー 12/15</td>
+                  <td><span class="badge b-green">有効</span></td>
+                </tr>
+                <tr data-status="ok">
+                  <td>2</td>
+                  <td class="">YouTube Tanaka ch.</td>
+                  <td>レビュー動画</td>
+                  <td><span class="badge b-green">有効</span></td>
+                </tr>
+                <tr data-status="err">
+                  <td>3</td>
+                  <td class="muted">（空欄）</td>
+                  <td>ブログ記事</td>
+                  <td><span class=num-red>ラベル未入力</span></td>
+                </tr>
+                <tr data-status="ok">
+                  <td>4</td>
+                  <td class="">LINE VOOM @beauty</td>
+                  <td>—</td>
+                  <td><span class="badge b-green">有効</span></td>
+                </tr>
+                <tr data-status="err">
+                  <td>5</td>
+                  <td class="">Instagram @abc</td>
+                  <td>再投稿</td>
+                  <td><span class=num-red>キャンペーン内でラベルが重複</span></td>
+                </tr>
+                <tr data-status="ok">
+                  <td>6</td>
+                  <td class="">TikTok @hana_cosme</td>
+                  <td>—</td>
+                  <td><span class="badge b-green">有効</span></td>
+                </tr>
+                <tr data-status="err">
+                  <td>7</td>
+                  <td class="">TikTok @hana_cosme</td>
+                  <td>2回目</td>
+                  <td><span class=num-red>ファイル内でラベルが重複</span></td>
+                </tr>
+                <tr data-status="err">
+                  <td>8</td>
+                  <td class="">2026年冬 コスメお得情報まとめ — サイト特集ページ</td>
+                  <td>—</td>
+                  <td><span class=num-red>50文字超</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <footer class="m-foot"><span class="left"><button type="button" class="btn btn-link" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg><span>CSVテンプレートをダウンロード</span></button></span><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><button type="button" class="btn btn-primary" data-open="m-import-done"><span>有効な17件を作成</span></button></footer>
+      </div>
+    </div>
+    <div class="modal " id="m-import-done" role="dialog" aria-modal="true" aria-labelledby="m-import-done-t" hidden>
+      <div class="m-box">
+        <header class="m-head">
+          <div class="m-ico m-ico-green"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <div>
+            <h3 id="m-import-done-t">外部リンクを17件作成しました</h3>
+            <p class="m-sub">エラーのある4行は作成されませんでした。ファイルを修正して再度取り込んでください。</p>
+          </div>
+          <button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+        </header>
+        <div class="m-body">
+          <div class="alert a-green"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+            <div><b>17件のリンクが「リンク」タブに追加されました</b>
+              <p>結果CSV（ラベル・メモ・URL）をダウンロードし、各メディアにお送りください。</p>
+            </div>
+          </div>
+          <div><b class="small">作成されなかった行</b>
+            <ul class="err-list mt-8">
+              <li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>3行目 · ラベル未入力</li>
+              <li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>5行目 · キャンペーン内でラベル重複（「Instagram @abc」）</li>
+              <li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>7行目 · ファイル内でラベル重複（「TikTok @hana_cosme」）</li>
+              <li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>8行目 · ラベルが50文字超</li>
+            </ul>
+          </div>
+        </div>
+        <footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>閉じる</span></button><button type="button" class="btn btn-primary" data-close data-toast="t-export"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg><span>結果CSVをダウンロード</span></button></footer>
+      </div>
+    </div>
+    <div class="modal " id="m-reject-app" role="dialog" aria-modal="true" aria-labelledby="m-reject-app-t" hidden>
+      <div class="m-box">
+        <header class="m-head">
+          <div class="m-ico m-ico-red"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></div>
+          <div>
+            <h3 id="m-reject-app-t">応募を却下</h3>
+            <p class="m-sub"><span data-fill-media>Kenji Fit</span> · 冬の特別キャンペーン</p>
+          </div>
+          <button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+        </header>
+        <div class="m-body">
+          <div class="field ">
+            <div class="label-row"><label>却下理由<span class="req">*</span></label></div>
+            <div class="input ta"><textarea rows="3" placeholder="" >現時点ではオーディエンスが女性向けスキンケア商品に合っていません。</textarea></div>
+            <p class="hint">この理由はメディアに表示されます。</p>
+          </div>
+          <label class="check" style="align-items:flex-start"><input type="checkbox" style="margin-top:3px"><span><b>却下して再応募をブロック</b><br><span class="muted small">ブロックを解除するまで、メディアはこのキャンペーンに再応募できません。</span></span></label>
+        </div>
+        <footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><button type="button" class="btn btn-danger" data-close data-toast="t-rejected-app"><span>却下</span></button></footer>
+      </div>
+    </div>
+    <div class="modal sm" id="m-stop" role="dialog" aria-modal="true" aria-labelledby="m-stop-t" hidden>
+      <div class="m-box">
+        <header class="m-head">
+          <div class="m-ico m-ico-red"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/></svg></div>
+          <div>
+            <h3 id="m-stop-t"><span data-fill-media>Hana Beauty</span> との提携を停止しますか？</h3>
+            <p class="m-sub">キャンペーン：冬の特別キャンペーン</p>
+          </div>
+          <button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+        </header>
+        <div class="m-body">
+          <ul class="dots-list">
+            <li>メディアの紹介リンクは新規参加者を受け付けなくなり、LPには「このリンクは無効です」と表示されます。</li>
+            <li>リンク経由で参加済みの参加者は、通常どおりクリック・購入・承認・ポイント受取ができます。</li>
+            <li>統計は保持されます。メディアは引き続きログインでき、キャンペーンは「停止」と表示されます。</li>
+            <li>提携はいつでも再開でき、再承認なしで以前のリンクを再び利用できます。</li>
+          </ul>
+        </div>
+        <footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><button type="button" class="btn btn-danger" data-close data-toast="t-stopped"><span>提携を停止</span></button></footer>
+      </div>
+    </div>
+    <div class="modal sm" id="m-reason-app" role="dialog" aria-modal="true" aria-labelledby="m-reason-app-t" hidden>
+      <div class="m-box">
+        <header class="m-head">
+          <div>
+            <h3 id="m-reason-app-t">却下理由</h3>
+          </div>
+          <button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+        </header>
+        <div class="m-body">
+          <div class="person"><span class="avatar av-red solid">DS</span>
+            <div><b>Deal Spam 24</b><small><span class="badge b-red">却下 · ブロック</span></small></div>
+          </div>
+          <dl class="kv">
+            <dt>応募日時</dt>
+            <dd>2026/12/05 02:14</dd>
+            <dt>却下日時</dt>
+            <dd>2026/12/05 09:30</dd>
+            <dt>却下者</dt>
+            <dd>ビジネス管理者</dd>
+          </dl>
+          <div class="box">
+            <p class="small muted">理由（メディアに表示）</p>
+            <p>クーポンコードを大量に転載するだけで商品レビューのないスパムチャネル。</p>
+          </div>
+          <div class="alert a-amber"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/></svg>
+            <div>
+              <p>ブロック中：このメディアはこのキャンペーンに再応募できません。再応募を許可するにはブロックを解除してください。</p>
+            </div>
+          </div>
+        </div>
+        <footer class="m-foot"><button type="button" class="btn btn-white" data-close data-toast="t-unblocked"><span>ブロック解除</span></button><button type="button" class="btn btn-primary" data-close><span>閉じる</span></button></footer>
+      </div>
+    </div>
+    <div class="modal xl" id="m-participation" role="dialog" aria-modal="true" aria-labelledby="m-part-t" hidden>
+      <div class="m-box">
+        <header class="m-head" style="align-items:center;padding-bottom:18px;border-bottom:1px solid var(--line)">
+          <div>
+            <h3 id="m-part-t" style="font-size:22px">参加 P-01137</h3>
+          </div>
+          <a class="btn btn-outline" href="member-detail.html" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M20 21a8 8 0 0 0-16 0"/></svg><span>参加者を表示</span></a><button type="button" class="m-x" data-close aria-label="閉じる" style="margin-left:12px"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+        </header>
+        <div class="m-body" style="background:#f7f8fb;padding:24px">
+          <div class="part-grid">
+            <section class="card card-pad">
+              <div class="person" style="padding-bottom:18px;border-bottom:1px solid var(--line);margin-bottom:16px"><span class="avatar av-blue lg">佐</span>
+                <div><b style="font-size:18px">佐藤 健太</b><small style="font-size:13.5px">購入者 B-000218</small></div>
+              </div>
+              <dl class="stack-sm small" style="margin:0">
+                <div>
+                  <dt class="muted">キャンペーン</dt>
+                  <dd style="margin:0">冬の特別キャンペーン（C001）</dd>
+                </div>
+                <div>
+                  <dt class="muted">参加日時</dt>
+                  <dd style="margin:0">2026/12/11 21:30</dd>
+                </div>
+                <div>
+                  <dt class="muted">初回流入元</dt>
+                  <dd style="margin:0">Mommy Review</dd>
+                </div>
+                <div>
+                  <dt class="muted">規約同意</dt>
+                  <dd style="margin:0">2026/12/11 21:30</dd>
+                </div>
+                <div>
+                  <dt class="muted">OA友だち</dt>
+                  <dd style="margin:0" class="row"><i style="width:7px;height:7px;border-radius:50%;background:var(--green)"></i>友だち</dd>
+                </div>
+                <div>
+                  <dt class="muted">LINE通知先</dt>
+                  <dd style="margin:0" class="mono">U4f2…9ab</dd>
+                </div>
+              </dl>
+            </section>
+            <div class="stack">
+              <dl class="kpis" style="grid-template-columns:repeat(4,1fr)">
+                <div class="kpi" style="border:0;background:none">
+                  <dt>購入クリック</dt>
+                  <dd>3</dd>
+                  <p class="delta">click_id 3件</p>
+                </div>
+                <div class="kpi" style="border:0;background:none">
+                  <dt>注文</dt>
+                  <dd>2</dd>
+                  <p class="delta">14,100円</p>
+                </div>
+                <div class="kpi" style="border:0;background:none">
+                  <dt>承認</dt>
+                  <dd class="num-green">1</dd>
+                  <p class="delta">1件 審査中</p>
+                </div>
+                <div class="kpi hl">
+                  <dt class="num-blue" style="font-weight:600">付与ポイント</dt>
+                  <dd class="num-blue">+500</dd>
+                  <p class="delta">承認注文1件につき 500 pt</p>
+                </div>
+              </dl>
+              <section class="card">
+                <div class="card-head" style="padding-bottom:12px">
+                  <div>
+                    <h2>クリックと注文</h2>
+                    <p class="card-sub">購入ボタンが押されるたびにclick_idを発行します。ビジネスまたはASPから報告された注文はclick_idに紐づき、承認・ポイント付与は注文単位で行います。</p>
+                  </div>
+                </div>
+                <table class="tbl sm">
+                  <thead>
+                    <tr>
+                      <th>click_id</th>
+                      <th>メディア</th>
+                      <th>注文</th>
+                      <th>承認</th>
+                      <th>ポイント</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><b class="mono">c_4c03aa</b><span class="t-sub">2026/12/11 21:32</span></td>
+                      <td>Mommy Review</td>
+                      <td><b>ORD-871</b><span class="t-sub">9,900円 · CSV</span></td>
+                      <td><span class="badge b-green">承認</span></td>
+                      <td class="num-green">+500 pt</td>
+                    </tr>
+                    <tr>
+                      <td><b class="mono">c_5d11f0</b><span class="t-sub">2026/12/12 19:58</span></td>
+                      <td>Mommy Review</td>
+                      <td><b>ORD-895</b><span class="t-sub">4,200円 · API</span></td>
+                      <td><span class="badge b-amber">審査中</span></td>
+                      <td class="muted">未付与</td>
+                    </tr>
+                    <tr>
+                      <td><b class="mono">c_a3e9b7</b><span class="t-sub">2026/12/13 21:40</span></td>
+                      <td>Hana Beauty</td>
+                      <td class="muted">注文なし</td>
+                      <td>—</td>
+                      <td>—</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </section>
+              <div class="alert a-blue"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+                <div>
+                  <p>参加者は1つのキャンペーンに1回だけ参加します。メディアの成果はクリック単位で計上されます。注文 ORD-871 は Mommy Review の成果で、Hana Beauty 経由のクリックにはまだ注文がありません。</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="modal " id="m-approve" role="dialog" aria-modal="true" aria-labelledby="m-approve-t" hidden>
+      <div class="m-box">
+        <header class="m-head">
+          <div class="m-ico m-ico-green"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <div>
+            <h3 id="m-approve-t">選択した <span data-n-global>2</span> 件のCVを承認しますか？</h3>
+          </div>
+          <button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+        </header>
+        <div class="m-body">
+          <p class="muted" style="margin-top:-6px" data-approve-ids>ORD-889, ORD-887</p>
+          <dl class="kpis" style="grid-template-columns:repeat(3,1fr)">
+            <div class="kpi">
+              <dt>参加者への付与</dt>
+              <dd style="font-size:18px">1,000 pt</dd>
+            </div>
+            <div class="kpi">
+              <dt>予算から差し引き</dt>
+              <dd style="font-size:18px">1,000 pt</dd>
+            </div>
+            <div class="kpi">
+              <dt>承認後の残高</dt>
+              <dd style="font-size:18px">401,000 pt</dd>
+            </div>
+          </dl>
+          <ul class="dots-list">
+            <li>対象の注文は、14日間の返品・キャンセル期間を過ぎています。</li>
+            <li>参加者には、付与ポイントとウォレット残高を記載した「承認」LINEメッセージが届きます。</li>
+            <li>予算が不足している場合、CVは「予算待ち」となり、予算を増額すると自動で付与されます。</li>
+          </ul>
+          <div class="alert a-amber"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+            <div>
+              <p>承認後は取り消すことができません。</p>
+            </div>
+          </div>
+        </div>
+        <footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><button type="button" class="btn btn-green" data-close data-toast="t-approved-cv" data-approve-btn><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>承認</span></button></footer>
+      </div>
+    </div>
+    <div class="modal " id="m-reject-cv" role="dialog" aria-modal="true" aria-labelledby="m-reject-cv-t" hidden>
+      <div class="m-box">
+        <header class="m-head">
+          <div class="m-ico m-ico-red"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></div>
+          <div>
+            <h3 id="m-reject-cv-t">CV ORD-889 を却下</h3>
+            <p class="m-sub">P-01138 · Thu Hà · 12,800円 · CV日 2026/12/12</p>
+          </div>
+          <button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+        </header>
+        <div class="m-body">
+          <div class="box">
+            <p class="small muted">LPに掲載している承認条件</p>
+            <p><b>Winter Care 保湿クリーム 50mlの初回購入</b> · 支払い済み、14日以内のキャンセル・返品なし</p>
+          </div>
+          <div class="field"><label>理由<span class="req">*</span></label>
+            <div class="chips"><label class="chip"><input type="radio" name="rr" value="Order cancelled" checked><span class="rdot"></span>注文キャンセル</label><label class="chip"><input type="radio" name="rr" value="Returned"><span class="rdot"></span>返品</label><label class="chip"><input type="radio" name="rr" value="Not paid"><span class="rdot"></span>未払い</label><label class="chip"><input type="radio" name="rr" value="Not a first purchase"><span class="rdot"></span>初回購入ではない</label><label class="chip"><input type="radio" name="rr" value="Other"><span class="rdot"></span>その他</label></div>
+            <div class="input ta"><textarea rows="2" placeholder="" >お客様が2026/12/14に注文をキャンセルしました。</textarea></div>
+            <p class="hint">参加者には「マイキャンペーン」と「却下」のLINEメッセージでこの理由が表示されます。</p>
+          </div>
+          <div class="alert a-amber"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+            <div>
+              <p>却下後は変更できません。保留中のポイント（500）は予算に戻ります。</p>
+            </div>
+          </div>
+        </div>
+        <footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><button type="button" class="btn btn-danger" data-close data-toast="t-rejected-cv"><span>CVを却下</span></button></footer>
+      </div>
+    </div>
+    <div class="modal xl" id="m-import-cv" role="dialog" aria-modal="true" aria-labelledby="m-import-cv-t" hidden>
+      <div class="m-box">
+        <header class="m-head">
+          <div class="m-ico m-ico-blue"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></svg></div>
+          <div>
+            <h3 id="m-import-cv-t">CSVからCVを取り込む</h3>
+            <p class="m-sub">ステップ 2 / 2 · プレビュー · 冬の特別キャンペーン（ワンストップ）</p>
+          </div>
+          <button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+        </header>
+        <div class="m-body">
+          <div class="box-line row-between"><span class="row"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg><b>cv_20261213.csv</b><span class="muted small">24行 · 列：conversion_id, click_id, CV日, value, status（1/2/3、空欄 = 1）, reason</span></span><button type="button" class="btn btn-link" ><span>別のファイルを選ぶ</span></button></div>
+          <dl class="kpis" style="grid-template-columns:repeat(4,1fr)">
+            <div class="kpi">
+              <dt>新規</dt>
+              <dd class="num-blue">12</dd>
+            </div>
+            <div class="kpi">
+              <dt>ステータス更新</dt>
+              <dd class="num-green">5</dd>
+            </div>
+            <div class="kpi">
+              <dt>スキップ／変更なし</dt>
+              <dd>3</dd>
+            </div>
+            <div class="kpi">
+              <dt>エラー · 取り込み対象外</dt>
+              <dd class="num-red">4</dd>
+            </div>
+          </dl>
+          <div class="box-line" style="padding:0;overflow:auto">
+            <table class="tbl sm">
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>conversion_id</th>
+                  <th>click_id</th>
+                  <th>CV日</th>
+                  <th>値</th>
+                  <th>status</th>
+                  <th>結果</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1</td>
+                  <td class="mono">ORD-901</td>
+                  <td class="mono">c_aa12f0</td>
+                  <td>2026/12/13</td>
+                  <td>4,200円</td>
+                  <td>1</td>
+                  <td><span style="color:var(--primary)">新規 · 未確定</span></td>
+                </tr>
+                <tr>
+                  <td>2</td>
+                  <td class="mono">ORD-889</td>
+                  <td class="mono">c_8f2a1d</td>
+                  <td>2026/12/12</td>
+                  <td>12,800円</td>
+                  <td>2</td>
+                  <td><span style="color:var(--green)">ステータス更新 · 承認</span></td>
+                </tr>
+                <tr>
+                  <td>3</td>
+                  <td class="mono">ORD-871</td>
+                  <td class="mono">c_4c03aa</td>
+                  <td>2026/12/11</td>
+                  <td>9,900円</td>
+                  <td>2</td>
+                  <td><span style="color:var(--muted)">スキップ · 承認済み</span></td>
+                </tr>
+                <tr>
+                  <td>4</td>
+                  <td class="mono">ORD-850</td>
+                  <td class="mono">c_2d7c4b</td>
+                  <td>2026/12/10</td>
+                  <td>3,300円</td>
+                  <td>2</td>
+                  <td><span style="color:var(--muted)">変更なし · CVは却下済みのため記録のみ（運営に報告）</span></td>
+                </tr>
+                <tr>
+                  <td>5</td>
+                  <td class="mono">ORD-902</td>
+                  <td class="mono">（空欄）</td>
+                  <td>2026/12/13</td>
+                  <td>5,500円</td>
+                  <td>1</td>
+                  <td><span style="color:var(--red)">エラー · click_id が無効</span></td>
+                </tr>
+                <tr>
+                  <td>6</td>
+                  <td class="mono">ORD-903</td>
+                  <td class="mono">c_x91b2e</td>
+                  <td>2026/12/13</td>
+                  <td>2,900円</td>
+                  <td>1</td>
+                  <td><span style="color:var(--red)">エラー · 別キャンペーンのclick_id</span></td>
+                </tr>
+                <tr>
+                  <td>7</td>
+                  <td class="mono">ORD-760</td>
+                  <td class="mono">c_0f0f31</td>
+                  <td>2026/10/20</td>
+                  <td>6,100円</td>
+                  <td>1</td>
+                  <td><span style="color:var(--red)">エラー · CVが計測期間外</span></td>
+                </tr>
+                <tr>
+                  <td>8</td>
+                  <td class="mono">ORD-880</td>
+                  <td class="mono">c_5a0c9e</td>
+                  <td>2026/12/11</td>
+                  <td>8,100円</td>
+                  <td>3 · （空欄）</td>
+                  <td><span style="color:var(--red)">エラー · status = 3 の場合は理由が必須</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="hint">エラー行のCVは作成されません。修正して再度取り込むと、通常どおりCVが作成されます。既存のconversion_idの場合は新しいCVを作成せず、ステータスのみ反映します。承認・却下済みのCVは変更できません。</p>
+        </div>
+        <footer class="m-foot"><span class="left"><button type="button" class="btn btn-link" ><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg><span>エラー一覧をダウンロード</span></button></span><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><button type="button" class="btn btn-primary" data-close data-toast="t-imported-cv"><span>17行を処理</span></button></footer>
+      </div>
+    </div>
+    <div class="modal sm" id="m-cv-reason" role="dialog" aria-modal="true" aria-labelledby="m-cv-reason-t" hidden>
+      <div class="m-box">
+        <header class="m-head">
+          <div>
+            <h3 id="m-cv-reason-t">CVの却下理由</h3>
+          </div>
+          <button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+        </header>
+        <div class="m-body">
+          <div class="row"><b>ORD-850</b><span class="badge b-red">却下</span></div>
+          <dl class="kv">
+            <dt>参加者</dt>
+            <dd>P-01135 · Minh</dd>
+            <dt>CV日</dt>
+            <dd>2026/12/10 13:47</dd>
+            <dt>却下日時</dt>
+            <dd>2026/12/14 10:05</dd>
+            <dt>却下者</dt>
+            <dd>ビジネス管理者（成果確認画面）</dd>
+          </dl>
+          <div class="box">
+            <p class="small muted">理由</p>
+            <p>14日以内に注文がキャンセルされました。</p>
+          </div>
+        </div>
+        <footer class="m-foot"><button type="button" class="btn btn-primary" data-close><span>閉じる</span></button></footer>
+      </div>
+    </div>
+    <div class="sp-backdrop" id="sp-bd" hidden></div>
+    <aside class="side-panel" id="sp-media" role="dialog" aria-modal="true" aria-labelledby="sp-media-t" hidden>
+      <header class="sp-head"><span class="avatar av-violet solid">KF</span>
+        <div class="grow">
+          <h3 id="sp-media-t" data-sp-name>Kenji Fit</h3>
+          <p class="muted small">インフルエンサー · 2回目の応募 · 2026/12/12</p>
+        </div>
+        <button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+      </header>
+      <div class="sp-body">
+        <div>
+          <p class="small" style="font-weight:600;color:var(--muted);margin-bottom:8px">プロフィール（メディアが随時更新）</p>
+          <dl class="kv">
+            <dt>チャネル</dt>
+            <dd><a href="#" onclick="return false">instagram.com/kenjifit</a></dd>
+            <dt>フォロワー</dt>
+            <dd>38,200</dd>
+            <dt>テーマ</dt>
+            <dd>フィットネス、メンズスキンケア</dd>
+            <dt>自己紹介</dt>
+            <dd style="font-weight:400">体を鍛える男性向けにスキンケア商品をレビュー、週3回投稿。</dd>
+          </dl>
+        </div>
+        <div>
+          <p class="small" style="font-weight:600;color:var(--muted);margin-bottom:12px">応募履歴（メディアと同じタイムライン）</p>
+          <ul class="timeline">
+            <li class="amber"><b>再応募（2回目）</b><time>2026/12/12 09:05</time>
+              <p class=muted>チャネルに保湿クリームのレビューを2件追加しました。</p>
+            </li>
+            <li class="r"><b>却下</b><time>2026/12/06 15:30</time>
+              <p class=muted>理由：チャネルにまだコスメ・スキンケアのレビューがありません。</p>
+            </li>
+            <li class="m"><b>応募（1回目）</b><time>2026/12/05 20:10</time></li>
+          </ul>
+        </div>
+      </div>
+      <footer class="sp-foot"><button type="button" class="btn btn-white" data-open="m-reject-app"><span>却下</span></button><button type="button" class="btn btn-primary" data-close data-toast="t-approved-app"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>承認して紹介リンクを作成</span></button></footer>
+    </aside>
+    <div class="toast t-blue" id="t-paused" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>
+      <div><b>キャンペーンを停止しました</b>
+        <p>「冬の特別キャンペーン」の新規参加の受付を停止しました。2026/12/31まではいつでも再開できます。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="toast t-green" id="t-resumed" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 14 9-14 9V3z"/></svg>
+      <div><b>キャンペーンを再開しました</b>
+        <p>「冬の特別キャンペーン」の新規参加の受付を再開しました。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="toast t-green" id="t-budget" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+      <div><b>予算を増額しました</b>
+        <p>ポイント予算総額が 600,000 pt になりました。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="toast t-green" id="t-link" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+      <div><b>外部リンクを作成しました</b>
+        <p>Instagram @xyz · boost.example.com/c/C001?ref=Vw3kP9qLs2</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="toast t-green" id="t-saved-link" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+      <div><b>リンクを更新しました</b>
+        <p>ラベルとメモを保存しました。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="toast t-blue" id="t-export" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
+      <div><b>CSVをダウンロードしました</b>
+        <p>links_C001.csv（デモのため、実際のファイルは作成されません）。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="toast t-blue" id="t-copied" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="14" height="14" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+      <div><b>リンクをコピーしました</b>
+        <p>URL全体をクリップボードにコピーしました。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="toast t-green" id="t-approved-app" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+      <div><b>応募を承認しました</b>
+        <p>メディア用の紹介リンクを作成し、メディアに送信しました。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="toast t-red" id="t-rejected-app" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      <div><b>応募を却下しました</b>
+        <p>メディアは理由を確認できます。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="toast t-blue" id="t-stopped" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/></svg>
+      <div><b>提携停止</b>
+        <p>メディアの紹介リンクからの新規参加の受付を停止しました。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="toast t-green" id="t-unblocked" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+      <div><b>メディアのブロックを解除しました</b>
+        <p>Deal Spam 24 はこのキャンペーンに再応募できるようになりました。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="toast t-green" id="t-approved-cv" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+      <div><b>CVを承認しました</b>
+        <p>ポイントを付与し、参加者にLINEで通知しました。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="toast t-red" id="t-rejected-cv" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      <div><b>CVを却下しました</b>
+        <p>ORD-889 · 保留中の500ポイントは予算に戻りました。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="toast t-green" id="t-imported-cv" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+      <div><b>CSVを処理しました</b>
+        <p>新規CV 12件 · ステータス更新 5件 · エラー行4件は取り込まれていません。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="toast t-blue" id="t-intake" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+      <div><b>CV受信履歴</b>
+        <p>Sample ASP A からの最終ポストバック：2026/12/12 20:41（デモ）。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="toast t-green" id="t-saved" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+      <div><b>変更を保存しました</b>
+        <p>「冬の特別キャンペーン」を更新しました。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <script>
 document.addEventListener('modal:open', function (e) {
   var t = e.detail.trigger || {}, m = e.target;
   if (t.dataset && t.dataset.media) m.querySelectorAll('[data-fill-media]').forEach(function (x) { x.textContent = t.dataset.media; });
@@ -137,8 +1317,24 @@ document.querySelectorAll('[data-toggle-link]').forEach(function (b) {
 // import preview: errors only
 var eo = document.querySelector('[data-err-only]');
 eo && eo.addEventListener('change', function () { document.querySelectorAll('[data-imp] tbody tr').forEach(function (r) { r.hidden = eo.checked && r.dataset.status === 'ok'; }); });
-</script><div class="modal sm" id="m-logout" role="dialog" aria-modal="true" aria-labelledby="m-logout-t" hidden><div class="m-box"><header class="m-head"><div class="m-ico m-ico-blue"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></div><div><h3 id="m-logout-t">ログアウト</h3></div><button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></header><div class="m-body"><p>ログアウトしますか？</p></div><footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><a class="btn btn-primary" href="login.html" ><span>ログアウト</span></a></footer></div></div><script src="../shared/js/app.js"></script>
-<script>
+    </script>
+    <div class="modal sm" id="m-logout" role="dialog" aria-modal="true" aria-labelledby="m-logout-t" hidden>
+      <div class="m-box">
+        <header class="m-head">
+          <div class="m-ico m-ico-blue"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></svg></div>
+          <div>
+            <h3 id="m-logout-t">ログアウト</h3>
+          </div>
+          <button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+        </header>
+        <div class="m-body">
+          <p>ログアウトしますか？</p>
+        </div>
+        <footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><a class="btn btn-primary" href="login.html" ><span>ログアウト</span></a></footer>
+      </div>
+    </div>
+    <script src="../shared/js/app.js"></script>
+    <script>
 /* 運営モード:運営管理画面からビジネス画面を開いたときに表示(モック) */
 (function(){var p=new URLSearchParams(location.search),k='cvb_ops';try{if(p.get('ops')==='1')sessionStorage.setItem(k,p.get('biz')||'ADV-001');if(p.get('ops')==='0')sessionStorage.removeItem(k);var on=sessionStorage.getItem(k);}catch(e){var on=p.get('ops')==='1'?'ADV-001':null;}
 if(!on)return;var names={'ADV-001':'ビジネス1','ADV-002':'Brand B','ADV-003':'Brand C'};
@@ -146,6 +1342,6 @@ var d=document.createElement('div');d.className='opsbar';d.setAttribute('role','
 d.innerHTML='<span class="ops-tag">運営モード</span><span>CVBoost運用者として「'+(names[on]||on)+'」の画面を表示しています。変更は運営の操作として変更履歴に記録されます。</span><a href="../cvboost-admin/campaigns.html" id="ops-exit">運営画面に戻る</a>';
 document.body.insertBefore(d,document.body.firstChild);document.body.classList.add('ops-mode');
 document.getElementById('ops-exit').addEventListener('click',function(){try{sessionStorage.removeItem(k)}catch(e){}});})();
-</script>
-</body>
+    </script>
+  </body>
 </html>

@@ -1,8 +1,7 @@
 <!DOCTYPE html>
 <html lang="ja">
-
-<head>
-<script src="../auth.js"></script>
+  <head>
+    <script src="../auth.js"></script>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>ギフト交換履歴</title>
@@ -13,313 +12,328 @@
         rel="stylesheet">
     <link rel="stylesheet" href="../shared/css/app.css">
     <link rel="stylesheet" href="assets/css/theme.css">
-</head>
-
-<body>
+  </head>
+  <body>
     <div class="ashell">
-        <aside class="aside"><a class="abrand" href="dashboard.html"><span class="lm"><svg class="i" viewBox="0 0 24 24"
+      <aside class="aside"><a class="abrand" href="dashboard.html"><span class="lm"><svg class="i" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
                         stroke-linejoin="round" aria-hidden="true">
-                        <path
+        <path
                             d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z" />
-                        <path d="M5 3v4" />
-                        <path d="M19 17v4" />
-                        <path d="M3 5h4" />
-                        <path d="M17 19h4" />
-                    </svg></span><span>CV Boost</span><span class="pill">管理</span></a>
-            <nav class="anav"><ul><li><a href="advertisers.html" class="" title="ビジネスアカウント"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg><span>ビジネスアカウント</span></a></li><li><a href="dashboard.html" class="" title="キャンペーン状況"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg><span>キャンペーン状況</span></a></li><li><a href="redemptions.html" class="on" aria-current=page title="ギフト"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg><span>ギフト</span></a></li><li><a href="gift-cost.html" class="" title="請求・支払"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V12"/><path d="m6 3 6 9 6-9"/><path d="M7 13h10"/><path d="M7 17h10"/></svg><span>請求・支払</span></a></li><li><a href="line-messages.html" class="" title="LINE"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span>LINE</span></a></li><li><a href="settings.html" class="" title="共通設定"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg><span>共通設定</span></a></li></ul></nav>
-            <div class="auser"><span class="avatar av-blue ">運</span><a href="my-account.html"><b>CVBoost運用者</b><small>admin@cvboost.com</small></a><button type="button" data-open="m-logout"
+        <path d="M5 3v4" />
+        <path d="M19 17v4" />
+        <path d="M3 5h4" />
+        <path d="M17 19h4" />
+        </svg></span><span>CV Boost</span><span class="pill">管理</span></a>
+        <nav class="anav">
+          <ul>
+            <li><a href="advertisers.html" class="" title="ビジネスアカウント"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg><span>ビジネスアカウント</span></a></li>
+            <li><a href="dashboard.html" class="" title="キャンペーン状況"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg><span>キャンペーン状況</span></a></li>
+            <li><a href="redemptions.html" class="on" aria-current=page title="ギフト"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg><span>ギフト</span></a></li>
+            <li><a href="gift-cost.html" class="" title="請求・支払"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V12"/><path d="m6 3 6 9 6-9"/><path d="M7 13h10"/><path d="M7 17h10"/></svg><span>請求・支払</span></a></li>
+            <li><a href="line-messages.html" class="" title="LINE"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span>LINE</span></a></li>
+            <li><a href="settings.html" class="" title="共通設定"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg><span>共通設定</span></a></li>
+          </ul>
+        </nav>
+        <div class="auser"><span class="avatar av-blue ">運</span><a href="my-account.html"><b>CVBoost運用者</b><small>admin@cvboost.com</small></a><button type="button" data-open="m-logout"
                     title="ログアウト" aria-label="ログアウト"><svg class="i" viewBox="0 0 24 24" fill="none"
                         stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
                         aria-hidden="true">
-                        <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
-                        <path d="m16 17 5-5-5-5" />
-                        <path d="M21 12H9" />
-                    </svg></button></div>
-        </aside>
-        <div class="amain">
-            <header class="atop">
-                <h1>ギフト交換履歴</h1>
-                <div class="row"></div>
-            </header>
-            <main class="acontent flush">
-                <div id="red-card" data-table>
-                    <div class="toolbar" style="padding-bottom:6px">
-                        <div class="subtabs" style="padding:0" data-subtabs="red-card"><button type="button"
+          <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+          <path d="m16 17 5-5-5-5" />
+          <path d="M21 12H9" />
+          </svg></button>
+        </div>
+      </aside>
+      <div class="amain">
+        <header class="atop">
+          <h1>ギフト交換履歴</h1>
+          <div class="row"></div>
+        </header>
+        <main class="acontent flush">
+          <div id="red-card" data-table>
+            <div class="toolbar" style="padding-bottom:6px">
+              <div class="subtabs" style="padding:0" data-subtabs="red-card"><button type="button"
                                 class="subtab on" data-f="all">すべて <span
                                     class="count count-grey">1,284</span></button><button type="button" class="subtab"
                                 data-f="Processing">処理中 <span class="count count-grey">3</span></button><button
                                 type="button" class="subtab" data-f="Succeeded">成功 <span
                                     class="count count-grey">1,272</span></button><button type="button" class="subtab"
-                                data-f="Failed">失敗 · 返還済み <span class="count count-grey">9</span></button></div>
-                    </div>
-                    <div class="toolbar" style="padding-top:12px">
-                        <div class="input has-ico search"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24"
+                                data-f="Failed">失敗 · 返還済み <span class="count count-grey">9</span></button>
+              </div>
+            </div>
+            <div class="toolbar" style="padding-top:12px">
+              <div class="input has-ico search"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24"
                                     fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
                                     stroke-linejoin="round" aria-hidden="true">
-                                    <circle cx="11" cy="11" r="8" />
-                                    <path d="m21 21-4.3-4.3" />
-                                </svg></span><input type="search" placeholder="交換ID・参加者名・参加者IDで検索" data-search></div><label class="select "><select>
-                                <option>直近30日</option>
-                                <option>直近7日</option>
-                                <option>今月</option>
-                            </select><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                <circle cx="11" cy="11" r="8" />
+                <path d="m21 21-4.3-4.3" />
+                </svg></span><input type="search" placeholder="交換ID・参加者名・参加者IDで検索" data-search>
+              </div>
+              <label class="select ">
+              <select>
+                <option>直近30日</option>
+                <option>直近7日</option>
+                <option>今月</option>
+              </select>
+              <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="m6 9 6 6 6-6" />
-                            </svg></label>
-                    </div>
-                    <div class="table-wrap">
-                        <table class="tbl ">
-                            <thead>
-                                <tr>
-                                    <th>交換ID</th>
-                                    <th>参加者</th>
-                                    <th class="right">交換ポイント</th>
-                                    <th>Digicoギフト</th>
-                                    <th>ステータス</th>
-                                    <th class="right">操作</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr data-s="Processing">
-                                    <td><b style="font-weight:500">RD-0031</b><span class="t-sub mono">2026/11/12
-                                            10:02</span></td>
-                                    <td><b style="font-weight:500">Ngọc Lan</b><span class="t-sub mono">P-00412</span>
-                                    </td>
-                                    <td class="right">1,000</td>
-                                    <td>¥1,000</td>
-                                    <td><span class="badge b-amber">● 処理中</span></td>
-                                    <td>
-                                        <div class="actions"><button type="button" class="btn btn-white btn-sm"
+              <path d="m6 9 6 6 6-6" />
+              </svg></label>
+            </div>
+            <div class="table-wrap">
+              <table class="tbl ">
+                <thead>
+                  <tr>
+                    <th>交換ID</th>
+                    <th>参加者</th>
+                    <th class="right">交換ポイント</th>
+                    <th>Digicoギフト</th>
+                    <th>ステータス</th>
+                    <th class="right">操作</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr data-s="Processing">
+                    <td><b style="font-weight:500">RD-0031</b><span class="t-sub mono">2026/11/12 10:02</span></td>
+                    <td><b style="font-weight:500">Ngọc Lan</b><span class="t-sub mono">P-00412</span></td>
+                    <td class="right">1,000</td>
+                    <td>¥1,000</td>
+                    <td><span class="badge b-amber">● 処理中</span></td>
+                    <td>
+                      <div class="actions"><button type="button" class="btn btn-white btn-sm"
                                                 data-open="m-retry" data-rd="RD-0031"><svg class="i" viewBox="0 0 24 24"
                                                     fill="none" stroke="currentColor" stroke-width="1.8"
                                                     stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                                    <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" />
-                                                    <path d="M21 3v5h-5" />
-                                                    <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" />
-                                                    <path d="M8 16H3v5" />
-                                                </svg><span>詳細</span></button></div>
-                                    </td>
-                                </tr>
-                                <tr data-s="Processing">
-                                    <td><b style="font-weight:500">RD-0030</b><span class="t-sub mono">2026/11/12
-                                            09:55</span></td>
-                                    <td><b style="font-weight:500">Kenji</b><span class="t-sub mono">P-00233</span>
-                                    </td>
-                                    <td class="right">500</td>
-                                    <td>¥500</td>
-                                    <td><span class="badge b-amber">● 処理中</span></td>
-                                    <td>
-                                        <div class="actions"><button type="button" class="btn btn-white btn-sm"
+                        <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" />
+                        <path d="M21 3v5h-5" />
+                        <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" />
+                        <path d="M8 16H3v5" />
+                        </svg><span>詳細</span></button>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr data-s="Processing">
+                    <td><b style="font-weight:500">RD-0030</b><span class="t-sub mono">2026/11/12 09:55</span></td>
+                    <td><b style="font-weight:500">Kenji</b><span class="t-sub mono">P-00233</span></td>
+                    <td class="right">500</td>
+                    <td>¥500</td>
+                    <td><span class="badge b-amber">● 処理中</span></td>
+                    <td>
+                      <div class="actions"><button type="button" class="btn btn-white btn-sm"
                                                 data-open="m-retry" data-rd="RD-0030"><svg class="i" viewBox="0 0 24 24"
                                                     fill="none" stroke="currentColor" stroke-width="1.8"
                                                     stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                                    <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" />
-                                                    <path d="M21 3v5h-5" />
-                                                    <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" />
-                                                    <path d="M8 16H3v5" />
-                                                </svg><span>詳細</span></button></div>
-                                    </td>
-                                </tr>
-                                <tr data-s="Processing">
-                                    <td><b style="font-weight:500">RD-0029</b><span class="t-sub mono">2026/11/12
-                                            09:51</span></td>
-                                    <td><b style="font-weight:500">Quang</b><span class="t-sub mono">P-00398</span>
-                                    </td>
-                                    <td class="right">2,000</td>
-                                    <td>¥2,000</td>
-                                    <td><span class="badge b-amber">● 処理中</span></td>
-                                    <td>
-                                        <div class="actions">—</div>
-                                    </td>
-                                </tr>
-                                <tr data-s="Failed">
-                                    <td><b style="font-weight:500">RD-0028</b><span class="t-sub mono">2026/11/12
-                                            09:40</span></td>
-                                    <td><b style="font-weight:500">Thu Hà</b><span class="t-sub mono">P-00377</span>
-                                    </td>
-                                    <td class="right">300</td>
-                                    <td>¥300</td>
-                                    <td><span class="badge b-red">● 失敗 · 返還済み</span></td>
-                                    <td>
-                                        <div class="actions">—</div>
-                                    </td>
-                                </tr>
-                                <tr data-s="Succeeded">
-                                    <td><b style="font-weight:500">RD-0027</b><span class="t-sub mono">2026/11/11
-                                            21:15</span></td>
-                                    <td><b style="font-weight:500">Quang</b><span class="t-sub mono">P-00398</span>
-                                    </td>
-                                    <td class="right">500</td>
-                                    <td>¥500</td>
-                                    <td><span class="badge b-green">● 成功</span></td>
-                                    <td>
-                                        <div class="actions">—</div>
-                                    </td>
-                                </tr>
-                                <tr data-s="Succeeded">
-                                    <td><b style="font-weight:500">RD-0026</b><span class="t-sub mono">2026/11/11
-                                            19:02</span></td>
-                                    <td><b style="font-weight:500">Yuki</b><span class="t-sub mono">P-00205</span></td>
-                                    <td class="right">1,000</td>
-                                    <td>¥1,000</td>
-                                    <td><span class="badge b-green">● 成功</span></td>
-                                    <td>
-                                        <div class="actions">—</div>
-                                    </td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
-                </div>
-                <div style="background:#fff;min-height:160px;display:flex;align-items:flex-end;justify-content:center">
-                    <nav class="pagination" aria-label="ページ送り"><button type="button" class="pg" aria-label="前へ"
+                        <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" />
+                        <path d="M21 3v5h-5" />
+                        <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" />
+                        <path d="M8 16H3v5" />
+                        </svg><span>詳細</span></button>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr data-s="Processing">
+                    <td><b style="font-weight:500">RD-0029</b><span class="t-sub mono">2026/11/12 09:51</span></td>
+                    <td><b style="font-weight:500">Quang</b><span class="t-sub mono">P-00398</span></td>
+                    <td class="right">2,000</td>
+                    <td>¥2,000</td>
+                    <td><span class="badge b-amber">● 処理中</span></td>
+                    <td>
+                      <div class="actions">—</div>
+                    </td>
+                  </tr>
+                  <tr data-s="Failed">
+                    <td><b style="font-weight:500">RD-0028</b><span class="t-sub mono">2026/11/12 09:40</span></td>
+                    <td><b style="font-weight:500">Thu Hà</b><span class="t-sub mono">P-00377</span></td>
+                    <td class="right">300</td>
+                    <td>¥300</td>
+                    <td><span class="badge b-red">● 失敗 · 返還済み</span></td>
+                    <td>
+                      <div class="actions">—</div>
+                    </td>
+                  </tr>
+                  <tr data-s="Succeeded">
+                    <td><b style="font-weight:500">RD-0027</b><span class="t-sub mono">2026/11/11 21:15</span></td>
+                    <td><b style="font-weight:500">Quang</b><span class="t-sub mono">P-00398</span></td>
+                    <td class="right">500</td>
+                    <td>¥500</td>
+                    <td><span class="badge b-green">● 成功</span></td>
+                    <td>
+                      <div class="actions">—</div>
+                    </td>
+                  </tr>
+                  <tr data-s="Succeeded">
+                    <td><b style="font-weight:500">RD-0026</b><span class="t-sub mono">2026/11/11 19:02</span></td>
+                    <td><b style="font-weight:500">Yuki</b><span class="t-sub mono">P-00205</span></td>
+                    <td class="right">1,000</td>
+                    <td>¥1,000</td>
+                    <td><span class="badge b-green">● 成功</span></td>
+                    <td>
+                      <div class="actions">—</div>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div style="background:#fff;min-height:160px;display:flex;align-items:flex-end;justify-content:center">
+            <nav class="pagination" aria-label="ページ送り"><button type="button" class="pg" aria-label="前へ"
                             disabled><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="m15 18-6-6 6-6" />
-                            </svg></button><button type="button" class="pg on">1</button><button type="button"
+              <path d="m15 18-6-6 6-6" />
+              </svg></button><button type="button" class="pg on">1</button><button type="button"
                             class="pg">2</button><button type="button" class="pg">3</button><button type="button"
                             class="pg">4</button><button type="button" class="pg">5</button><button type="button"
                             class="pg" aria-label="次へ"><svg class="i" viewBox="0 0 24 24" fill="none"
                                 stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
                                 aria-hidden="true">
-                                <path d="m9 18 6-6-6-6" />
-                            </svg></button></nav>
-                </div>
-            </main>
-        </div>
+              <path d="m9 18 6-6-6-6" />
+              </svg></button>
+            </nav>
+          </div>
+        </main>
+      </div>
     </div>
     <div class="modal sm" id="m-logout" role="dialog" aria-modal="true" aria-labelledby="m-logout-t" hidden>
-        <div class="m-box">
-            <header class="m-head">
-                <div class="m-ico m-ico-blue"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      <div class="m-box">
+        <header class="m-head">
+          <div class="m-ico m-ico-blue"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                         stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
-                        <path d="m16 17 5-5-5-5" />
-                        <path d="M21 12H9" />
-                    </svg></div>
-                <div>
-                    <h3 id="m-logout-t">ログアウト</h3>
-                </div><button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24"
+            <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+            <path d="m16 17 5-5-5-5" />
+            <path d="M21 12H9" />
+            </svg>
+          </div>
+          <div>
+            <h3 id="m-logout-t">ログアウト</h3>
+          </div>
+          <button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
                         stroke-linejoin="round" aria-hidden="true">
-                        <path d="M18 6 6 18" />
-                        <path d="m6 6 12 12" />
-                    </svg></button>
-            </header>
-            <div class="m-body">
-                <p>ログアウトしますか？</p>
-            </div>
-            <footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><a
-                    class="btn btn-primary" href="login.html"><span>ログアウト</span></a></footer>
+          <path d="M18 6 6 18" />
+          <path d="m6 6 12 12" />
+          </svg></button>
+        </header>
+        <div class="m-body">
+          <p>ログアウトしますか？</p>
         </div>
+        <footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><a
+                    class="btn btn-primary" href="login.html"><span>ログアウト</span></a>
+        </footer>
+      </div>
     </div>
     <div class="toast t-blue" id="t-copied" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none"
             stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <rect x="8" y="8" width="14" height="14" rx="2" />
-            <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
-        </svg>
-        <div><b>コピーしました</b>
-            <p>クリップボードにコピーしました。</p>
-        </div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24"
+      <rect x="8" y="8" width="14" height="14" rx="2" />
+      <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+      </svg>
+      <div><b>コピーしました</b>
+        <p>クリップボードにコピーしました。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24"
                 fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
                 aria-hidden="true">
-                <path d="M18 6 6 18" />
-                <path d="m6 6 12 12" />
-            </svg></button>
+      <path d="M18 6 6 18" />
+      <path d="m6 6 12 12" />
+      </svg></button>
     </div>
     <div class="modal " id="m-retry" role="dialog" aria-modal="true" aria-labelledby="m-retry-t" hidden>
-        <div class="m-box">
-            <header class="m-head">
-                <div class="m-ico m-ico-amber"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      <div class="m-box">
+        <header class="m-head">
+          <div class="m-ico m-ico-amber"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                         stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" />
-                        <path d="M21 3v5h-5" />
-                        <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" />
-                        <path d="M8 16H3v5" />
-                    </svg></div>
-                <div>
-                    <h3 id="m-retry-t">詳細 <span data-rd>RD-0031</span></h3>
-                </div><button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24"
+            <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" />
+            <path d="M21 3v5h-5" />
+            <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" />
+            <path d="M8 16H3v5" />
+            </svg>
+          </div>
+          <div>
+            <h3 id="m-retry-t">詳細 <span data-rd>RD-0031</span></h3>
+          </div>
+          <button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
                         stroke-linejoin="round" aria-hidden="true">
-                        <path d="M18 6 6 18" />
-                        <path d="m6 6 12 12" />
-                    </svg></button>
-            </header>
-            <div class="m-body">
-                <p>Digicoから15分以内に応答がありませんでした。まずDigico側の処理結果を確認してください。再試行時は同じRDコードを重複防止キーとして使用するため、ギフトが二重に発行されることはありません。</p>
-                <dl class="kv">
-                    <dt>Digicoステータス</dt>
-                    <dd><span class="badge b-amber">タイムアウト</span></dd>
-                    <dt>リクエスト日時</dt>
-                    <dd>2026/11/12 10:02</dd>
-                    <dt>重複防止キー</dt>
-                    <dd class="mono">RD-0031</dd>
-                </dl>
-            </div>
-            <footer class="m-foot"><button type="button" class="btn btn-danger-outline" data-close
+          <path d="M18 6 6 18" />
+          <path d="m6 6 12 12" />
+          </svg></button>
+        </header>
+        <div class="m-body">
+          <p>Digicoから15分以内に応答がありませんでした。まずDigico側の処理結果を確認してください。再試行時は同じRDコードを重複防止キーとして使用するため、ギフトが二重に発行されることはありません。</p>
+          <dl class="kv">
+            <dt>Digicoステータス</dt>
+            <dd><span class="badge b-amber">タイムアウト</span></dd>
+            <dt>リクエスト日時</dt>
+            <dd>2026/11/12 10:02</dd>
+            <dt>重複防止キー</dt>
+            <dd class="mono">RD-0031</dd>
+          </dl>
+        </div>
+        <footer class="m-foot"><button type="button" class="btn btn-danger-outline" data-close
                     data-toast="t-refund"><span>ポイントを返還</span></button><button type="button" class="btn btn-white"
                     data-toast="t-checked"><span>Digicoを確認</span></button><button type="button" class="btn btn-primary"
                     data-close data-toast="t-retried"><svg class="i" viewBox="0 0 24 24" fill="none"
                         stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
                         aria-hidden="true">
-                        <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" />
-                        <path d="M21 3v5h-5" />
-                        <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" />
-                        <path d="M8 16H3v5" />
-                    </svg><span>再試行</span></button></footer>
-        </div>
+          <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" />
+          <path d="M21 3v5h-5" />
+          <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" />
+          <path d="M8 16H3v5" />
+          </svg><span>再試行</span></button>
+        </footer>
+      </div>
     </div>
     <div class="toast t-green" id="t-retried" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none"
             stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" />
-            <path d="M21 3v5h-5" />
-            <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" />
-            <path d="M8 16H3v5" />
-        </svg>
-        <div><b>再試行を送信しました</b>
-            <p>Digicoがリクエストを受け付けました。まもなくステータスが更新されます。</p>
-        </div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24"
+      <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" />
+      <path d="M21 3v5h-5" />
+      <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" />
+      <path d="M8 16H3v5" />
+      </svg>
+      <div><b>再試行を送信しました</b>
+        <p>Digicoがリクエストを受け付けました。まもなくステータスが更新されます。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24"
                 fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
                 aria-hidden="true">
-                <path d="M18 6 6 18" />
-                <path d="m6 6 12 12" />
-            </svg></button>
+      <path d="M18 6 6 18" />
+      <path d="m6 6 12 12" />
+      </svg></button>
     </div>
     <div class="toast t-blue" id="t-checked" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none"
             stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="10" />
-            <path d="M12 16v-4" />
-            <path d="M12 8h.01" />
-        </svg>
-        <div><b>Digicoを確認しました</b>
-            <p>このRDコードではギフトが発行されていないため、再試行できます。</p>
-        </div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24"
+      <circle cx="12" cy="12" r="10" />
+      <path d="M12 16v-4" />
+      <path d="M12 8h.01" />
+      </svg>
+      <div><b>Digicoを確認しました</b>
+        <p>このRDコードではギフトが発行されていないため、再試行できます。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24"
                 fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
                 aria-hidden="true">
-                <path d="M18 6 6 18" />
-                <path d="m6 6 12 12" />
-            </svg></button>
+      <path d="M18 6 6 18" />
+      <path d="m6 6 12 12" />
+      </svg></button>
     </div>
     <div class="toast t-green" id="t-refund" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none"
             stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path
+      <path
                 d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1" />
-            <path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4" />
-        </svg>
-        <div><b>ポイントを返還しました</b>
-            <p>差し引いたポイントを参加者のウォレットに返還しました。</p>
-        </div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24"
+      <path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4" />
+      </svg>
+      <div><b>ポイントを返還しました</b>
+        <p>差し引いたポイントを参加者のウォレットに返還しました。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24"
                 fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
                 aria-hidden="true">
-                <path d="M18 6 6 18" />
-                <path d="m6 6 12 12" />
-            </svg></button>
+      <path d="M18 6 6 18" />
+      <path d="m6 6 12 12" />
+      </svg></button>
     </div>
     <script>document.addEventListener("modal:open", function (e) { var t = e.detail.trigger || {}; if (e.target.id === "m-retry" && t.dataset && t.dataset.rd) e.target.querySelectorAll("[data-rd]").forEach(function (x) { x.textContent = t.dataset.rd }) });</script>
     <script src="assets/js/admin.js"></script>
     <script src="../shared/js/app.js"></script>
-</body>
-
+  </body>
 </html>

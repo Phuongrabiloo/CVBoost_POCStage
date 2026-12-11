@@ -1,8 +1,7 @@
 <!DOCTYPE html>
 <html lang="ja">
-
-<head>
-<script src="../auth.js"></script>
+  <head>
+    <script src="../auth.js"></script>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>LINE</title>
@@ -13,255 +12,330 @@
         rel="stylesheet">
     <link rel="stylesheet" href="../shared/css/app.css">
     <link rel="stylesheet" href="assets/css/theme.css">
-</head>
-
-<body>
+  </head>
+  <body>
     <div class="ashell">
-        <aside class="aside"><a class="abrand" href="dashboard.html"><span class="lm"><svg class="i" viewBox="0 0 24 24"
+      <aside class="aside"><a class="abrand" href="dashboard.html"><span class="lm"><svg class="i" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
                         stroke-linejoin="round" aria-hidden="true">
-                        <path
+        <path
                             d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z" />
-                        <path d="M5 3v4" />
-                        <path d="M19 17v4" />
-                        <path d="M3 5h4" />
-                        <path d="M17 19h4" />
-                    </svg></span><span>CV Boost</span><span class="pill">管理</span></a>
-            <nav class="anav"><ul><li><a href="advertisers.html" class="" title="ビジネスアカウント"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg><span>ビジネスアカウント</span></a></li><li><a href="dashboard.html" class="" title="キャンペーン状況"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg><span>キャンペーン状況</span></a></li><li><a href="redemptions.html" class="" title="ギフト"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg><span>ギフト</span></a></li><li><a href="gift-cost.html" class="" title="請求・支払"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V12"/><path d="m6 3 6 9 6-9"/><path d="M7 13h10"/><path d="M7 17h10"/></svg><span>請求・支払</span></a></li><li><a href="line-messages.html" class="on" aria-current=page title="LINE"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span>LINE</span></a></li><li><a href="settings.html" class="" title="共通設定"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg><span>共通設定</span></a></li></ul></nav>
-            <div class="auser"><span class="avatar av-blue ">運</span><a href="my-account.html"><b>CVBoost運用者</b><small>admin@cvboost.com</small></a><button type="button" data-open="m-logout"
+        <path d="M5 3v4" />
+        <path d="M19 17v4" />
+        <path d="M3 5h4" />
+        <path d="M17 19h4" />
+        </svg></span><span>CV Boost</span><span class="pill">管理</span></a>
+        <nav class="anav">
+          <ul>
+            <li><a href="advertisers.html" class="" title="ビジネスアカウント"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01"/><path d="M16 6h.01"/><path d="M12 6h.01"/><path d="M12 10h.01"/><path d="M12 14h.01"/><path d="M16 10h.01"/><path d="M16 14h.01"/><path d="M8 10h.01"/><path d="M8 14h.01"/></svg><span>ビジネスアカウント</span></a></li>
+            <li><a href="dashboard.html" class="" title="キャンペーン状況"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg><span>キャンペーン状況</span></a></li>
+            <li><a href="redemptions.html" class="" title="ギフト"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg><span>ギフト</span></a></li>
+            <li><a href="gift-cost.html" class="" title="請求・支払"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V12"/><path d="m6 3 6 9 6-9"/><path d="M7 13h10"/><path d="M7 17h10"/></svg><span>請求・支払</span></a></li>
+            <li><a href="line-messages.html" class="on" aria-current=page title="LINE"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span>LINE</span></a></li>
+            <li><a href="settings.html" class="" title="共通設定"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg><span>共通設定</span></a></li>
+          </ul>
+        </nav>
+        <div class="auser"><span class="avatar av-blue ">運</span><a href="my-account.html"><b>CVBoost運用者</b><small>admin@cvboost.com</small></a><button type="button" data-open="m-logout"
                     title="ログアウト" aria-label="ログアウト"><svg class="i" viewBox="0 0 24 24" fill="none"
                         stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
                         aria-hidden="true">
-                        <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
-                        <path d="m16 17 5-5-5-5" />
-                        <path d="M21 12H9" />
-                    </svg></button></div>
-        </aside>
-        <div class="amain">
-            <header class="atop">
-                <h1>LINE</h1>
-                <div class="row"></div>
-            </header>
-            <main class="acontent flush">
-                <section style="background:#fff;padding:20px 32px 8px;border-bottom:1px solid var(--line)">
-<div class="row-between" style="margin-bottom:12px"><div><h2 style="font-size:16px;margin:0">LINE公式アカウント</h2><p class="muted small" style="margin:4px 0 0">CV Boost公式LINEと、各ビジネスが登録した広告主のOAです。OAはキャンペーンごとに選択します。</p></div><a class="btn btn-white" href="settings.html"><span>CV Boost公式LINEの設定</span></a></div>
-<div class="table-wrap"><table class="tbl"><thead><tr><th>OA</th><th>種別</th><th>登録したビジネス</th><th>利用中キャンペーン</th><th>Webhook</th><th>接続</th><th>ステータス</th><th class="right">操作</th></tr></thead><tbody>
-<tr><td><b style="font-weight:500">CV Boost公式</b><span class="t-sub mono">@cvboost</span></td><td><span class="badge b-shared">パターンA</span></td><td class="muted">—（運営）</td><td>9</td><td>CV Boost</td><td><span class="badge b-green">● 正常</span></td><td><span class="dot-st ">有効</span></td><td><div class="actions"></div></td></tr>
-<tr><td><b style="font-weight:500">広告主1 公式</b><span class="t-sub mono">@advertiser1_official</span></td><td><span class="badge b-own">パターンB</span></td><td>ビジネス1</td><td>2</td><td>CV Boost</td><td><span class="badge b-green">● 正常</span></td><td><span class="dot-st ">有効</span></td><td><div class="actions"><button type="button" class="btn btn-white btn-sm" data-toast="t-saved"><span>一時停止</span></button></div></td></tr>
-<tr><td><b style="font-weight:500">Brand C Shop</b><span class="t-sub mono">@brandc_shop</span></td><td><span class="badge b-own">パターンB</span></td><td>Brand C</td><td>1</td><td class="muted">他ツールで利用中</td><td><span class="badge b-amber">● トークン期限切れ</span></td><td><span class="dot-st ">有効</span></td><td><div class="actions"><button type="button" class="btn btn-white btn-sm" data-toast="t-saved"><span>一時停止</span></button></div></td></tr>
-</tbody></table></div>
-<h2 style="font-size:16px;margin:24px 0 0">送信ログ</h2></section>
-<div id="line-card" data-table>
-                    <div class="toolbar" style="padding-bottom:6px">
-                        <div class="subtabs" style="padding:0" data-subtabs="line-card"><button type="button"
+          <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+          <path d="m16 17 5-5-5-5" />
+          <path d="M21 12H9" />
+          </svg></button>
+        </div>
+      </aside>
+      <div class="amain">
+        <header class="atop">
+          <h1>LINE</h1>
+          <div class="row"></div>
+        </header>
+        <main class="acontent flush">
+          <section style="background:#fff;padding:20px 32px 8px;border-bottom:1px solid var(--line)">
+            <div class="row-between" style="margin-bottom:12px">
+              <div>
+                <h2 style="font-size:16px;margin:0">LINE公式アカウント</h2>
+                <p class="muted small" style="margin:4px 0 0">CV Boost公式LINEと、各ビジネスが登録した広告主のOAです。OAはキャンペーンごとに選択します。</p>
+              </div>
+              <a class="btn btn-white" href="settings.html"><span>CV Boost公式LINEの設定</span></a>
+            </div>
+            <div class="table-wrap">
+              <table class="tbl">
+                <thead>
+                  <tr>
+                    <th>OA</th>
+                    <th>種別</th>
+                    <th>登録したビジネス</th>
+                    <th>利用中キャンペーン</th>
+                    <th>Webhook</th>
+                    <th>接続</th>
+                    <th>ステータス</th>
+                    <th class="right">操作</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><b style="font-weight:500">CV Boost公式</b><span class="t-sub mono">@cvboost</span></td>
+                    <td><span class="badge b-shared">パターンA</span></td>
+                    <td class="muted">—（運営）</td>
+                    <td>9</td>
+                    <td>CV Boost</td>
+                    <td><span class="badge b-green">● 正常</span></td>
+                    <td><span class="dot-st ">有効</span></td>
+                    <td>
+                      <div class="actions"></div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td><b style="font-weight:500">広告主1 公式</b><span class="t-sub mono">@advertiser1_official</span></td>
+                    <td><span class="badge b-own">パターンB</span></td>
+                    <td>ビジネス1</td>
+                    <td>2</td>
+                    <td>CV Boost</td>
+                    <td><span class="badge b-green">● 正常</span></td>
+                    <td><span class="dot-st ">有効</span></td>
+                    <td>
+                      <div class="actions"><button type="button" class="btn btn-white btn-sm" data-toast="t-saved"><span>一時停止</span></button></div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td><b style="font-weight:500">Brand C Shop</b><span class="t-sub mono">@brandc_shop</span></td>
+                    <td><span class="badge b-own">パターンB</span></td>
+                    <td>Brand C</td>
+                    <td>1</td>
+                    <td class="muted">他ツールで利用中</td>
+                    <td><span class="badge b-amber">● トークン期限切れ</span></td>
+                    <td><span class="dot-st ">有効</span></td>
+                    <td>
+                      <div class="actions"><button type="button" class="btn btn-white btn-sm" data-toast="t-saved"><span>一時停止</span></button></div>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <h2 style="font-size:16px;margin:24px 0 0">送信ログ</h2>
+          </section>
+          <div id="line-card" data-table>
+            <div class="toolbar" style="padding-bottom:6px">
+              <div class="subtabs" style="padding:0" data-subtabs="line-card"><button type="button"
                                 class="subtab on" data-f="all">すべて <span
                                     class="count count-grey">8,412</span></button><button type="button" class="subtab"
                                 data-f="Sent">送信済み <span class="count count-grey">8,400</span></button><button
                                 type="button" class="subtab" data-f="Failed">失敗 <span
-                                    class="count count-grey">12</span></button></div>
-                    </div>
-                    <div class="toolbar" style="padding-top:12px">
-                        <div class="input has-ico search"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24"
+                                    class="count count-grey">12</span></button>
+              </div>
+            </div>
+            <div class="toolbar" style="padding-top:12px">
+              <div class="input has-ico search"><span class="inp-ico"><svg class="i" viewBox="0 0 24 24"
                                     fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
                                     stroke-linejoin="round" aria-hidden="true">
-                                    <circle cx="11" cy="11" r="8" />
-                                    <path d="m21 21-4.3-4.3" />
-                                </svg></span><input type="search" placeholder="参加者名またはIDで検索" data-search></div><label
-                            class="select "><select>
-                                <option>種別：すべて</option>
-                                <option>キャンペーン参加</option>
-                                <option>記録 · 確定待ち</option>
-                                <option>承認 + ポイント</option>
-                                <option>却下 + 理由</option>
-                                <option>購入リマインド</option>
-                                <option>ポイント失効</option>
-                            </select><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                <circle cx="11" cy="11" r="8" />
+                <path d="m21 21-4.3-4.3" />
+                </svg></span><input type="search" placeholder="参加者名またはIDで検索" data-search>
+              </div>
+              <label
+                            class="select ">
+              <select>
+                <option>種別：すべて</option>
+                <option>キャンペーン参加</option>
+                <option>記録 · 確定待ち</option>
+                <option>承認 + ポイント</option>
+                <option>却下 + 理由</option>
+                <option>購入リマインド</option>
+                <option>ポイント失効</option>
+              </select>
+              <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="m6 9 6 6 6-6" />
-                            </svg></label><label class="select "><select>
-                                <option>送信元：すべて</option>
-                                <option>CV Boost公式</option>
-                                <option>広告主1 OA</option>
-                                <option>Brand E OA</option>
-                            </select><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              <path d="m6 9 6 6 6-6" />
+              </svg></label><label class="select ">
+              <select>
+                <option>送信元：すべて</option>
+                <option>CV Boost公式</option>
+                <option>広告主1 OA</option>
+                <option>Brand E OA</option>
+              </select>
+              <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="m6 9 6 6 6-6" />
-                            </svg></label><label class="select "><select>
-                                <option>直近30日</option>
-                                <option>直近7日</option>
-                            </select><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              <path d="m6 9 6 6 6-6" />
+              </svg></label><label class="select ">
+              <select>
+                <option>直近30日</option>
+                <option>直近7日</option>
+              </select>
+              <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="m6 9 6 6 6-6" />
-                            </svg></label>
-                    </div>
-                    <div class="table-wrap">
-                        <table class="tbl ">
-                            <thead>
-                                <tr>
-                                    <th>参加者</th>
-                                    <th>メッセージ種別</th>
-                                    <th>送信元</th>
-                                    <th>日時</th>
-                                    <th>ステータス</th>
-                                    <th class="right">操作</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr data-s="Failed">
-                                    <td><b style="font-weight:500">Quang</b><span class="t-sub mono">M-000398</span>
-                                    </td>
-                                    <td>キャンペーン参加</td>
-                                    <td>CV Boost公式<span class="t-sub mono">@cvboost</span></td>
-                                    <td class="nowrap">2026/11/12 09:58</td>
-                                    <td><span class="badge b-red">● 失敗</span><span class="t-sub">参加者がOAをブロック</span></td>
-                                    <td>
-                                        <div class="actions"><button type="button" class="btn btn-white btn-sm"
+              <path d="m6 9 6 6 6-6" />
+              </svg></label>
+            </div>
+            <div class="table-wrap">
+              <table class="tbl ">
+                <thead>
+                  <tr>
+                    <th>参加者</th>
+                    <th>メッセージ種別</th>
+                    <th>送信元</th>
+                    <th>日時</th>
+                    <th>ステータス</th>
+                    <th class="right">操作</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr data-s="Failed">
+                    <td><b style="font-weight:500">Quang</b><span class="t-sub mono">M-000398</span></td>
+                    <td>キャンペーン参加</td>
+                    <td>CV Boost公式<span class="t-sub mono">@cvboost</span></td>
+                    <td class="nowrap">2026/11/12 09:58</td>
+                    <td><span class="badge b-red">● 失敗</span><span class="t-sub">参加者がOAをブロック</span></td>
+                    <td>
+                      <div class="actions"><button type="button" class="btn btn-white btn-sm"
                                                 data-toast="t-resent" data-resend><svg class="i" viewBox="0 0 24 24"
                                                     fill="none" stroke="currentColor" stroke-width="1.8"
                                                     stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                                    <path d="m22 2-7 20-4-9-9-4Z" />
-                                                    <path d="M22 2 11 13" />
-                                                </svg><span>再送</span></button></div>
-                                    </td>
-                                </tr>
-                                <tr data-s="Failed">
-                                    <td><b style="font-weight:500">Thu Hà</b><span class="t-sub mono">M-000377</span>
-                                    </td>
-                                    <td>記録 · 確定待ち</td>
-                                    <td>広告主1 OA<span class="t-sub mono">@advertiser1</span></td>
-                                    <td class="nowrap">2026/11/12 09:40</td>
-                                    <td><span class="badge b-red">● 失敗</span><span class="t-sub">LINE APIエラー（500）</span>
-                                    </td>
-                                    <td>
-                                        <div class="actions"><button type="button" class="btn btn-white btn-sm"
+                        <path d="m22 2-7 20-4-9-9-4Z" />
+                        <path d="M22 2 11 13" />
+                        </svg><span>再送</span></button>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr data-s="Failed">
+                    <td><b style="font-weight:500">Thu Hà</b><span class="t-sub mono">M-000377</span></td>
+                    <td>記録 · 確定待ち</td>
+                    <td>広告主1 OA<span class="t-sub mono">@advertiser1</span></td>
+                    <td class="nowrap">2026/11/12 09:40</td>
+                    <td><span class="badge b-red">● 失敗</span><span class="t-sub">LINE APIエラー（500）</span></td>
+                    <td>
+                      <div class="actions"><button type="button" class="btn btn-white btn-sm"
                                                 data-toast="t-resent" data-resend><svg class="i" viewBox="0 0 24 24"
                                                     fill="none" stroke="currentColor" stroke-width="1.8"
                                                     stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                                    <path d="m22 2-7 20-4-9-9-4Z" />
-                                                    <path d="M22 2 11 13" />
-                                                </svg><span>再送</span></button></div>
-                                    </td>
-                                </tr>
-                                <tr data-s="Sent">
-                                    <td><b style="font-weight:500">Ngọc Lan</b><span class="t-sub mono">M-000412</span>
-                                    </td>
-                                    <td>承認 + ポイント</td>
-                                    <td>CV Boost公式<span class="t-sub mono">@cvboost</span></td>
-                                    <td class="nowrap">2026/11/12 10:14</td>
-                                    <td><span class="badge b-green">● 送信済み</span></td>
-                                    <td>
-                                        <div class="actions">—</div>
-                                    </td>
-                                </tr>
-                                <tr data-s="Sent">
-                                    <td><b style="font-weight:500">Yuki</b><span class="t-sub mono">M-000205</span></td>
-                                    <td>購入リマインド（1 / 2）</td>
-                                    <td>Brand E OA<span class="t-sub mono">@brand_e</span></td>
-                                    <td class="nowrap">2026/11/11 20:00</td>
-                                    <td><span class="badge b-green">● 送信済み</span></td>
-                                    <td>
-                                        <div class="actions">—</div>
-                                    </td>
-                                </tr>
-                                <tr data-s="Sent">
-                                    <td><b style="font-weight:500">佐藤 健太</b><span class="t-sub mono">M-000218</span>
-                                    </td>
-                                    <td>却下 + 理由</td>
-                                    <td>広告主1 OA<span class="t-sub mono">@advertiser1</span></td>
-                                    <td class="nowrap">2026/11/11 18:22</td>
-                                    <td><span class="badge b-green">● 送信済み</span></td>
-                                    <td>
-                                        <div class="actions">—</div>
-                                    </td>
-                                </tr>
-                                <tr data-s="Sent">
-                                    <td><b style="font-weight:500">Kenji</b><span class="t-sub mono">M-000233</span>
-                                    </td>
-                                    <td>30日後にポイント失効</td>
-                                    <td>CV Boost公式<span class="t-sub mono">@cvboost</span></td>
-                                    <td class="nowrap">2026/11/11 09:00</td>
-                                    <td><span class="badge b-green">● 送信済み</span></td>
-                                    <td>
-                                        <div class="actions">—</div>
-                                    </td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
-                </div>
-                <div style="background:#fff;min-height:160px;display:flex;align-items:flex-end;justify-content:center">
-                    <nav class="pagination" aria-label="ページ送り"><button type="button" class="pg" aria-label="前へ"
+                        <path d="m22 2-7 20-4-9-9-4Z" />
+                        <path d="M22 2 11 13" />
+                        </svg><span>再送</span></button>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr data-s="Sent">
+                    <td><b style="font-weight:500">Ngọc Lan</b><span class="t-sub mono">M-000412</span></td>
+                    <td>承認 + ポイント</td>
+                    <td>CV Boost公式<span class="t-sub mono">@cvboost</span></td>
+                    <td class="nowrap">2026/11/12 10:14</td>
+                    <td><span class="badge b-green">● 送信済み</span></td>
+                    <td>
+                      <div class="actions">—</div>
+                    </td>
+                  </tr>
+                  <tr data-s="Sent">
+                    <td><b style="font-weight:500">Yuki</b><span class="t-sub mono">M-000205</span></td>
+                    <td>購入リマインド（1 / 2）</td>
+                    <td>Brand E OA<span class="t-sub mono">@brand_e</span></td>
+                    <td class="nowrap">2026/11/11 20:00</td>
+                    <td><span class="badge b-green">● 送信済み</span></td>
+                    <td>
+                      <div class="actions">—</div>
+                    </td>
+                  </tr>
+                  <tr data-s="Sent">
+                    <td><b style="font-weight:500">佐藤 健太</b><span class="t-sub mono">M-000218</span></td>
+                    <td>却下 + 理由</td>
+                    <td>広告主1 OA<span class="t-sub mono">@advertiser1</span></td>
+                    <td class="nowrap">2026/11/11 18:22</td>
+                    <td><span class="badge b-green">● 送信済み</span></td>
+                    <td>
+                      <div class="actions">—</div>
+                    </td>
+                  </tr>
+                  <tr data-s="Sent">
+                    <td><b style="font-weight:500">Kenji</b><span class="t-sub mono">M-000233</span></td>
+                    <td>30日後にポイント失効</td>
+                    <td>CV Boost公式<span class="t-sub mono">@cvboost</span></td>
+                    <td class="nowrap">2026/11/11 09:00</td>
+                    <td><span class="badge b-green">● 送信済み</span></td>
+                    <td>
+                      <div class="actions">—</div>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div style="background:#fff;min-height:160px;display:flex;align-items:flex-end;justify-content:center">
+            <nav class="pagination" aria-label="ページ送り"><button type="button" class="pg" aria-label="前へ"
                             disabled><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="m15 18-6-6 6-6" />
-                            </svg></button><button type="button" class="pg on">1</button><button type="button"
+              <path d="m15 18-6-6 6-6" />
+              </svg></button><button type="button" class="pg on">1</button><button type="button"
                             class="pg">2</button><button type="button" class="pg">3</button><button type="button"
                             class="pg">4</button><button type="button" class="pg">5</button><button type="button"
                             class="pg" aria-label="次へ"><svg class="i" viewBox="0 0 24 24" fill="none"
                                 stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
                                 aria-hidden="true">
-                                <path d="m9 18 6-6-6-6" />
-                            </svg></button></nav>
-                </div>
-            </main>
-        </div>
+              <path d="m9 18 6-6-6-6" />
+              </svg></button>
+            </nav>
+          </div>
+        </main>
+      </div>
     </div>
     <div class="modal sm" id="m-logout" role="dialog" aria-modal="true" aria-labelledby="m-logout-t" hidden>
-        <div class="m-box">
-            <header class="m-head">
-                <div class="m-ico m-ico-blue"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      <div class="m-box">
+        <header class="m-head">
+          <div class="m-ico m-ico-blue"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                         stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
-                        <path d="m16 17 5-5-5-5" />
-                        <path d="M21 12H9" />
-                    </svg></div>
-                <div>
-                    <h3 id="m-logout-t">ログアウト</h3>
-                </div><button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24"
+            <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+            <path d="m16 17 5-5-5-5" />
+            <path d="M21 12H9" />
+            </svg>
+          </div>
+          <div>
+            <h3 id="m-logout-t">ログアウト</h3>
+          </div>
+          <button type="button" class="m-x" data-close aria-label="閉じる"><svg class="i" viewBox="0 0 24 24"
                         fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
                         stroke-linejoin="round" aria-hidden="true">
-                        <path d="M18 6 6 18" />
-                        <path d="m6 6 12 12" />
-                    </svg></button>
-            </header>
-            <div class="m-body">
-                <p>ログアウトしますか？</p>
-            </div>
-            <footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><a
-                    class="btn btn-primary" href="login.html"><span>ログアウト</span></a></footer>
+          <path d="M18 6 6 18" />
+          <path d="m6 6 12 12" />
+          </svg></button>
+        </header>
+        <div class="m-body">
+          <p>ログアウトしますか？</p>
         </div>
+        <footer class="m-foot"><button type="button" class="btn btn-soft" data-close><span>キャンセル</span></button><a
+                    class="btn btn-primary" href="login.html"><span>ログアウト</span></a>
+        </footer>
+      </div>
     </div>
     <div class="toast t-blue" id="t-copied" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none"
             stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <rect x="8" y="8" width="14" height="14" rx="2" />
-            <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
-        </svg>
-        <div><b>コピーしました</b>
-            <p>クリップボードにコピーしました。</p>
-        </div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24"
+      <rect x="8" y="8" width="14" height="14" rx="2" />
+      <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+      </svg>
+      <div><b>コピーしました</b>
+        <p>クリップボードにコピーしました。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24"
                 fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
                 aria-hidden="true">
-                <path d="M18 6 6 18" />
-                <path d="m6 6 12 12" />
-            </svg></button>
+      <path d="M18 6 6 18" />
+      <path d="m6 6 12 12" />
+      </svg></button>
     </div>
     <div class="toast t-green" id="t-resent" role="status" hidden><svg class="i" viewBox="0 0 24 24" fill="none"
             stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="m22 2-7 20-4-9-9-4Z" />
-            <path d="M22 2 11 13" />
-        </svg>
-        <div><b>メッセージを再送しました</b>
-            <p>通知を再送キューに登録しました。</p>
-        </div><button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24"
+      <path d="m22 2-7 20-4-9-9-4Z" />
+      <path d="M22 2 11 13" />
+      </svg>
+      <div><b>メッセージを再送しました</b>
+        <p>通知を再送キューに登録しました。</p>
+      </div>
+      <button type="button" class="t-x" data-close-toast aria-label="閉じる"><svg class="i" viewBox="0 0 24 24"
                 fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
                 aria-hidden="true">
-                <path d="M18 6 6 18" />
-                <path d="m6 6 12 12" />
-            </svg></button>
+      <path d="M18 6 6 18" />
+      <path d="m6 6 12 12" />
+      </svg></button>
     </div>
     <script>document.querySelectorAll('[data-resend]').forEach(function (b) { b.addEventListener('click', function () { var tr = b.closest('tr'); tr.dataset.s = 'Sent'; tr.children[4].innerHTML = '<span class="badge b-amber">● 送信待ち</span>'; b.remove(); }); });</script>
     <script src="assets/js/admin.js"></script>
     <script src="../shared/js/app.js"></script>
-</body>
-
+  </body>
 </html>

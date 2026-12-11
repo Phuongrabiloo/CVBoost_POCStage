@@ -1,44 +1,46 @@
 <!DOCTYPE html>
 <html lang="ja">
-<head>
-<script src="../auth.js"></script>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>画面一覧 | CV Boost</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/member.css">
-</head>
-<body>
-<div class="app">
-<main class="idx">
-<h1>CV Boost 参加者画面（モバイル）</h1>
-<p class="lead">モック画面の一覧です。各画面はリンクでつながっています。</p>
-<h2>キャンペーンLP · テーマA（ネイビー）</h2>
-<a class="item" href="lp-a.html?state=guest"><span>未参加<small>規約に同意して「LINEで参加する」</small></span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-<a class="item" href="lp-a.html?state=joined"><span>参加済み · 友だち追加済み<small>「今すぐ購入」と自分の注文</small></span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-<a class="item" href="lp-a.html?state=returned"><span>購入先から戻った<small>「おかえりなさい」と受け付けた注文を表示</small></span></a>
-<a class="item" href="lp-a.html?state=other-browser"><span>別のブラウザで開いた<small>LINEでワンタップ確認(パスワード不要)</small></span></a>
-<a class="item" href="lp-a.html?state=joined-nofriend"><span>参加済み · 友だち未追加<small>友だち追加の案内を表示</small></span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-<h2>キャンペーンLP · テーマB（ホワイト）</h2>
-<a class="item" href="lp-b.html?state=guest"><span>未参加<small></small></span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-<a class="item" href="lp-b.html?state=joined"><span>参加済み · 友だち追加済み<small></small></span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-<a class="item" href="lp-b.html?state=joined-nofriend"><span>参加済み · 友だち未追加<small></small></span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-<h2>購入先（広告主1のECサイト・モック）</h2>
-<a class="item" href="shop.html?cvb_click_id=c_8f2a1d"><span>商品ページ（新しいタブ）<small>cvb_click_id を引き継ぎ</small></span></a>
-<a class="item" href="shop-thanks.html"><span>サンクスページ<small>キャンペーンページ・LINEへ戻る</small></span></a>
-<h2>LINE（モック）</h2>
-<a class="item" href="line-consent.html"><span>LINEログイン · 権限の同意<small></small></span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-<a class="item" href="line-friend.html"><span>公式アカウントの友だち追加<small></small></span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-<a class="item" href="line-chat.html"><span>LINEトーク・リッチメニュー<small>キャンペーン・購入・ウォレットへのリンク</small></span></a>
-<h2>ポイントウォレット・デジコ交換</h2>
-<a class="item" href="wallet.html"><span>ポイントウォレット<small>保有ポイント・有効期限(180日)・ブランド別・履歴</small></span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-<a class="item" href="exchange.html"><span>交換するポイント数の入力<small>1ポイントから</small></span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-<a class="item" href="exchange-confirm.html?amt=1000"><span>交換内容の確認<small></small></span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-<a class="item" href="exchange-result.html?status=done&amt=1000"><span>交換完了<small></small></span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-<a class="item" href="exchange-result.html?status=pending&amt=1000"><span>ギフトを発行中<small></small></span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-<a class="item" href="exchange-result.html?status=error&amt=1000"><span>交換できませんでした<small></small></span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-</main>
-</div>
-<script src="assets/js/member.js"></script>
-</body>
+  <head>
+    <script src="../auth.js"></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>画面一覧 | CV Boost</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/member.css">
+  </head>
+  <body>
+    <div class="app">
+      <main class="idx">
+        <h1>CV Boost 参加者画面（モバイル）</h1>
+        <p class="lead">モック画面の一覧です。各画面はリンクでつながっています。</p>
+        <h2>キャンペーンLP · テーマA（ネイビー）</h2>
+        <a class="item" href="lp-a.html?state=guest"><span>未参加<small>規約に同意して「LINEで参加する」</small></span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        <a class="item" href="lp-a.html?state=joined"><span>参加済み · 友だち追加済み<small>「今すぐ購入」と自分の注文</small></span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        <a class="item" href="lp-a.html?state=returned"><span>購入先から戻った<small>「おかえりなさい」と受け付けた注文を表示</small></span></a>
+        <a class="item" href="lp-a.html?state=other-browser"><span>別のブラウザで開いた<small>LINEでワンタップ確認(パスワード不要)</small></span></a>
+        <a class="item" href="lp-a.html?state=joined-nofriend"><span>参加済み · 友だち未追加<small>友だち追加の案内を表示</small></span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        <h2>キャンペーンLP · テーマB（ホワイト）</h2>
+        <a class="item" href="lp-b.html?state=guest"><span>未参加<small></small></span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        <a class="item" href="lp-b.html?state=joined"><span>参加済み · 友だち追加済み<small></small></span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        <a class="item" href="lp-b.html?state=joined-nofriend"><span>参加済み · 友だち未追加<small></small></span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        <h2>購入先（広告主1のECサイト・モック）</h2>
+        <a class="item" href="shop.html?cvb_click_id=c_8f2a1d"><span>商品ページ（新しいタブ）<small>cvb_click_id を引き継ぎ</small></span></a>
+        <a class="item" href="shop-thanks.html"><span>サンクスページ<small>キャンペーンページ・LINEへ戻る</small></span></a>
+        <h2>LINE（モック）</h2>
+        <a class="item" href="line-consent.html"><span>LINEログイン · 権限の同意<small></small></span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        <a class="item" href="line-friend.html"><span>公式アカウントの友だち追加<small></small></span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        <a class="item" href="line-chat.html"><span>LINEトーク・リッチメニュー<small>キャンペーン・購入・ウォレットへのリンク</small></span></a>
+        <h2>ポイントウォレット・デジコ交換</h2>
+        <a class="item" href="wallet.html"><span>ポイントウォレット<small>保有ポイント・有効期限(180日)・ブランド別・履歴</small></span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        <a class="item" href="exchange.html"><span>交換するポイント数の入力<small>1ポイントから</small></span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        <a class="item" href="exchange-confirm.html?amt=1000"><span>交換内容の確認<small></small></span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        <a class="item" href="exchange-result.html?status=done&amt=1000"><span>交換完了<small></small></span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        <a class="item" href="exchange-result.html?status=pending&amt=1000"><span>ギフトを発行中<small></small></span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        <a class="item" href="exchange-result.html?status=error&amt=1000"><span>交換できませんでした<small></small></span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </main>
+    </div>
+    <script src="assets/js/member.js"></script>
+  </body>
 </html>
