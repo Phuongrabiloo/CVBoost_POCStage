@@ -48,10 +48,9 @@ Các chức năng dưới đây **đã bỏ khỏi màn hình Phase 1** và chuy
 
 | Chức năng | Thay đổi trên mock |
 |---|---|
-| LINE設定 (line-messages.html): OA riêng, sửa mẫu tin | Bỏ khỏi menu. Form campaign chỉ còn CV Boost公式LINE; tin nhắn dùng mẫu cố định |
 | ご利用金額 (billing.html) | Bỏ tab trong 成果確認 (admin xuất CSV billing hằng tháng) |
 | 運用担当者 (users.html) | Bỏ tab trong アカウント設定 (1 business = 1 tài khoản) |
 | API | Bỏ mục 3 API ở 計測連携 (đánh số lại: 3 CSV, 4 ASPアカウント情報). ワンストップ = タグ／CSV |
 | Quên mật khẩu | Bỏ link ở login.html (liên hệ admin để gửi lại mật khẩu tạm) |
 
-Giữ ở Phase 1: ASP, ワンストップ (タグ・CSV), ngân sách điểm, duyệt CV, cấp điểm + LINE, ví, đổi Digico.
+Giữ ở Phase 1: LINE設定 (đăng ký OA riêng + sửa mẫu tin), ASP, ワンストップ (タグ・CSV), ngân sách điểm, duyệt CV, cấp điểm + LINE, ví, đổi Digico.
