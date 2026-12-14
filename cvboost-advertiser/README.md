@@ -41,3 +41,17 @@ Thuật ngữ: **ビジネス** = công ty dùng CV Boost để chạy campaign;
 ## Tài nguyên
 
 `../shared/css/app.css` (design tokens ở :root, dùng chung) + `assets/css/advertiser.css` (sidebar xanh, 運営モード, bảng 成果確認), `../shared/js/app.js` (modal, toast, tab, lọc bảng, chọn nhiều dòng…), `assets/js/wizard.js` (wizard tạo / sửa campaign), `assets/img/` (minh hoạ login, ảnh preview LP).
+
+## Phạm vi Phase 1 — small start (chốt 2026/12/14)
+
+Các chức năng dưới đây **đã bỏ khỏi màn hình Phase 1** và chuyển sang Phase 2. File vẫn được giữ, nhưng không còn link tới.
+
+| Chức năng | Thay đổi trên mock |
+|---|---|
+| LINE設定 (line-messages.html): OA riêng, sửa mẫu tin | Bỏ khỏi menu. Form campaign chỉ còn CV Boost公式LINE; tin nhắn dùng mẫu cố định |
+| ご利用金額 (billing.html) | Bỏ tab trong 成果確認 (admin xuất CSV billing hằng tháng) |
+| 運用担当者 (users.html) | Bỏ tab trong アカウント設定 (1 business = 1 tài khoản) |
+| API | Bỏ mục 3 API ở 計測連携 (đánh số lại: 3 CSV, 4 ASPアカウント情報). ワンストップ = タグ／CSV |
+| Quên mật khẩu | Bỏ link ở login.html (liên hệ admin để gửi lại mật khẩu tạm) |
+
+Giữ ở Phase 1: ASP, ワンストップ (タグ・CSV), ngân sách điểm, duyệt CV, cấp điểm + LINE, ví, đổi Digico.

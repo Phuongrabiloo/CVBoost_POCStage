@@ -36,3 +36,21 @@ Dữ liệu là dữ liệu mẫu tĩnh, các màn hình không liên kết dữ
 
 `../shared/css/app.css` là hệ thống thiết kế chung, `assets/css/theme.css` là phần riêng của Admin (sidebar xanh, font Noto Sans…).
 `../shared/js/app.js` (modal, toast, tab, lọc bảng…), `assets/js/admin.js`.
+
+## Phạm vi Phase 1 — small start (chốt 2026/12/14)
+
+Các chức năng dưới đây **đã bỏ khỏi màn hình Phase 1** và chuyển sang Phase 2. File nào vẫn còn thì giữ lại để tham khảo, nhưng không còn link tới.
+
+| Chức năng | Thay đổi trên mock |
+|---|---|
+| 請求・支払 (gift-cost.html) | Bỏ khỏi menu. Thay bằng nút **「請求用CSV（月次）」** ở ビジネスアカウント一覧 (admin xuất CSV, hoá đơn làm ngoài hệ thống) |
+| Đăng ký LINE OA của advertiser | Bỏ khung trong advertiser-new / advertiser-detail, bỏ cột LINE OA ở danh sách. Phase 1 chỉ dùng CV Boost公式LINE |
+| Staff (スタッフ) | 1 business = 1 ログインアカウント (担当者名 + ログイン用メールアドレス). Bỏ khung 担当者アカウント, cột 担当者数 |
+| Quên mật khẩu của business | Admin dùng「ログインメールを再送」 |
+| ポイント内訳CSV | Bỏ khỏi advertiser-detail |
+| Funnel, biểu đồ ở キャンペーン状況 | Bỏ 2 khung コンバージョンファネル, 獲得ポイントと交換ポイント; giữ chỉ số và bảng ビジネス別 |
+| 運営モード | キャンペーン一覧 chỉ còn danh sách (bỏ 表示/編集, bỏ cột LINE OA) |
+| Tạm dừng người tham gia | Bỏ nút / modal / KPI / bộ lọc ở 参加者検索 |
+| API | Bỏ "CV受信APIのレート制限" ở 共通設定 |
+
+Lưu ý thiết kế: dù không có màn hình, Phase 1 vẫn giữ **cột quyền owner/staff** của user và **bản ghi cấp điểm** (business, campaign, thời điểm, số điểm) để Phase 2 không phải làm lại.

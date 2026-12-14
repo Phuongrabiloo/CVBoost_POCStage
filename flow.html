@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<script src="auth.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CV Boost フェーズ1 · Sơ đồ nghiệp vụ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1F2A6E;--primary:#445DC9;--ink:#1B1F3B;--body:#4A5068;--muted:#7A8099;--line:#E3E6EF;--bg:#F4F5FA;
+--adv:#2A44B8;--adv-bg:#E4E9FF;--med:#6A2DB0;--med-bg:#F1E6FF;--mem:#05673A;--mem-bg:#DDF4E6;--ops:#8A5200;--ops-bg:#FFEFD6;
+--sys:#334155;--sys-bg:#E8ECF2;--ext:#0F766E;--ext-bg:#E2F4F1;--red:#B42318;--red-bg:#FDECEA;--amb:#9A5B00;--amb-bg:#FFF3D6;--grn:#05673A;--grn-bg:#DDF4E6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 "Segoe UI",-apple-system,"Noto Sans JP","Hiragino Sans",Meiryo,sans-serif}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.hero{background:var(--navy);color:#fff;padding:36px 0 30px}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.12em;color:#9FB2FF}
+h1{margin:6px 0 6px;font-size:28px;font-weight:900}
+.hero p{margin:0;color:#D5DCFA}
+.hero a{color:#fff;font-weight:700;text-decoration:underline}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.toc a{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:4px 12px;font-size:13px;text-decoration:none;font-weight:500}
+.toc a:hover{background:rgba(255,255,255,.22)}
+section{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px;margin:22px 0}
+h2{margin:0 0 4px;font-size:20px}
+h2 .n{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--navy);color:#fff;font-size:14px;margin-right:8px;vertical-align:2px}
+.sub{margin:0 0 18px;color:var(--muted);font-size:13px}
+.scroll{overflow-x:auto;padding-bottom:4px}
+
+/* chip / badge */
+.chip{display:inline-block;font-size:11px;font-weight:700;border-radius:4px;padding:0 6px;line-height:18px;white-space:nowrap}
+.b1{background:#E8F0FE;color:#2563EB}.b2{background:#FDEEE4;color:#C2410C}.b3{background:#F1EAFE;color:#7C3AED}
+.jp{font-size:12px;color:var(--muted)}
+
+/* 1. actors */
+.actors{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.actor{border-radius:12px;padding:14px;border:1px solid var(--line)}
+.actor b{display:block;font-size:16px}
+.actor .jp{display:block;margin-bottom:6px}
+.actor p{margin:0;font-size:13px;color:var(--body)}
+.a-adv{background:var(--adv-bg);border-color:#C9D3FF}.a-adv b{color:var(--adv)}
+.a-med{background:var(--med-bg);border-color:#E0CCFA}.a-med b{color:var(--med)}
+.a-mem{background:var(--mem-bg);border-color:#BDE7CC}.a-mem b{color:var(--mem)}
+.a-ops{background:var(--ops-bg);border-color:#F6D9A8}.a-ops b{color:var(--ops)}
+.ext-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;align-items:center;font-size:13px;color:var(--muted)}
+.ext{background:var(--ext-bg);color:var(--ext);border-radius:8px;padding:4px 10px;font-weight:600}
+
+/* 2. swimlane */
+.lanes{display:grid;grid-template-columns:40px repeat(4,minmax(150px,1fr));min-width:720px}
+.lh{font-weight:700;font-size:13px;text-align:center;padding:8px 4px;border-radius:8px 8px 0 0}
+.lh small{display:block;font-weight:400;font-size:11px;opacity:.8}
+.l-adv{background:var(--adv-bg);color:var(--adv)}.l-med{background:var(--med-bg);color:var(--med)}
+.l-mem{background:var(--mem-bg);color:var(--mem)}.l-sys{background:var(--sys-bg);color:var(--sys)}
+.cell{padding:6px;border-left:1px dashed var(--line);min-height:20px}
+.cell.c1{background:#F7F9FF}.cell.c2{background:#FBF7FF}.cell.c3{background:#F5FCF8}.cell.c4{background:#F7F8FA}
+.num{display:grid;place-items:center;font-weight:800;color:var(--muted);font-size:13px;position:relative}
+.box{display:block;background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:8px 10px;font-size:13px;line-height:1.45;transition:.15s}
+.box b{display:block;font-size:14px}
+.box .jp{display:block}
+.box .chip{margin-top:4px}
+a.box:hover{border-color:var(--primary);box-shadow:0 2px 10px rgba(68,93,201,.18)}
+a.box b::after{content:" ↗";color:var(--primary);font-weight:400;font-size:12px}
+.k-adv{border-color:#B9C6FF}.k-med{border-color:#D9C2F7}.k-mem{border-color:#A9DDBC}.k-sys{border-color:#C7CFDA;border-style:dashed}
+.phase-bar{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-top:12px;align-items:center}
+
+/* generic flow row */
+.flow{display:flex;align-items:center;gap:0;flex-wrap:wrap;row-gap:12px}
+.st{border-radius:10px;padding:10px 14px;font-weight:700;font-size:14px;text-align:center;border:1.5px solid transparent;min-width:96px}
+.st small{display:block;font-weight:400;font-size:12px;opacity:.85}
+.arr{display:flex;flex-direction:column;align-items:center;padding:0 8px;font-size:11px;color:var(--muted);min-width:64px;text-align:center;line-height:1.3}
+.arr i{font-style:normal;font-size:20px;line-height:1;color:var(--muted)}
+.s-amb{background:var(--amb-bg);color:var(--amb);border-color:#F3D48A}
+.s-grn{background:var(--grn-bg);color:var(--grn);border-color:#A9DDBC}
+.s-red{background:var(--red-bg);color:var(--red);border-color:#F5C0BA}
+.s-gry{background:#EEF0F4;color:#475467;border-color:#D5DAE3}
+.s-blu{background:var(--adv-bg);color:var(--adv);border-color:#B9C6FF}
+.s-ext{background:var(--ext-bg);color:var(--ext);border-color:#A8DCD3}
+.s-mem{background:var(--mem-bg);color:var(--mem);border-color:#A9DDBC}
+.s-ops{background:var(--ops-bg);color:var(--ops);border-color:#F6D9A8}
+
+/* 3. CV status: tree */
+.tree{display:grid;grid-template-columns:auto auto 1fr;gap:10px 0;align-items:center}
+.branches{display:flex;flex-direction:column;gap:10px;border-left:2px solid var(--muted);padding-left:0}
+.br{display:flex;align-items:center;flex-wrap:wrap;row-gap:8px}
+.br .arr{min-width:110px}
+.note{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+.note span{background:#F7F8FA;border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:13px;color:var(--body)}
+.note b{color:var(--ink)}
+
+/* 4. measurement funnel */
+.meas{display:grid;grid-template-columns:minmax(170px,240px) 70px 1fr;gap:10px;align-items:center}
+.ins{display:flex;flex-direction:column;gap:8px}
+.ins .st{text-align:left;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.ins .st small{display:inline}
+.join{height:100%;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:26px}
+
+/* 4. onestop vs asp */
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:16px}
+.vcard{border:1.5px solid var(--line);border-radius:12px;overflow:hidden}
+.vh{padding:10px 14px;display:flex;flex-direction:column}
+.vh b{font-size:16px}.vh span{font-size:12px;opacity:.85}
+.v-one .vh{background:var(--adv-bg);color:var(--adv)}.v-one{border-color:#B9C6FF}
+.v-asp .vh{background:var(--ext-bg);color:var(--ext)}.v-asp{border-color:#A8DCD3}
+.vflow{padding:14px;display:flex;flex-direction:column;align-items:center}
+.vs-st{width:100%;max-width:340px;border-radius:9px;padding:7px 12px;font-size:13px;text-align:center;border:1.5px solid transparent}
+.vs-st small{display:block;font-size:11px;opacity:.85}
+.vd{font-size:12px;color:var(--muted);padding:3px 0;text-align:center}
+code{font-family:Consolas,monospace;font-size:11.5px;background:#F1F3F8;border-radius:4px;padding:0 4px}
+.cmp{width:100%;border-collapse:collapse;font-size:13px;min-width:560px}
+.cmp th,.cmp td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.cmp tbody th{background:#F7F8FA;font-weight:600;width:170px;color:var(--body)}
+.cmp thead th{font-size:14px}.cmp .h-one{background:var(--adv-bg);color:var(--adv)}.cmp .h-asp{background:var(--ext-bg);color:var(--ext)}
+.cmp a{color:var(--primary)}
+
+/* 6. admin grid */
+.ops{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.ops a{background:var(--ops-bg);border:1.5px solid #F6D9A8;border-radius:10px;padding:10px 12px;font-size:13px;color:var(--body);transition:.15s}
+.ops a:hover{border-color:var(--ops)}
+.ops a b{display:block;color:var(--ops);font-size:14px}
+.ops a b::after{content:" ↗";font-weight:400;font-size:12px}
+
+/* 7. timeline */
+.tl{display:grid;grid-template-columns:repeat(3,1fr);gap:0;position:relative}
+.tl>div{padding:0 12px 0 0}
+.tl .dot{display:flex;align-items:center;gap:8px;font-weight:800;margin-bottom:8px}
+.tl .dot::before{content:"";width:14px;height:14px;border-radius:50%;background:currentColor;flex:none}
+.tl .dot::after{content:"";flex:1;height:2px;background:var(--line)}
+.tl ul{margin:0;padding-left:18px;font-size:13px;color:var(--body)}
+.t1{color:#2563EB}.t2{color:#C2410C}.t3{color:#7C3AED}
+
+footer{color:var(--muted);font-size:12px;text-align:center;padding:10px 0 40px}
+
+@media (max-width:760px){
+  .actors{grid-template-columns:1fr 1fr}
+  .ops{grid-template-columns:1fr 1fr}
+  .tl{grid-template-columns:1fr;gap:16px}
+  .meas{grid-template-columns:1fr}.join{transform:rotate(90deg);height:auto}
+  .tree{grid-template-columns:1fr}.branches{border-left:0}
+  .vs{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header class="hero"><div class="wrap">
+  <div class="eyebrow">CV BOOST · フェーズ1</div>
+  <h1>Sơ đồ nghiệp vụ</h1>
+  <p>Xem nhanh toàn bộ luồng trước khi click từng màn hình. Ô có dấu ↗ mở màn hình tương ứng. · <a href="index.html">← Về trang 画面と仕様</a></p>
+  <nav class="toc">
+    <a href="#actors">1. Ai tham gia</a><a href="#main">2. Luồng chính</a><a href="#cv">3. Trạng thái CV</a>
+    <a href="#measure">4. ワンストップ / ASP</a><a href="#points">5. Điểm &amp; tiền</a><a href="#admin">6. Admin làm gì</a><a href="#release">7. Lộ trình</a>
+  </nav>
+</div></header>
+
+<main class="wrap">
+
+<!-- 1 -->
+<section id="actors">
+  <h2><span class="n">1</span>Ai tham gia</h2>
+  <p class="sub">4 vai trò. Phase 1 chỉ có 3 bộ màn hình: Admin, Business, Người tham gia.</p>
+  <div class="actors">
+    <div class="actor a-adv"><b>Business</b><span class="jp">ビジネス</span><p>Tạo campaign, cấp URL cho media, duyệt CV, trả tiền.</p></div>
+    <div class="actor a-med"><b>Media</b><span class="jp">媒体 · không có tài khoản</span><p>Chỉ nhận URL đo và chia sẻ cho người xem.</p></div>
+    <div class="actor a-mem"><b>Người tham gia</b><span class="jp">参加者 · LINE</span><p>Tham gia qua LINE, mua hàng, nhận điểm, đổi quà.</p></div>
+    <div class="actor a-ops"><b>Admin</b><span class="jp">運営 · CV Boost</span><p>Quản lý business, giám sát, xử lý quà, xuất CSV để lập hoá đơn.</p></div>
+  </div>
+  <div class="ext-row">Hệ thống bên ngoài: <span class="ext">LINE</span><span class="ext">Shop / ASP</span><span class="ext">デジコ (Digico · thẻ quà)</span></div>
+</section>
+
+<!-- 2 -->
+<section id="main">
+  <h2><span class="n">2</span>Luồng chính: từ tạo campaign đến đổi quà</h2>
+  <p class="sub">Đọc từ trên xuống theo số. Mỗi cột là một vai trò.</p>
+  <div class="scroll"><div class="lanes">
+    <div></div>
+    <div class="lh l-adv">Business<small>ビジネス</small></div>
+    <div class="lh l-med">Media<small>媒体</small></div>
+    <div class="lh l-mem">Người tham gia<small>参加者</small></div>
+    <div class="lh l-sys">Hệ thống<small>CV Boost</small></div>
+
+    <div class="num">1</div>
+    <div class="cell c1"><a class="box k-adv" href="cvboost-advertiser/campaign-new.html"><b>Tạo campaign</b><span class="jp">chọn ワンストップ / ASP · 4 bước</span><span class="chip b1">Phase 1</span></a></div>
+    <div class="cell c2"></div><div class="cell c3"></div><div class="cell c4"></div>
+
+    <div class="num">2</div>
+    <div class="cell c1"><a class="box k-adv" href="cvboost-advertiser/campaigns.html"><b>Thêm media → cấp URL đo</b><span class="jp">キャンペーン一覧 › 媒体数</span><span class="chip b1">Phase 1</span></a></div>
+    <div class="cell c2"></div><div class="cell c3"></div><div class="cell c4"></div>
+
+    <div class="num">3</div>
+    <div class="cell c1"><div class="box k-adv"><b>LINE OA: dùng OA của CV Boost</b><span class="jp">cài sẵn, không cần thiết lập · OA riêng ở Phase 2</span></div></div>
+    <div class="cell c2"></div><div class="cell c3"></div><div class="cell c4"></div>
+
+    <div class="num">4</div>
+    <div class="cell c1"></div>
+    <div class="cell c2"><div class="box k-med"><b>Chia sẻ URL</b><span class="jp">bài viết, SNS…</span></div></div>
+    <div class="cell c3"></div><div class="cell c4"></div>
+
+    <div class="num">5</div>
+    <div class="cell c1"></div><div class="cell c2"></div>
+    <div class="cell c3"><a class="box k-mem" href="cvboost-member/lp-a.html?state=guest"><b>Mở trang campaign</b><span class="jp">LP</span><span class="chip b1">Phase 1</span></a></div>
+    <div class="cell c4"></div>
+
+    <div class="num">6</div>
+    <div class="cell c1"></div><div class="cell c2"></div>
+    <div class="cell c3"><a class="box k-mem" href="cvboost-member/line-consent.html"><b>Đăng nhập LINE + kết bạn OA</b><span class="jp">LINE連携 · không cần mật khẩu</span><span class="chip b1">Phase 1</span></a></div>
+    <div class="cell c4"></div>
+
+    <div class="num">7</div>
+    <div class="cell c1"></div><div class="cell c2"></div>
+    <div class="cell c3"><a class="box k-mem" href="cvboost-member/shop.html"><b>Bấm mua → mua ở shop</b><span class="jp">今すぐ購入 → 購入先</span><span class="chip b1">Phase 1</span></a></div>
+    <div class="cell c4"><div class="box k-sys"><b>Cấp click_id</b><span class="jp">gắn: campaign + người + media</span></div></div>
+
+    <div class="num">8</div>
+    <div class="cell c1"></div><div class="cell c2"></div><div class="cell c3"></div>
+    <div class="cell c4"><a class="box k-sys" href="#measure" style="text-decoration:none"><b>Nhận CV → 未確定</b><span class="jp">ワンストップ / ASP (xem mục 4)</span></a></div>
+
+    <div class="num">9</div>
+    <div class="cell c1"><a class="box k-adv" href="cvboost-advertiser/results.html"><b>Duyệt / từ chối CV</b><span class="jp">成果確認</span><span class="chip b1">Phase 1</span></a></div>
+    <div class="cell c2"></div><div class="cell c3"></div><div class="cell c4"></div>
+
+    <div class="num">10</div>
+    <div class="cell c1"></div><div class="cell c2"></div><div class="cell c3"></div>
+    <div class="cell c4"><a class="box k-sys" href="cvboost-member/line-chat.html"><b>Cấp điểm + báo qua LINE</b><span class="jp">付与 · LINE通知</span><span class="chip b1">Phase 1</span></a></div>
+
+    <div class="num">11</div>
+    <div class="cell c1"></div><div class="cell c2"></div>
+    <div class="cell c3"><a class="box k-mem" href="cvboost-member/wallet.html"><b>Xem ví điểm</b><span class="jp">ウォレット</span><span class="chip b1">Phase 1</span></a></div>
+    <div class="cell c4"></div>
+
+    <div class="num">12</div>
+    <div class="cell c1"></div><div class="cell c2"></div>
+    <div class="cell c3"><a class="box k-mem" href="cvboost-member/exchange.html"><b>Đổi điểm → デジコ</b><span class="jp">交換 → 確認 → 結果</span><span class="chip b1">Phase 1</span></a></div>
+    <div class="cell c4"></div>
+  </div></div>
+  <div class="phase-bar">Phạm vi (chốt 14/12, small start): <span class="chip b1">Phase 1</span> POC <b>bắt đầu cuối 1/2027</b>, chạy hết luồng đến đổi デジコ <span class="chip b2">Phase 2</span> bổ sung khi có phản hồi tốt</div>
+</section>
+
+<!-- 3 -->
+<section id="cv">
+  <h2><span class="n">3</span>Trạng thái của một CV (đơn mua)</h2>
+  <p class="sub">Business quyết định ở màn <a href="cvboost-advertiser/results.html" style="color:var(--primary)">成果確認 ↗</a>. Admin không duyệt.</p>
+  <div class="scroll"><div class="tree">
+    <div class="st s-amb">未確定<small>Chờ duyệt</small></div>
+    <div class="arr" style="min-width:40px"><i>→</i></div>
+    <div class="branches">
+      <div class="br">
+        <div class="arr">Duyệt<i>→</i></div><div class="st s-blu">承認<small>Đã duyệt</small></div>
+        <div class="arr">Đủ ngân sách<i>→</i></div><div class="st s-grn">付与<small>Đã cấp điểm</small></div>
+      </div>
+      <div class="br">
+        <div class="arr">Duyệt, hết ngân sách<i>→</i></div><div class="st s-gry">予算待ち<small>Chờ ngân sách</small></div>
+        <div class="arr">Có ngân sách<i>→</i></div><div class="st s-grn">付与<small>Đã cấp điểm</small></div>
+      </div>
+      <div class="br"><div class="arr">Từ chối<i>→</i></div><div class="st s-red">却下<small>Không cấp điểm</small></div></div>
+      <div class="br"><div class="arr">Quá hạn duyệt<i>→</i></div><div class="st s-gry">期限切れ<small>Không cấp điểm</small></div></div>
+    </div>
+  </div></div>
+  <div class="note">
+    <span><b>1 CV = 1 lần cấp điểm.</b> Gửi lại / import lại chỉ cập nhật trạng thái.</span>
+    <span><b>Tag</b> luôn vào 未確定, không tự duyệt.</span>
+    <span>Điểm cố định theo campaign, vd <b>500pt / đơn</b>.</span>
+  </div>
+</section>
+
+<!-- 4 -->
+<section id="measure">
+  <h2><span class="n">4</span>Cách đo CV: ワンストップ hay ASP</h2>
+  <p class="sub">Chọn ở bước 1 khi <a href="cvboost-advertiser/campaign-new.html" style="color:var(--primary)">tạo campaign ↗</a> (計測方法を選択). Khác nhau ở 2 điểm: <b>nút mua dẫn tới đâu</b> và <b>ai quyết định duyệt CV</b>.</p>
+
+  <div class="vs">
+    <div class="vcard v-one">
+      <div class="vh"><b>ワンストップ</b><span>Tag / CSV · Business tự quản lý</span></div>
+      <div class="vflow">
+        <div class="vs-st s-mem">Bấm 今すぐ購入</div>
+        <div class="vd">↓ kèm <code>?cvb_click_id=…</code></div>
+        <div class="vs-st s-ext">Trang sản phẩm của shop<small>URL nhập khi tạo campaign</small></div>
+        <div class="vd">↓ mua hàng</div>
+        <div class="vs-st s-ext">Shop báo CV cho CV Boost<small>Tag · CSV (dùng kết hợp được) · API ở Phase 2</small></div>
+        <div class="vd">↓</div>
+        <div class="vs-st s-blu"><b>Business</b> duyệt / từ chối từng CV<small>màn 成果確認 hoặc import status bằng CSV</small></div>
+      </div>
+    </div>
+    <div class="vcard v-asp">
+      <div class="vh"><b>ASP</b><span>Postback · theo kết quả của ASP</span></div>
+      <div class="vflow">
+        <div class="vs-st s-mem">Bấm 今すぐ購入</div>
+        <div class="vd">↓ kèm click_id (vd <code>uid=…</code>)</div>
+        <div class="vs-st s-gry">Tracking URL của ASP<small>dán link ASP cấp, chỉ nhận đúng domain của ASP</small></div>
+        <div class="vd">↓ ASP chuyển tiếp</div>
+        <div class="vs-st s-ext">Trang shop → mua hàng</div>
+        <div class="vd">↓</div>
+        <div class="vs-st s-gry">ASP gửi postback CV + kết quả duyệt</div>
+        <div class="vd">↓</div>
+        <div class="vs-st s-blu"><b>ASP</b> quyết định duyệt<small>成果確認 chỉ xem, Business không duyệt</small></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll"><table class="cmp">
+    <thead><tr><th></th><th class="h-one">ワンストップ</th><th class="h-asp">ASP</th></tr></thead>
+    <tbody>
+      <tr><th>Nhập khi tạo campaign</th><td>URL trang sản phẩm</td><td>Chọn ASP · ID chương trình trên ASP · Tracking URL</td></tr>
+      <tr><th>Cài đặt 1 lần (trước)</th><td><a href="cvboost-advertiser/one-stop-integration.html">アカウント設定 › 計測連携 ↗</a><br>tên tham số click_id, gắn Tag, domain cho từng 広告主</td><td>Admin đăng ký ASP và gán cho Business (<a href="cvboost-admin/asp.html">共通設定 ↗</a>)<br>Business nhập thông tin tài khoản ASP (<a href="cvboost-advertiser/one-stop-integration.html">計測連携 › 4 ↗</a>)</td></tr>
+      <tr><th>Ai báo CV</th><td>Shop (Tag / CSV)</td><td>ASP (postback)</td></tr>
+      <tr><th>Ai duyệt CV</th><td><b>Business</b></td><td><b>ASP</b> (CV Boost đồng bộ theo)</td></tr>
+      <tr><th>Màn chi tiết mẫu</th><td><a href="cvboost-advertiser/campaign-detail.html">campaign-detail ↗</a></td><td><a href="cvboost-advertiser/campaign-detail-asp.html">campaign-detail-asp ↗</a></td></tr>
+      <tr><th>Phạm vi</th><td><span class="chip b1">Phase 1</span> CSV, Tag · <span class="chip b2">Phase 2</span> API</td><td><span class="chip b1">Phase 1</span></td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="note">
+    <span><b>Chọn ワンストップ</b> khi shop tự quản lý đơn hàng.</span>
+    <span><b>Chọn ASP</b> khi sản phẩm đã chạy quảng cáo qua ASP.</span>
+    <span>Bản nháp: đổi cách đo được. <b>Đang chạy: bị khoá.</b></span>
+    <span>Tag và click_id dùng chung cả tài khoản → không phải gắn lại cho mỗi campaign.</span>
+  </div>
+
+  <p class="jp" style="margin:22px 0 8px;font-weight:700;color:var(--ink)">Dù đo cách nào, CV cũng đi qua 1 xử lý chung</p>
+  <div class="meas">
+    <div class="ins">
+      <div class="st s-blu">CSV <small>upload trên màn hình</small><span class="chip b1">Phase 1</span></div>
+      <div class="st s-blu">Tag <small>gắn ở trang cảm ơn</small><span class="chip b1">Phase 1</span></div>
+      <div class="st s-blu">API <small>hệ thống shop gửi</small><span class="chip b2">Phase 2</span></div>
+      <div class="st s-blu">ASP <small>postback</small><span class="chip b1">Phase 1</span></div>
+    </div>
+    <div class="join">⟶</div>
+    <div class="flow">
+      <div class="st s-gry">click_id<small>→ campaign + người + media</small></div>
+      <div class="arr"><i>→</i></div>
+      <div class="st s-gry">Chống trùng<small>campaign + mã đơn</small></div>
+      <div class="arr"><i>→</i></div>
+      <div class="st s-amb">Lưu CV<small>未確定</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 -->
+<section id="points">
+  <h2><span class="n">5</span>Điểm và dòng tiền</h2>
+  <p class="sub">1pt = 1円. Mọi điểm gom vào 1 ví chung, không chia theo business.</p>
+
+  <p class="jp" style="margin:0 0 8px;font-weight:700;color:var(--ink)">Vòng đời điểm</p>
+  <div class="scroll"><div class="flow">
+    <div class="st s-grn">Cấp điểm<small>付与</small></div>
+    <div class="arr"><i>→</i></div>
+    <a class="st s-mem" href="cvboost-member/wallet.html">Ví chung ↗<small>hạn 180 ngày từ lần nhận cuối</small></a>
+    <div class="arr">Đổi (từ 1pt)<i>→</i></div>
+    <div class="st s-amb">Giữ điểm<small>確保</small></div>
+    <div class="arr"><i>→</i></div>
+    <div style="display:flex;flex-direction:column;gap:6px">
+      <a class="st s-grn" href="cvboost-member/exchange-result.html?status=done">Thành công ↗<small>trừ điểm</small></a>
+      <a class="st s-red" href="cvboost-member/exchange-result.html?status=error">Lỗi ↗<small>trả lại điểm</small></a>
+      <a class="st s-gry" href="cvboost-member/exchange-result.html?status=pending">Chưa rõ ↗<small>発行中 → Admin kiểm tra</small></a>
+    </div>
+  </div></div>
+  <div class="note"><span>Quá 180 ngày không nhận điểm mới → <b>失効</b> (hết hạn).</span><span>Tạm dừng người nghi gian lận: <b>Phase 2</b>.</span><span>POC đổi ra <b>thẻ quà デジコ thật</b> → điểm POC là tiền thật.</span></div>
+
+  <p class="jp" style="margin:22px 0 8px;font-weight:700;color:var(--ink)">Dòng tiền</p>
+  <div class="scroll"><div class="flow">
+    <div class="st s-blu">Business<small>nhận hoá đơn tháng</small></div>
+    <div class="arr" style="min-width:150px">Khi cấp điểm:<br>pt × 1円 + phí 20%<i>→</i></div>
+    <a class="st s-ops" href="cvboost-admin/advertisers.html">CV Boost ↗<small>請求用CSV（月次）</small></a>
+    <div class="arr" style="min-width:150px">Khi người dùng đổi:<br>tổng pt × 1円<i>→</i></div>
+    <div class="st s-ext">デジコ<small>Digico</small></div>
+    <div class="arr">Thẻ quà<i>→</i></div>
+    <div class="st s-mem">Người tham gia</div>
+  </div></div>
+  <div class="note"><span>Business: chốt cuối tháng. Admin xuất <b>CSV billing</b>, hoá đơn làm ngoài hệ thống (màn ご利用金額 / 請求・支払 ở Phase 2).</span><span>Phí dịch vụ do Admin đặt cho từng business (mặc định 20%).</span><span>Điểm chưa đổi → chưa trả Digico.</span><span>Trước POC cần: hợp đồng デジコ, API key, môi trường test, <b>tiền nạp trước</b>.</span></div>
+</section>
+
+<!-- 6 -->
+<section id="admin">
+  <h2><span class="n">6</span>Admin (運営) làm gì</h2>
+  <p class="sub">5 menu. Admin không duyệt CV. 運営モード (mở màn Business thay mặt) để Phase 2.</p>
+  <div class="ops">
+    <a href="cvboost-admin/advertisers.html"><b>ビジネスアカウント</b>Tạo / dừng business (1 tài khoản đăng nhập), gán ASP, phí dịch vụ, xuất CSV billing tháng</a>
+    <a href="cvboost-admin/dashboard.html"><b>キャンペーン状況</b>Chỉ số chính, danh sách campaign mọi business, tìm người tham gia</a>
+    <a href="cvboost-admin/redemptions.html"><b>ギフト</b>Xử lý đổi quà lỗi / chưa rõ</a>
+    <a href="cvboost-admin/line-messages.html"><b>LINE</b>OA của CV Boost, log gửi tin</a>
+    <a href="cvboost-admin/settings.html"><b>共通設定</b>Quy tắc điểm, デジコ, Tag, mẫu kết nối ASP</a>
+  </div>
+  <div class="note"><span>Phase 2: 運営モード, tạm dừng người tham gia, CSV điểm theo advertiser, funnel / biểu đồ, màn 請求・支払.</span></div>
+</section>
+
+<!-- 7 -->
+<section id="release">
+  <h2><span class="n">7</span>Lộ trình: small start (chốt 14/12)</h2>
+  <p class="sub">Bắt đầu nhỏ với doanh nghiệp quen (có cả doanh nghiệp dùng ASP và doanh nghiệp dùng ワンストップ), có phản hồi tốt thì bổ sung dần. Code POC dùng tiếp cho bản chính thức. <b>Tiêu chí thành công:</b> luồng chính chạy được từ tạo campaign đến đổi デジコ. <b>Bắt đầu POC: cuối 1/2027</b> (bàn giao cho doanh nghiệp dùng thật; thay cho lịch β1 / β2 / 正式版 cũ). Lịch Phase 2 quyết định sau khi có kết quả POC.</p>
+  <div class="tl">
+    <div><div class="dot t1">Phase 1 · bắt đầu POC cuối 1/2027</div><ul><li>Campaign, URL media, ngân sách điểm</li><li>LP + LINE (OA CV Boost)</li><li>Đo: ASP, Tag, CSV</li><li>Duyệt CV, cấp điểm + LINE</li><li>Ví, quy tắc điểm 180 ngày</li><li>Đổi quà デジコ</li><li>Billing: admin xuất CSV tháng</li><li>1 business = 1 tài khoản đăng nhập</li></ul></div>
+    <div><div class="dot t2">Phase 2 · sau phản hồi tốt</div><ul><li>Đo bằng API</li><li>Màn 請求・支払 / ご利用金額</li><li>LINE OA riêng của advertiser, sửa mẫu tin</li><li>Thêm staff, tự đặt lại mật khẩu</li><li>Funnel / biểu đồ, CSV điểm theo advertiser</li><li>運営モード, tạm dừng người tham gia</li></ul></div>
+    <div><div class="dot t3">Cần chuẩn bị trước POC</div><ul><li>デジコ: hợp đồng, API key, môi trường test, tiền nạp trước</li><li>ASP: môi trường test, đăng ký postback URL</li><li>Dữ liệu: cột quyền owner/staff, bản ghi cấp điểm (để Phase 2 không phải làm lại)</li></ul></div>
+  </div>
+</section>
+
+</main>
+<footer>CV Boost · Sơ đồ nghiệp vụ Phase 1 · tóm tắt từ <a href="index.html" style="text-decoration:underline">画面と仕様</a> (spec 11/20 + quyết định 12/09, 12/14)</footer>
+</body>
+</html>

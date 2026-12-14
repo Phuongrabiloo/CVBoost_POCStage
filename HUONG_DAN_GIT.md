@@ -94,6 +94,84 @@ Sửa code → git add . → git commit -m "..." → git push
 
 ---
 
+## Phần 4: Dành cho người khác muốn lấy code về máy
+
+### Bước 0: Cài Git (chỉ làm một lần)
+
+- Tải và cài Git tại https://git-scm.com/downloads. Khi cài, cứ để các lựa chọn mặc định.
+- Kiểm tra đã cài xong bằng lệnh sau. Nếu hiện ra số phiên bản là được.
+
+```powershell
+git --version
+```
+
+### Khi nào cần đăng nhập (xác thực)?
+
+| Repo đang để | Clone / pull (lấy code về) | Push (đẩy code lên) |
+|---|---|---|
+| **Public** (hiện tại) | Không cần đăng nhập, ai có link cũng lấy được | Cần đăng nhập **và** được cấp quyền (xem Bước 4) |
+| **Private** | Cần đăng nhập **và** được chủ repo mời làm Collaborator | Cần đăng nhập và được cấp quyền |
+
+- Repo này đang **Public** vì GitHub Pages miễn phí bắt buộc repo phải Public. Vì vậy người khác clone và pull được ngay, không cần làm gì thêm.
+- Nếu sau này chuyển repo sang **Private**, người khác phải có tài khoản GitHub, được mời làm Collaborator (Bước 4, Cách A), rồi mới clone được.
+
+**Cách đăng nhập GitHub trên máy (khi cần):**
+- Git cho Windows có sẵn **Git Credential Manager**. Lần đầu chạy lệnh cần quyền (clone repo Private, hoặc push), Git tự mở cửa sổ đăng nhập GitHub.
+- Chọn **Sign in with your browser**, đăng nhập GitHub và bấm **Authorize**. Windows sẽ nhớ thông tin này, lần sau không phải đăng nhập lại.
+- GitHub **không cho dùng mật khẩu tài khoản** khi nhập trực tiếp trong terminal. Nếu bị hỏi password trong terminal, phải dùng **Personal Access Token** thay cho mật khẩu:
+  1. Vào GitHub → ảnh đại diện → **Settings → Developer settings → Personal access tokens → Tokens (classic) → Generate new token**.
+  2. Đặt tên, chọn thời hạn, tích quyền **`repo`**, bấm **Generate token**.
+  3. Copy token ngay (chỉ hiện một lần) và dán vào chỗ hỏi password. Không chia sẻ token cho người khác.
+- Đăng nhập nhầm tài khoản thì xoá thông tin cũ bằng lệnh `cmdkey /delete:git:https://github.com` (xem bảng ở Phần 3), rồi chạy lại lệnh để đăng nhập lại.
+
+### Bước 1: Tải code về lần đầu (clone)
+
+```powershell
+cd d:\
+git clone https://github.com/Phuongrabiloo/CVBoost_POCStage.git
+cd CVBoost_POCStage
+```
+- `cd d:\` là chọn nơi đặt code trên máy. Bạn có thể đổi sang thư mục khác.
+- `git clone` tải toàn bộ code và lịch sử về, tạo thư mục mới tên `CVBoost_POCStage`.
+- Clone tự kết nối sẵn với GitHub (`origin`), nên **không cần** `git init` hay `git remote add` như Phần 1.
+- Chỉ clone **một lần**. Những lần sau dùng `git pull` (Bước 2).
+
+### Bước 2: Cập nhật code mới nhất (pull)
+
+```powershell
+cd d:\CVBoost_POCStage
+git pull
+```
+- Kéo những thay đổi mới nhất trên GitHub về máy.
+- Nên chạy `git pull` **trước khi bắt đầu sửa code** mỗi ngày, để tránh sửa trên bản cũ và bị xung đột.
+
+### Bước 3: Xem trang trên máy
+
+- Mở file `index.html` bằng trình duyệt (nhấp đúp vào file), hoặc xem bản online ở link GitHub Pages ở đầu file này.
+- Trang có màn hình đăng nhập. Hỏi chủ repo để lấy username và password.
+
+### Bước 4 (tuỳ chọn): Muốn sửa và đẩy code lên
+
+Người khác **không tự push được** vào repo này nếu chưa được cấp quyền. Có hai cách:
+
+**Cách A: Được mời làm cộng tác viên (đơn giản nhất, cho người trong nhóm)**
+1. Chủ repo vào **Settings → Collaborators → Add people**, nhập username GitHub của người đó.
+2. Người được mời mở email (hoặc https://github.com/notifications) và bấm **Accept invitation**.
+3. Sau đó, người được mời làm Phần 1 dòng `git config` (khai báo tên, email), rồi sửa code và đẩy lên theo Phần 2: `git pull` → sửa → `git add .` → `git commit -m "..."` → `git push`.
+
+**Cách B: Fork và gửi Pull Request (cho người ngoài nhóm)**
+1. Vào trang repo, bấm **Fork** để tạo bản sao về tài khoản GitHub của mình.
+2. Clone bản fork đó về máy, sửa code, rồi `git push` lên bản fork.
+3. Trên GitHub, bấm **Contribute → Open pull request** để gửi đề xuất thay đổi. Chủ repo xem và bấm **Merge** nếu đồng ý.
+
+### Lưu ý khi nhiều người cùng sửa
+
+- Luôn `git pull` trước khi sửa và trước khi `git push`.
+- Nếu `git pull` báo **CONFLICT**, nghĩa là hai người sửa cùng một chỗ. Mở file bị báo, tìm đoạn nằm giữa `<<<<<<<` và `>>>>>>>`, giữ lại nội dung đúng và xoá các dòng đánh dấu. Sau đó chạy `git add .` → `git commit -m "Gộp xung đột"` → `git push`.
+- Nên chia việc để mỗi người sửa những file khác nhau, sẽ ít bị xung đột hơn.
+
+---
+
 ## Hiểu nhanh 3 "nơi" chứa code
 
 ```
