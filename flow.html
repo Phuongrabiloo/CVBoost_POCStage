@@ -373,7 +373,7 @@ footer{color:var(--muted);font-size:12px;text-align:center;padding:10px 0 40px}
 <!-- 6 -->
 <section id="admin">
   <h2><span class="n">6</span>Admin (運営) làm gì</h2>
-  <p class="sub">5 menu. Admin không duyệt CV. 運営モード (mở màn Business thay mặt) để Phase 2.</p>
+  <p class="sub">5 menu. Admin không tự duyệt CV; khi cần thì mở màn Business ở chế độ 運営モード để xem / sửa campaign.</p>
   <div class="ops">
     <a href="cvboost-admin/advertisers.html"><b>ビジネスアカウント</b>Tạo / dừng business (1 tài khoản đăng nhập), gán ASP, phí dịch vụ, xuất CSV billing tháng</a>
     <a href="cvboost-admin/dashboard.html"><b>キャンペーン状況</b>Chỉ số chính, danh sách campaign mọi business, tìm người tham gia</a>
@@ -381,7 +381,7 @@ footer{color:var(--muted);font-size:12px;text-align:center;padding:10px 0 40px}
     <a href="cvboost-admin/line-messages.html"><b>LINE</b>OA đã kết nối (CV Boost + advertiser), log gửi tin</a>
     <a href="cvboost-admin/settings.html"><b>共通設定</b>Quy tắc điểm, デジコ, Tag, mẫu kết nối ASP</a>
   </div>
-  <div class="note"><span>Phase 2: 運営モード, tạm dừng người tham gia, CSV điểm theo advertiser, funnel / biểu đồ, màn 請求・支払.</span></div>
+  <div class="note"><span>Admin sửa campaign (運営モード) → <b>bắt buộc nhập lý do</b>, lịch sử ghi「運営」.</span><span>Phase 2: tạm dừng người tham gia, CSV điểm theo advertiser, funnel / biểu đồ, màn 請求・支払.</span></div>
 </section>
 
 <!-- 7 -->
@@ -389,8 +389,8 @@ footer{color:var(--muted);font-size:12px;text-align:center;padding:10px 0 40px}
   <h2><span class="n">7</span>Lộ trình (chốt 14/12)</h2>
   <p class="sub">Đối tượng POC: doanh nghiệp dùng ASP và doanh nghiệp dùng ワンストップ. Code POC dùng tiếp cho bản chính thức. <b>Tiêu chí thành công:</b> luồng chính chạy được từ tạo campaign đến đổi デジコ. <b>Bắt đầu POC: cuối 1/2027</b> (bàn giao cho doanh nghiệp dùng thật; thay cho lịch β1 / β2 / 正式版 cũ). Lịch Phase 2 quyết định sau khi có kết quả POC.</p>
   <div class="tl">
-    <div><div class="dot t1">Phase 1 · bắt đầu POC cuối 1/2027</div><ul><li>Campaign, URL media, ngân sách điểm</li><li>LP + LINE (OA CV Boost / OA riêng của advertiser, sửa mẫu tin)</li><li>Đo: ASP, Tag, CSV</li><li>Duyệt CV, cấp điểm + LINE</li><li>Ví, quy tắc điểm 180 ngày</li><li>Đổi quà デジコ</li><li>Billing: admin xuất CSV tháng</li><li>1 business = 1 tài khoản đăng nhập</li></ul></div>
-    <div><div class="dot t2">Phase 2 · sau POC</div><ul><li>Đo bằng API</li><li>Màn 請求・支払 / ご利用金額</li><li>Thêm staff, tự đặt lại mật khẩu</li><li>Funnel / biểu đồ, CSV điểm theo advertiser</li><li>運営モード, tạm dừng người tham gia</li></ul></div>
+    <div><div class="dot t1">Phase 1 · bắt đầu POC cuối 1/2027</div><ul><li>Campaign, URL media, ngân sách điểm</li><li>LP + LINE (OA CV Boost / OA riêng của advertiser, sửa mẫu tin)</li><li>Đo: ASP, Tag, CSV</li><li>Duyệt CV, cấp điểm + LINE</li><li>Ví, quy tắc điểm 180 ngày</li><li>Đổi quà デジコ</li><li>Billing: admin xuất CSV tháng</li><li>運営モード: admin xem / sửa campaign của business</li><li>1 business = 1 tài khoản đăng nhập</li></ul></div>
+    <div><div class="dot t2">Phase 2 · sau POC</div><ul><li>Đo bằng API</li><li>Màn 請求・支払 / ご利用金額</li><li>Thêm staff, tự đặt lại mật khẩu</li><li>Funnel / biểu đồ, CSV điểm theo advertiser</li><li>Tạm dừng người tham gia</li></ul></div>
     <div><div class="dot t3">Cần chuẩn bị trước POC</div><ul><li>デジコ: hợp đồng, API key, môi trường test, tiền nạp trước</li><li>ASP: môi trường test, đăng ký postback URL</li><li>Dữ liệu: cột quyền owner/staff, bản ghi cấp điểm (để Phase 2 không phải làm lại)</li></ul></div>
   </div>
 </section>

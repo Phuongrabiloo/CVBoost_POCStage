@@ -48,7 +48,6 @@ Các chức năng dưới đây **đã bỏ khỏi màn hình Phase 1** và chuy
 | Quên mật khẩu của business | Admin dùng「ログインメールを再送」 |
 | ポイント内訳CSV | Bỏ khỏi advertiser-detail |
 | Funnel, biểu đồ ở キャンペーン状況 | Bỏ 2 khung コンバージョンファネル, 獲得ポイントと交換ポイント; giữ chỉ số và bảng ビジネス別 |
-| 運営モード | キャンペーン一覧 chỉ còn danh sách (bỏ 表示/編集) |
 | Tạm dừng người tham gia | Bỏ nút / modal / KPI / bộ lọc ở 参加者検索 |
 | API | Bỏ "CV受信APIのレート制限" ở 共通設定 |
 
