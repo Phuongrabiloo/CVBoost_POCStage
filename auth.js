@@ -9,8 +9,24 @@
 (function () {
   var AUTH_HASH = '3902c3f3c9409bd3b743744ba93e6832dac5cebb9a60a0bd1db7cf76a160a5da';
   var KEY = 'cvboost_poc_auth';
+  var REMEMBER_DAYS = 30; // số ngày ghi nhớ đăng nhập trên trình duyệt này
 
-  if (sessionStorage.getItem(KEY) === AUTH_HASH) return;
+  // Ghi nhớ đăng nhập bằng localStorage (giữ lại cả khi đóng tab / trình duyệt).
+  function isRemembered() {
+    try {
+      var s = JSON.parse(localStorage.getItem(KEY) || 'null');
+      if (s && s.h === AUTH_HASH && s.exp > Date.now()) return true;
+      localStorage.removeItem(KEY); // hết hạn hoặc đổi mật khẩu -> xoá
+    } catch (e) {}
+    return false;
+  }
+  function remember(h) {
+    try {
+      localStorage.setItem(KEY, JSON.stringify({ h: h, exp: Date.now() + REMEMBER_DAYS * 864e5 }));
+    } catch (e) {}
+  }
+
+  if (isRemembered()) return;
 
   // Ẩn trang ngay lập tức để nội dung không hiện ra trước khi đăng nhập.
   var hide = document.createElement('style');
@@ -50,7 +66,7 @@
       e.preventDefault();
       sha256(form.u.value + ':' + form.p.value).then(function (h) {
         if (h === AUTH_HASH) {
-          sessionStorage.setItem(KEY, h);
+          remember(h);
           box.remove();
           hide.remove();
         } else {
